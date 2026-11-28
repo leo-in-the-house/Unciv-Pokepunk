@@ -387,13 +387,13 @@
 	{
 		"name": "Altar to Mew",
 		"buildSound": "altar_to_mew",
-		"cost": 200,
+		"cost": 300,
 		"hurryCostModifier": 25,
 		"specialistSlots": { "Channeler": 3 },
 		"maintenance": 4,
 		"isNationalWonder": true,
 		"uniques": [
-            "Only available <after adopting [Tome of Humanity]>",
+            "Only available <after adopting [Tome of Mew]>",
 			"Costs [40] [Stone]",
 			"Creates a [Altar to Mew] improvement on a specific tile",
 			"Comment [Must be built on a flat, featureless or hilly land tile.]"
@@ -413,14 +413,14 @@
 		"maintenance": 4,
 		"isNationalWonder": true,
 		"uniques": [
-            "Only available <after adopting [Tome of Wood]>",
+            "Only available <after adopting [Tome of Celebi]>",
 			"Costs [20] [Stone]",
 			"Creates a [Altar to Celebi] improvement on a specific tile",
 			"Comment [Must be built on a Forest tile.]"
 		],
 		 "civilopediaText": [
             {
-                "text": "Tome of Wood National Wonder that can be built in any resourceless Forest.  Provides +1 Mana for each Forest tile in this city.  Provides Channelers that can spawn Wizards.  Max 1 per nation."
+                "text": "Tome of Celebi National Wonder that can be built in any resourceless Forest.  Provides +1 Mana for each Forest tile in this city.  Provides Channelers that can spawn Wizards.  Max 1 per nation."
             }
         ]
 	},
@@ -439,7 +439,7 @@
 		],
 		 "civilopediaText": [
             {
-                "text": "Tome of Wood defensive building that costs a large amount of Wood.  Provides a large amount of city health and a passive source of faith."
+                "text": "Tome of Celebi defensive building that costs a large amount of Wood.  Provides a large amount of city health and a passive source of faith."
             }
         ]
 	},

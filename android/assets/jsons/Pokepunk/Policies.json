@@ -1,6 +1,6 @@
 [
 	 {
-		"name": "Tome of Humanity",
+		"name": "Tome of Mew",
 		"era": "Antiquity Age",
 		"priorities": {
 			"Neutral": 0
@@ -73,7 +73,7 @@
 			},
 
 			{
-				"name": "Tome of Humanity Complete",
+				"name": "Tome of Mew Complete",
 				"uniques": [
 					//Gains a free Wonder
 					"Free Social Policy",
@@ -83,7 +83,7 @@
 		]
 	},
     {
-		"name": "Tome of Wood",
+		"name": "Tome of Celebi",
 		"era": "Antiquity Age",
 		"priorities": {
 			"Neutral": 0
@@ -157,7 +157,7 @@
 			},
 
 			{
-				"name": "Tome of Wood Complete",
+				"name": "Tome of Celebi Complete",
 				"uniques": [
 					//Can build Wonder
                     "[100]% [Wood] resource production",

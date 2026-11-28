@@ -95,14 +95,14 @@ PolicyIcons/Rationalism
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyBranchIcons/Tome of Humanity
+PolicyBranchIcons/Tome of Celebi
   rotate: false
   xy: 1628, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-PolicyBranchIcons/Tome of Wood
+PolicyBranchIcons/Tome of Mew
   rotate: false
   xy: 1628, 4
   size: 50, 50
