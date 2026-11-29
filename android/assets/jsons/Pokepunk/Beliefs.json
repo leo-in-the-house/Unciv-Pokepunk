@@ -1,228 +1,267 @@
 
 [
     {
-        "name": "Ancestor Worship",
+        "name": "Worship Mewtwo",
         "type": "Pantheon",
-        "uniques": ["[+1 Culture] from every [Shrine]",
-        "Sacred Terrain: [Grassland]"]
-    },
-    {
-        "name": "Dance of the Aurora",
-        "type": "Pantheon",
-        "uniques": ["[+1 Faith] from [Tundra] tiles without [Forest] [in this city]",
-        "Sacred Terrain: [Tundra]"]
-    },
-    {
-        "name": "Desert Folklore",
-        "type": "Pantheon",
-        "uniques": ["[+1 Faith] from every [Desert]",
-        "Sacred Terrain: [Desert]"]
-    },
-    {
-        "name": "Faith Healers",
-        "type": "Pantheon",
-        "uniques": ["[All] Units adjacent to this city heal [+30] HP per turn when healing",
-        "Sacred Terrain: [Hill]"]
-        // This should be worded better
-    },
-    {
-        "name": "Fertility Rites",
-        "type": "Pantheon",
-        "uniques": ["[+10]% growth [in this city]",
-        "Sacred Terrain: [Farm]"]
-        // Preferably I would not have a cityFilter here, but doing so requires no additional implementation
-    },
-    {
-        "name": "God of Craftsman",
-        "type": "Pantheon",
-        "uniques": ["[+1 Production] [in cities following this religion] <in cities with at least [3] [Population]>",
-        "Sacred Terrain: [Urban]"]
-    },
-    {
-        "name": "God of the Open Sky",
-        "type": "Pantheon",
-        "uniques": ["[+1 Culture] from every [Pasture]",
-        "Sacred Terrain: [Plains|Savannah]"]
-    },
-    {
-        "name": "God of the Sea",
-        "type": "Pantheon",
-        "uniques": ["[+1 Production] from every [Fishing Boats]",
-        "Sacred Terrain: [Coast]"]
-    },
-    {
-        "name": "God of War",
-        "type": "Pantheon",
-        "uniques": ["Earn [50]% of [Military] unit's [Strength] as [Faith] when killed within 4 tiles of a city following this religion",
-        "Sacred Terrain: [Volcanic|Ashland]"]
-    },
-    {
-        "name": "Goddess of Festivals",
-        "type": "Pantheon",
-        "uniques": ["[+1 Culture, +1 Faith] from every [Drums]",
-        "Sacred Terrain: [Drums]"]
-    },
-    {
-        "name": "Goddess of Love",
-        "type": "Pantheon",
-        "uniques": ["[+1 Happiness] [in cities following this religion] <in cities with at least [6] [Population]>",
-        "Sacred Terrain: [unimproved]"]
-    },
-    {
-        "name": "Goddess of Protection",
-        "type": "Pantheon",
-        "uniques": ["[+30]% Strength for cities <when attacking>",
-        "Sacred Terrain: [City center]"]
-    },
-    {
-        "name": "Goddess of the Hunt",
-        "type": "Pantheon",
-        "uniques": ["[+1 Food] from every [Hunting Camp]",
-        "Sacred Terrain: [Forest]"]
-    },
-    {
-        "name": "Messenger of the Gods",
-        "type": "Pantheon",
-        "uniques": ["[+2 Science] from each Trade Route",
-        "Sacred Terrain: [Road|Railroad]"]
-    },
-    {
-        "name": "Monument to the Gods",
-        "type": "Pantheon",
-        "uniques": ["[+15]% Production when constructing [Ancient era] wonders [in cities following this religion]",
-            "[+15]% Production when constructing [Classical era] wonders [in cities following this religion]",
-        "Sacred Terrain: [Forest]"]
-    },
-    {
-        "name": "One with Nature",
-        "type": "Pantheon",
-        "uniques": ["[+4 Faith] from every [Natural Wonder]",
-        "Sacred Terrain: [Natural Wonder]"]
-    },
-    {
-        "name": "Oral Tradition",
-        "type": "Pantheon",
-        "uniques": ["[+1 Culture] from every [Plantation]",
-        "Sacred Terrain: [Plantation]"]
-    },
-    {
-        "name": "Religious Idols",
-        "type": "Pantheon",
-        "uniques": ["[+1 Culture, +1 Faith] from every [Ore]", "[+1 Culture, +1 Faith] from every [Gems]",
-        "Sacred Terrain: [Crystallic]"]
-    },
-    {
-        "name": "Religious Settlements",
-        "type": "Pantheon",
-        "uniques": ["[-15]% Culture cost of natural border growth [in cities following this religion]",
+        "uniques": ["[+1 Faith, +1 Science] from every [Wasteland] <in cities with a [Temple]>",
         "Sacred Terrain: [Wasteland]"]
     },
     {
-        "name": "Sacred Path",
+        "name": "Worship Lugia",
         "type": "Pantheon",
-        "uniques": ["[+1 Culture] from every [Tropical]",
-        "Sacred Terrain: [Tropical]"]
+        "uniques": ["[+1 Faith, +1 Culture] from every [Fishing Boats] <in cities with a [Temple]>",
+        "Sacred Terrain: [Fishing Boats]"]
     },
     {
-        "name": "Sacred Waters",
+        "name": "Worship Ho-Oh",
         "type": "Pantheon",
-        "uniques": ["[+1 Happiness] in cities on [River] tiles",
-        "Sacred Terrain: [River]"]
+        "uniques": ["[+3 Faith] from every [Volcanic] <in cities with a [Temple]>",
+        "Sacred Terrain: [Volcanic]"]
     },
     {
-        "name": "Stone Circles",
+        "name": "Worship Kyogre",
         "type": "Pantheon",
-        "uniques": ["[+2 Faith] from every [Quarry]",
-        "Sacred Terrain: [Quarry|Mine]"]
+        "uniques": ["[+1 Faith, +1 Food] from every [Ocean] <in cities with a [Temple]>",
+        "Sacred Terrain: [Ocean]"]
+    },
+    {
+        "name": "Worship Groudon",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [Desert] <in cities with a [Temple]>",
+        "Sacred Terrain: [Desert]"]
+    },
+    {
+        "name": "Worship Rayquaza",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +1 Happiness] from every [Mountain] <in cities with a [Temple]>",
+        "Sacred Terrain: [Mountain]"]
+    },
+    {
+        "name": "Worship Dialga",
+        "type": "Pantheon",
+        "uniques": ["[+2 Faith, +1 Science] from every [Special Improvement] <in cities with a [Temple]>",
+        "Sacred Terrain: [Special Improvement]"]
+    },
+    {
+        "name": "Worship Palkia",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [{unimproved} {Featureless}] <in cities with a [Temple]>",
+        "Sacred Terrain: [{unimproved} {Featureless}]"]
+    },
+    {
+        "name": "Worship Giratina",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +1 Gold] from every [Haunted] <in cities with a [Temple]>",
+        "Sacred Terrain: [Haunted]"]
+    },
+    {
+        "name": "Worship Regigigas",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [Hill] <in cities with a [Temple]>",
+        "Sacred Terrain: [Hill]"]
+    },
+    {
+        "name": "Worship Heatran",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [Ashlands] <in cities with a [Temple]>",
+        "Sacred Terrain: [Ashlands]"]
+    },
+    {
+        "name": "Worship Cresselia",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +1 Culture] from every [Lakes] <in cities with a [Temple]>",
+        "Sacred Terrain: [Lakes]"]
+    },
+    {
+        "name": "Worship Reshiram",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +1 Food] from every [Bonus resource] <in cities with a [Temple]>",
+        "Sacred Terrain: [Bonus resource]"]
+    },
+    {
+        "name": "Worship Zekrom",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +1 Science] from every [Strategic resource] <in cities with a [Temple]>",
+        "Sacred Terrain: [Strategic resource]"]
+    },
+    {
+        "name": "Worship Kyurem",
+        "type": "Pantheon",
+        "uniques": ["[+3 Faith] from every [Permafrost] <in cities with a [Temple]>",
+        "Sacred Terrain: [Permafrost]"]
+    },
+    {
+        "name": "Worship Xerneas",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +1 Food] from every [Enchanted] <in cities with a [Temple]>",
+        "Sacred Terrain: [Enchanted]"]
+    },
+    {
+        "name": "Worship Yveltal",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +5 Production] from every [pillaged] <in cities with a [Temple]>",
+        "Sacred Terrain: [pillaged]"]
+    },
+    {
+        "name": "Worship Zygarde",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +2 Gold] from every [Slave-Based] <in cities with a [Temple]>",
+        "Sacred Terrain: [Slave-Based]"]
+    },
+    {
+        "name": "Worship Solgaleo",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [Agricultural] <in cities with a [Temple]>",
+        "Sacred Terrain: [Agricultural]"]
+    },
+    {
+        "name": "Worship Lunala",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [Well] <in cities with a [Temple]>",
+        "Sacred Terrain: [Well]"]
+    },
+    {
+        "name": "Worship Necrozma",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +1 Science] from every [Minecraft] <in cities with a [Temple]>",
+        "Sacred Terrain: [Minecraft]"]
+    },
+    {
+        "name": "Worship Zacian",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [Savannah] <in cities with a [Temple]>",
+        "Sacred Terrain: [Savannah]"]
+    },
+    {
+        "name": "Worship Zamazenta",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [Plains] <in cities with a [Temple]>",
+        "Sacred Terrain: [Plains]"]
+    },
+    {
+        "name": "Worship Eternatus",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +1 Science] from every [Marsh] <in cities with a [Temple]>",
+        "Sacred Terrain: [Marsh]"]
+    },
+    {
+        "name": "Worship Calyrex",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [Tundra] <in cities with a [Temple]>",
+        "Sacred Terrain: [Tundra]"]
+    },
+    {
+        "name": "Worship Koraidon",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [{Tropical} {Forest}] <in cities with a [Temple]>",
+        "Sacred Terrain: [{Tropical} {Forest}]"]
+    },
+    {
+        "name": "Worship Miraidon",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith] from every [All Road] <in cities with a [Temple]>",
+        "Sacred Terrain: [All Road]"]
+    },
+    {
+        "name": "Worship Ogerpon",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +1 Food] from every [Huntcraft] <in cities with a [Temple]>",
+        "Sacred Terrain: [Huntcraft]"]
+    },
+    {
+        "name": "Worship Terapagos",
+        "type": "Pantheon",
+        "uniques": ["[+1 Faith, +1 Culture] from every [Crystallic] <in cities with a [Temple]>",
+        "Sacred Terrain: [Crystallic]"]
     },
 ///////////////////////////////////////// Follower beliefs /////////////////////////////////////////
     {
         "name": "Asceticism",
-        "type": "Follower",
+        "type": "Collab",
         "uniques": ["[+1 Happiness] from every [Shrine] <in cities with at least [3] [Followers of this Religion]>"]
     },
     {
         "name": "Choral Music",
-        "type": "Follower",
+        "type": "Collab",
         "uniques": ["[+2 Culture] from every [Shrine] <in cities with at least [5] [Followers of this Religion]>"]
     },
     {
         "name": "Divine inspiration",
-        "type": "Follower",
+        "type": "Collab",
         "uniques": ["[+2 Faith] from every [Wonder]"]
     },
     {
         "name": "Feed the World",
-        "type": "Follower",
+        "type": "Collab",
         "uniques": ["[+1 Food] from every [Shrine]"]
     },
     {
         "name": "Guruship",
-        "type": "Follower",
+        "type": "Collab",
         "uniques": ["[+2 Production] [in cities following this religion] <in cities with at least [1] [Specialists]>"]
     },
     {
         "name": "Holy Warriors",
-        "type": "Follower",
+        "type": "Collab",
         "uniques": ["May buy [{pre-[Industrial Age]} {Military} {Land}] units with [Faith] for [2] times their normal Production cost <in [in cities following this religion] cities>"]
     },
     {
         "name": "Religious Community",
-        "type": "Follower",
+        "type": "Collab",
         "uniques": ["[+1]% [Production] from every follower, up to [15]%"]
     },
     {
         "name": "Swords into Ploughshares",
-        "type": "Follower",
+        "type": "Collab",
         "uniques": ["[+15]% growth [in this city] <when not at war>"]
     },
 ///////////////////////////////////////// Founder beliefs //////////////////////////////////////////
 
     {
         "name": "Ceremonial Burial",
-        "type": "Founder",
+        "type": "Original",
         "uniques": ["[+1 Happiness] for each global city following this religion"]
     },
     {
         "name": "Church Property",
-        "type": "Founder",
+        "type": "Original",
         "uniques": ["[+2 Gold] for each global city following this religion"]
     },
     {
         "name": "Initiation Rites",
-        "type": "Founder",
+        "type": "Original",
         "uniques": ["[+100 Gold] when a city adopts this religion for the first time <(modified by game speed)>"]
     },
     {
         "name": "Interfaith Dialogue",
-        "type": "Founder",
+        "type": "Original",
         "uniques": ["When spreading religion to a city, gain [10] times the amount of followers of other religions as [Science]"]
     },
     {
         "name": "Papal Primacy",
-        "type": "Founder",
+        "type": "Original",
         "uniques": ["Resting point for Influence with City-States following this religion [+15]",
             "[-100]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [2]>",
             "[-50]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [4]>"]
     },
     {
         "name": "Peace Loving",
-        "type": "Founder",
+        "type": "Original",
         "uniques": ["[+1 Happiness] from every [5] global followers [in non-enemy foreign cities]"]
     },
     {
         "name": "Pilgrimage",
-        "type": "Founder",
+        "type": "Original",
         "uniques": ["[+2 Faith] for each global city following this religion"]
     },
     {
         "name": "Tithe",
-        "type": "Founder",
+        "type": "Original",
         "uniques": ["[+1 Gold] from every [4] global followers [in all cities]"]
     },
     {
         "name": "World Church",
-        "type": "Founder",
+        "type": "Original",
         "uniques": ["[+1 Culture] from every [5] global followers [in foreign cities]"]
     },
 
@@ -230,51 +269,51 @@
 
     {
         "name": "Defender of the Faith",
-        "type": "Enhancer",
+        "type": "Subculture",
         "uniques": ["[+20]% Strength <for [All] units> <when fighting in [Friendly Land] tiles>"]
         // ToDo: Should only be friendly territory of cities that follow this religion
     },
     /*{
         "name": "Holy Order",
-        "type": "Enhancer",
+        "type": "Subculture",
         "uniques": ["[Faith] cost of purchasing [Missionary] units [-30]%", "[Faith] cost of purchasing [Inquisitor] units [-30]%"]
     },*/
     {
         "name": "Itinerant Preachers",
-        "type": "Enhancer",
+        "type": "Subculture",
         "uniques": ["Religion naturally spreads to cities [+3] tiles away"]
     },
     {
         "name": "Just War",
-        "type": "Enhancer",
+        "type": "Subculture",
         "uniques": ["[+20]% Strength <for [All] units> <when fighting in [Enemy Land] tiles>"]
         // ToDo: Should only be enemy territory of cities that follow this religion
     },
     /*{
         "name": "Messiah",
-        "type": "Enhancer",
+        "type": "Subculture",
         "uniques": ["[+25]% Spread Religion Strength <for [Great Prophet] units>", "[-25]% Faith cost of generating Great Prophet equivalents"]
     },*/
     /*{
         "name": "Missionary Zeal",
-        "type": "Enhancer",
+        "type": "Subculture",
         "uniques": ["[+25]% Spread Religion Strength <for [Missionary] units>"]
     },*/
     {
         "name": "Religious Texts",
-        "type": "Enhancer",
+        "type": "Subculture",
         "uniques": ["[+34]% Natural religion spread [in all cities]", "[+34]% Natural religion spread [in all cities] <after discovering [Printing Press]>"]
     },
     {
         "name": "Religious Unity",
-        "type": "Enhancer",
+        "type": "Subculture",
         "uniques": ["[+100]% Natural religion spread [in City-State cities]",
             "[-100]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [2]>",
             "[-50]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [4]>"]
     },
     {
         "name": "Reliquary",
-        "type": "Enhancer",
+        "type": "Subculture",
         "uniques": ["Gain [50] [Faith] <upon expending a [Great Person] unit> <(modified by game speed)>"]
     }
 ]

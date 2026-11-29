@@ -83,8 +83,8 @@ class Religion() : INamed, IsPartOfGameInfoSerialization {
     fun addBeliefs(beliefs: Iterable<Belief>){
         for (belief in beliefs){
             when (belief.type){
-                BeliefType.Founder, BeliefType.Enhancer -> founderBeliefs.add(belief.name)
-                BeliefType.Pantheon, BeliefType.Follower -> followerBeliefs.add(belief.name)
+                BeliefType.Pantheon, BeliefType.Subculture, BeliefType.Publisher -> founderBeliefs.add(belief.name)
+                BeliefType.Original, BeliefType.Collab -> followerBeliefs.add(belief.name)
                 else -> continue // 'None' and 'Any' are not valid for beliefs, they're used for internal purposes
             }
         }
@@ -127,17 +127,18 @@ class Religion() : INamed, IsPartOfGameInfoSerialization {
     }
 
     @Readonly fun getAllBeliefsOrdered(): Sequence<Belief> {
-        return mapToExistingBeliefs(followerBeliefs).filter { it.type == BeliefType.Pantheon } +
-            mapToExistingBeliefs(founderBeliefs).filter { it.type == BeliefType.Founder } +
-            mapToExistingBeliefs(followerBeliefs).filter { it.type == BeliefType.Follower } +
-            mapToExistingBeliefs(founderBeliefs).filter { it.type == BeliefType.Enhancer }
+        return mapToExistingBeliefs(founderBeliefs).filter { it.type == BeliefType.Pantheon } +
+            mapToExistingBeliefs(followerBeliefs).filter { it.type == BeliefType.Original } +
+            mapToExistingBeliefs(followerBeliefs).filter { it.type == BeliefType.Collab } +
+            mapToExistingBeliefs(founderBeliefs).filter { it.type == BeliefType.Subculture } +
+            mapToExistingBeliefs(founderBeliefs).filter { it.type == BeliefType.Publisher }
     }
 
     @Readonly fun hasBelief(belief: String) = followerBeliefs.contains(belief) || founderBeliefs.contains(belief)
 
     @Readonly fun isPantheon() = getBeliefs(BeliefType.Pantheon).any() && !isMajorReligion()
-    @Readonly fun isMajorReligion() = getBeliefs(BeliefType.Founder).any()
-    @Readonly fun isEnhancedReligion() = getBeliefs(BeliefType.Enhancer).any()
+    @Readonly fun isMajorReligion() = getBeliefs(BeliefType.Original).any()
+    @Readonly fun isEnhancedReligion() = getBeliefs(BeliefType.Subculture).any()
 
     @Readonly
     fun matchesFilter(filter: String, state: GameContext = GameContext.IgnoreConditionals, civ: Civilization? = null): Boolean {

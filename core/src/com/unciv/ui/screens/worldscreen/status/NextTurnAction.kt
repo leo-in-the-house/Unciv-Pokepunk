@@ -100,19 +100,19 @@ enum class NextTurnAction(protected val text: String, val color: Color) {
         override fun action(worldScreen: WorldScreen) =
             worldScreen.game.pushScreen { PantheonPickerScreen(worldScreen.selectedGameView.civView.getCiv()) }.let {  }
     },
-    FoundReligion("Found Religion", Color.valueOf(BeliefType.Founder.color)) {
+    FoundReligion("Found Religion", Color.valueOf(BeliefType.Original.color)) {
         override fun isChoice(worldScreen: WorldScreen) =
             worldScreen.selectedGameView.civView.isFoundingReligion()
         override fun action(worldScreen: WorldScreen) =
             openReligionPicker(worldScreen, true, worldScreen.selectedGameView.civView.getBeliefsToChooseAtFounding()).let {  }
     },
-    EnhanceReligion("Enhance a Religion", Color.valueOf(BeliefType.Enhancer.color)) {
+    EnhanceReligion("Enhance a Religion", Color.valueOf(BeliefType.Subculture.color)) {
         override fun isChoice(worldScreen: WorldScreen) =
             worldScreen.selectedGameView.civView.isEnhancingReligion()
         override fun action(worldScreen: WorldScreen) =
             openReligionPicker(worldScreen, false, worldScreen.selectedGameView.civView.getBeliefsToChooseAtEnhancing()).let {  }
     },
-    ReformReligion("Reform Religion", Color.valueOf(BeliefType.Enhancer.color)) {
+    ReformReligion("Reform Religion", Color.valueOf(BeliefType.Subculture.color)) {
         override fun isChoice(worldScreen: WorldScreen) =
             worldScreen.selectedGameView.civView.hasFreeBeliefs()
         override fun action(worldScreen: WorldScreen) =

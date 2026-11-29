@@ -116,10 +116,11 @@ enum class BeliefType(val color: String, val isFollower: Boolean = false, val is
     None("") {
         override fun getSubCategory() = null
     },
-    Pantheon("#44c6cc", isFollower = true),
-    Founder("#c00000", isFounder = true),
-    Follower("#ccaa44", isFollower = true),
-    Enhancer("#72cc45", isFounder = true),
+    Pantheon("#44c6cc", isFounder = true),
+    Original("#c00000", isFollower = true),
+    Collab("#ccaa44", isFollower = true),
+    Subculture("#72cc45", isFounder = true),
+    Publisher("#2020ff", isFounder = true),
     Any("") {
         override fun getSubCategory() = null
     },

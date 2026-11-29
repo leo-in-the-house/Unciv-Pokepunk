@@ -302,7 +302,7 @@ class DiplomacyManagerTests {
         val cityStateCapital = testGame.addCity(cityState, testGame.getTile(HexCoord(1,0)), initialPopulation = 2)
 
         val religion = testGame.addReligion(a)
-        val belief = testGame.createBelief(BeliefType.Founder, "[+1 Food] from every [Shrine]")
+        val belief = testGame.createBelief(BeliefType.Original, "[+1 Food] from every [Shrine]")
         religion.addBeliefs(listOf(belief))
         cityStateCapital.religion.addPressure(religion.name, 1000)
 
@@ -343,7 +343,7 @@ class DiplomacyManagerTests {
         val cityStateCapital = testGame.addCity(cityState, testGame.getTile(HexCoord(1,0)), initialPopulation = 2)
 
         val religion = testGame.addReligion(a)
-        val belief = testGame.createBelief(BeliefType.Founder, "[+1 Food] from every [Shrine]")
+        val belief = testGame.createBelief(BeliefType.Original, "[+1 Food] from every [Shrine]")
         religion.addBeliefs(listOf(belief))
         cityStateCapital.religion.addPressure(religion.name, 1000)
 

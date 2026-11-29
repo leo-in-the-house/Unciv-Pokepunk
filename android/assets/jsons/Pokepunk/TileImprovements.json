@@ -494,7 +494,7 @@
 		"turnsToBuild": 0,
 		"buildSound": "archive",
 		"uniques": [
-			"Special",
+			"Special Improvement",
 			"Knowledge",
 			"Tile provides yield without assigned population",
 			"Will not be replaced by automated units", 
@@ -515,7 +515,7 @@
 		"resourceAmount": 2,
 		"buildSound": "wizards_tower",
 		"uniques": [
-			"Special",
+			"Special Improvement",
 			"Wizardry",
 			"Cannot be built within [4] tiles of a [Wizard's Tower] tile",
 			"Will not be replaced by automated units", 
@@ -534,7 +534,7 @@
 		"turnsToBuild": 0,
 		"buildSound": "mansion",
 		"uniques": [
-			"Special",
+			"Special Improvement",
 			"Luxury",
 			"Tile provides yield without assigned population",
 			"[+2 Culture] <for every [type of [Luxury] resource]>",
@@ -557,7 +557,7 @@
 		"faith": 4,
 		"buildSound": "tree_of_life",
 		"uniques": [
-			"Special",
+			"Special Improvement",
 			"Natural",
 			"Costs [25] [Mana]",
             "Only available <after adopting [Forest's Bounty]>",
@@ -579,7 +579,7 @@
 		"turnsToBuild": 0,
 		"buildSound": "trading_post",
 		"uniques": [
-			"Special",
+			"Special Improvement",
 			"Trade",
 			"[+5 Gold] <in [All Road] tiles> <in cities connected to the capital>",
 			"Can only be built <in [All Road] tiles> <in cities connected to the capital>",
@@ -600,7 +600,7 @@
 		"turnsToBuild": 0,
 		"buildSound": "customs_house",
 		"uniques": [
-			"Special",
+			"Special Improvement",
 			"Trade",
 			"[+5 Gold] <in tiles adjacent to [{non-[Enemy Land]} {Foreign Land}] tiles>",
 			"Can only be built <in tiles adjacent to [{non-[Enemy Land]} {Foreign Land}] tiles>",
@@ -756,12 +756,30 @@
 			"Rural Improvement",
 			"Irremovable",
 			"Will not be replaced by automated units",
-			"Pillaging this improvement yields approximately [+30 Gold]",
+			"Pillaging this improvement yields approximately [+30 Faith]",
 			"Can only be built <in [{Flat} {resourceless}] tiles>"
 		],
 		 "civilopediaText": [
             {
                 "text": "Rural building that must be built in flat land, but not necessarily adjacent to Urban tiles.   Tied to a building with the same name in the city.  If pillaged, the building will be disabled until repaired (on the tile improvement by a worker unit)."
+            }
+        ]
+	},
+	{
+		"name": "Temple",
+		"terrainsCanBeBuiltOn": ["Land","Water","Forest","Hill","Rich Soil"],
+		"buildSound": "temple",
+		"uniques": [
+			"Urban Improvement",
+			"Irremovable",
+			"Turn this tile into a [Urban] tile",
+			"Will not be replaced by automated units",
+			"Pillaging this improvement yields approximately [+100 Faith]",
+			"Can only be built <in [{Flat} {resourceless}] tiles> <in tiles adjacent to [Urban] tiles>"
+		],
+		 "civilopediaText": [
+            {
+                "text": "Urban building that must be built in flat land.   Tied to a building with the same name in the city.  If pillaged, the building will be disabled until repaired (on the tile improvement by a worker unit)."
             }
         ]
 	},

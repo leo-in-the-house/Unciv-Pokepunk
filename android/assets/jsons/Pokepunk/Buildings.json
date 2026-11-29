@@ -180,6 +180,26 @@
         ]
 	},
 	{
+		"name": "Temple",
+		"buildSound": "temple",
+		"cost": 90,
+		"hurryCostModifier": 25,
+		"specialistSlots": { "Worshipper": 3 },
+		"maintenance": 1,
+		"uniques": [
+			"Costs [10] [Stone]",
+			"Only available <after founding a Pantheon>",
+			"Creates a [Temple] improvement on a specific tile",
+			"[+1 Faith] from [All] tiles [in this city] <in Sacred Terrain tiles for your Pantheon>",
+			"Comment [Must be built adjacent to Urban on a flat, featureless or hilly land tile.]"
+		],
+		 "civilopediaText": [
+            {
+                "text": "Urban building that must be built in flat land, unlocked after founding a Pantheon.  Provides slots for Worshippers that generate Faith and spawn Priestesses, while also boosting Sacred Terrain."
+            }
+        ]
+	},
+	{
 		"name": "Pokémon Colosseum",
 		"buildSound": "pokemon_colosseum",
 		"cost": 120,
@@ -452,7 +472,7 @@
 		"maintenance": 4,
 		"uniques": [
             "Only available <after adopting [Magical Axes]>",
-			"Costs [70] [Magic]",
+			"Costs [70] [Mana]",
 			"Free [Lumberjack] appears",
 			"[+5 Production] from [Lumber Mill] tiles [in this city]",
 			"[+50]% Production when constructing [All] buildings [in this city]",

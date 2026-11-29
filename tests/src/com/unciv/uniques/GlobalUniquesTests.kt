@@ -257,7 +257,7 @@ class GlobalUniquesTests {
     fun statsFromGlobalCitiesFollowingReligion() {
         val civ1 = game.addCiv()
         val religion = game.addReligion(civ1)
-        val belief = game.createBelief(BeliefType.Founder, "[+30 Science] for each global city following this religion")
+        val belief = game.createBelief(BeliefType.Original, "[+30 Science] for each global city following this religion")
         religion.addBeliefs(listOf(belief))
         val civ2 = game.addCiv()
         val tile = game.getTile(HexCoord.Zero)
@@ -275,7 +275,7 @@ class GlobalUniquesTests {
     fun happinessFromGlobalCitiesFollowingReligion() {
         val civ1 = game.addCiv()
         val religion = game.addReligion(civ1)
-        val belief = game.createBelief(BeliefType.Founder, "[+42 Happiness] for each global city following this religion")
+        val belief = game.createBelief(BeliefType.Original, "[+42 Happiness] for each global city following this religion")
         religion.addBeliefs(listOf(belief))
         val civ2 = game.addCiv()
         val tile = game.getTile(HexCoord.Zero)
@@ -293,7 +293,7 @@ class GlobalUniquesTests {
     fun statsFromGlobalFollowers() {
         val civ1 = game.addCiv()
         val religion = game.addReligion(civ1)
-        val belief = game.createBelief(BeliefType.Founder, "[+30 Science] from every [3] global followers [in all cities]")
+        val belief = game.createBelief(BeliefType.Original, "[+30 Science] from every [3] global followers [in all cities]")
         religion.addBeliefs(listOf(belief))
         val civ2 = game.addCiv()
         val tile = game.getTile(HexCoord.Zero)
@@ -387,7 +387,7 @@ class GlobalUniquesTests {
         val civInfo = game.addCiv()
         val city = game.addCity(civInfo, game.getTile(HexCoord.Zero), true, 1)
         val religion = game.addReligion(civInfo)
-        val belief = game.createBelief(BeliefType.Follower, "[+10]% [Faith] from every follower, up to [42]%")
+        val belief = game.createBelief(BeliefType.Collab, "[+10]% [Faith] from every follower, up to [42]%")
         religion.addBeliefs(listOf(belief))
 
         city.religion.addPressure(religion.name, 1000000000)

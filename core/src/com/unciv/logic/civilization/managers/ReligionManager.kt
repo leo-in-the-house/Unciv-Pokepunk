@@ -243,8 +243,8 @@ class ReligionManager : IsPartOfGameInfoSerialization {
         val maxNumberOfAdditionalReligions = maxNumberOfReligions() - foundedReligionsCount()
 
         val availableBeliefsToFound = min(
-            numberOfBeliefsAvailable(BeliefType.Follower),
-            numberOfBeliefsAvailable(BeliefType.Founder)
+            numberOfBeliefsAvailable(BeliefType.Collab),
+            numberOfBeliefsAvailable(BeliefType.Original)
         )
 
         return min(maxNumberOfAdditionalReligions, availableBeliefsToFound)
@@ -275,8 +275,8 @@ class ReligionManager : IsPartOfGameInfoSerialization {
         }
 
         yield("Religions already founded" to foundedReligionsCount())
-        yield("Available founder beliefs" to numberOfBeliefsAvailable(BeliefType.Founder))
-        yield("Available follower beliefs" to numberOfBeliefsAvailable(BeliefType.Follower))
+        yield("Available founder beliefs" to numberOfBeliefsAvailable(BeliefType.Original))
+        yield("Available follower beliefs" to numberOfBeliefsAvailable(BeliefType.Collab))
     }
 
     @Readonly
@@ -329,10 +329,10 @@ class ReligionManager : IsPartOfGameInfoSerialization {
         if (religionState != ReligionState.Religion) return false // First found an actual religion
         if (!civInfo.isMajorCiv()) return false // Only major civs
 
-        if (numberOfBeliefsAvailable(BeliefType.Follower) == 0)
+        if (numberOfBeliefsAvailable(BeliefType.Collab) == 0)
             return false // Mod maker did not provide enough follower beliefs
 
-        if (numberOfBeliefsAvailable(BeliefType.Enhancer) == 0)
+        if (numberOfBeliefsAvailable(BeliefType.Subculture) == 0)
             return false // Mod maker did not provide enough enhancer beliefs
 
         return true
@@ -393,14 +393,14 @@ class ReligionManager : IsPartOfGameInfoSerialization {
         }
 
         if (enhancingReligion) {
-            chooseBeliefToAdd(BeliefType.Enhancer, 1)
+            chooseBeliefToAdd(BeliefType.Subculture, 1)
         }
         else {
-            chooseBeliefToAdd(BeliefType.Founder, 1)
+            chooseBeliefToAdd(BeliefType.Original, 1)
             if (shouldChoosePantheonBelief)
                 chooseBeliefToAdd(BeliefType.Pantheon, 1)
         }
-        chooseBeliefToAdd(BeliefType.Follower, 1)
+        //chooseBeliefToAdd(BeliefType.Collab, 1)
 
         civInfo.forEachMatchingUnique(UniqueType.FreeExtraBeliefs) { unique ->
             if (unique.params[2] == action) {

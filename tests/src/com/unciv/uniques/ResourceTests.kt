@@ -257,7 +257,7 @@ class ResourceTests {
     fun `Civ-wide resources can come from follower beliefs, and affect all cities`() {
         // given
         val religion = game.addReligion(civInfo)
-        val belief = game.createBelief(BeliefType.Follower, "Provides [1] [Iron]")
+        val belief = game.createBelief(BeliefType.Collab, "Provides [1] [Iron]")
         religion.addBeliefs(listOf(belief))
         city.population.setPopulation(1)
         city.religion.addPressure(religion.name, 1000)

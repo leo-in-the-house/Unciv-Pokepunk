@@ -180,7 +180,7 @@
 				"name": "Drama and Poetry",
 				"row": 3,
 				"quote": "With song and dance already popular among our people, many creatives have stepped up to create meaningful works of art to entertain the masses and spread our culture.",
-				"prerequisites": ["Music"]
+				"prerequisites": ["Music", "Textiles"]
 			},
 			{
 				"name": "Wheel",
@@ -204,7 +204,7 @@
 				"name": "Iron Working",
 				"row": 7,
 				"quote": "The rising rate of conflict between new empires has created the need to craft new weapons out of harder metals, from arrowheads to iron swords.",
-				"prerequisites": ["Bronze Working","Writing"]
+				"prerequisites": ["Textiles","Bronze Working"]
 			},
 			{
 				"name": "Heroism",

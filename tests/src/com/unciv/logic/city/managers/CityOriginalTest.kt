@@ -11,7 +11,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 
 @RunWith(BaseTestRunner::class)
-class CityFounderTest {
+class CityOriginalTest {
 
     private lateinit var civ: Civilization
     private val cityFounder = CityFounder()

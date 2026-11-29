@@ -33,7 +33,7 @@
 		"selectSound":"builder",
 		"uniques": [
 			"Unbuildable",
-			"Can build [{non-[Special]} {Land}] improvements on tiles",
+			"Can build [{non-[Special Improvement]} {Land}] improvements on tiles",
             "Remove [non-[Irremovable]] improvements from this tile <for all movement>",
 			"Automation is a primary action"
 		],
