@@ -138,9 +138,9 @@ internal class BaseRulesetValidator(
 
             checkUniqueToMisspelling(improvement, improvement.uniqueTo, lines)
 
-            for (terrain in improvement.terrainsCanBeBuiltOn)
-                if (!ruleset.terrains.containsKey(terrain) && terrain != "Land" && terrain != "Water")
-                    lines.add("${improvement.name} can be built on terrain $terrain which does not exist!", sourceObject = improvement)
+            for (terrainFilter in improvement.terrainsCanBeBuiltOn)
+                if (ruleset.terrains.values.none { it.matchesFilter(terrainFilter) })
+                    lines.add("${improvement.name} can be built on terrain $terrainFilter which does not exist!", sourceObject = improvement)
         }
     }
 
