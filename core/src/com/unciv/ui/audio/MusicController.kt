@@ -144,10 +144,14 @@ class MusicController {
     private var next: MusicTrackController? = null
 
     /** One entry only for 'overlay' tracks in addition to and independent of normal music */
+    @Volatile
     private var overlay: MusicTrackController? = null
     /** `overlay` state needs to be separate - but apart from Idle, which is `overlay==null`,
      *   it only needs to know whether a fade-out was meant as stop or as pause */
+    @Volatile
     private var overlayPausing = false
+    @Volatile
+    private var overlayStarted = false
 
     /** Keeps paths of recently played track to reduce repetition */
     private val musicHistory = ArrayDeque<String>(musicHistorySize)
@@ -644,20 +648,27 @@ class MusicController {
     /** Play [file], [optionally][fadeIn] fading in to [volume] then looping if [isLooping] is set */
     @Suppress("MemberVisibilityCanBePrivate")  // open to future use
     fun playOverlay(file: FileHandle, volume: Float, isLooping: Boolean, fadeIn: Boolean) {
-        // newMusic() is GL-thread-safe (no OpenAL calls), so loading can happen here on any thread.
-        // play() and dispose() make OpenAL calls, so those must run on the GL thread.
         val controller = MusicTrackController(volume, initialFadeVolume = if (fadeIn) 0f else 1f)
         controller.load(file) { newOverlay ->
             val oldOverlay = overlay
-            overlay = null
+            // Publish the new overlay and its "not started" marker *before* handing work to the GL thread
+            overlay = newOverlay
+            overlayStarted = false
             newOverlay.music?.isLooping = isLooping
             Concurrency.runOnGLThread {
                 oldOverlay?.clear()
-                newOverlay.play()
-                //todo Needs to be called even when no fade desired to correctly set state - Think about changing that
+                if (overlay !== newOverlay) {   // superseded while waiting for the GL thread
+                    newOverlay.clear()
+                    return@runOnGLThread
+                }
+                if (!newOverlay.play()) {
+                    newOverlay.clear()
+                    if (overlay === newOverlay) overlay = null
+                    return@runOnGLThread
+                }
                 newOverlay.startFade(MusicTrackController.State.FadeIn)
+                overlayStarted = true
             }
-            overlay = newOverlay
         }
     }
 
@@ -682,13 +693,18 @@ class MusicController {
 
     private fun MusicTrackController.overlayTick() {
         if (!timerTick().canPlay) return
-        if (!overlayPausing && !isPlaying())
-            clearOverlay()  // means FadeOut-to-stop finished
+        if (overlayPausing || !overlayStarted) return   // never dispose a voice that hasn't started
+        if (isPlaying()) return
+        // Dispose on the GL thread, and only if this is still the current overlay
+        Concurrency.runOnGLThread {
+            if (overlay == this) clearOverlay()
+        }
     }
 
     private fun clearOverlay() {
         overlay?.clear()
         overlay = null
+        overlayStarted = false
     }
 
     fun setOverlayVolume(volume: Float) {
