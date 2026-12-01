@@ -543,6 +543,21 @@ class CityStats(val city: City) {
             entry.faith *= statPercentBonusesSum.faith.toPercent()
         }
 
+        city.forEachMatchingUnique(UniqueType.CityStatPercentToStat, city.state, includeCivUniques = false) { unique ->
+            val fromStat = Stat.safeValueOf(unique.params[1])
+            val toStat = Stat.safeValueOf(unique.params[2]) 
+            if (fromStat != null && toStat != null && toStat != fromStat) {
+                val fromStatTotal = newFinalStatList.values.sumOf { it[fromStat].toDouble() }.toFloat()
+                val amountAdded = fromStatTotal * unique.params[0].toFloat() / 100f
+                if (fromStatTotal > 0f && amountAdded > 0f) {
+                    newFinalStatList.add(
+                        "${unique.getSourceNameForUser()}: [$fromStat] -> [$toStat]",
+                        Stats().apply { this[toStat] = amountAdded }
+                    )
+                }
+            }
+        }
+
         // AFTER we've gotten all the gold stats figured out, only THEN do we plonk that gold into Science
         if (city.getRuleset().modOptions.hasUnique(UniqueType.ConvertGoldToScience)) {
             val amountConverted = (newFinalStatList.values.sumOf { it.gold.toDouble() }
