@@ -129,7 +129,7 @@ object TargetHelper {
         if (tileCombatant is CityCombatant && tileCombatant.city.hasJustBeenConquered) return false
         if (!combatant.getCivInfo().isAtWarWith(tileCombatant.getCivInfo())) return false
 
-        if (combatant is MapUnitCombatant && combatant.isLandUnit() && combatant.isMelee() && tile.isWater &&
+        if (combatant is MapUnitCombatant && combatant.isLandUnit() && !combatant.unit.baseUnit.isAmphibiousUnit() && combatant.isMelee() && tile.isWater &&
             !combatant.getCivInfo().tech.unitsCanEmbark && !combatant.unit.cache.canMoveOnWater
         )
             return false

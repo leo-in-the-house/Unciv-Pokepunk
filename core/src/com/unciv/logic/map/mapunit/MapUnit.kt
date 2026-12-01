@@ -540,7 +540,7 @@ class MapUnit : IsPartOfGameInfoSerialization {
 
     @Readonly
     fun canFortify(ignoreAlreadyFortified: Boolean = false) = when {
-        baseUnit.isWaterUnit -> false
+        baseUnit.isWaterUnit && !baseUnit.isAmphibiousUnit() -> false
         isCivilian() -> false
         baseUnit.isAirUnit() -> false
         isEmbarked() -> false

@@ -530,6 +530,7 @@ enum class UniqueType(
     WithdrawsBeforeMeleeCombat("Withdraws before melee combat", UniqueTarget.Unit),
     WithdrawsBeforeRangedCombat("Withdraws before ranged combat", UniqueTarget.Unit),
     CannotCaptureCities("Unable to capture cities", UniqueTarget.Unit, UniqueTarget.Global),
+    CanCaptureCities("Can capture cities", UniqueTarget.Unit, UniqueTarget.Global),
     CannotPillage("Unable to pillage tiles", UniqueTarget.Unit, UniqueTarget.Global),
     
     // allow any unit to destory cities instead of capturing them, also allows non melee units to destroy cities

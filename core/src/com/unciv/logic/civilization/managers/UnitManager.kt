@@ -60,8 +60,8 @@ class UnitManager(val civInfo: Civilization) {
         // To allow cities on water tiles to be able to build water units.
         val canSpawnUnitOnWater = city?.isNaval() == true
         val cityToAddTo = when {
-            unit.isWaterUnit && canSpawnUnitOnWater -> city
-            unit.isWaterUnit ->
+            unit.isWaterUnit && !unit.isAmphibiousUnit() && canSpawnUnitOnWater -> city
+            unit.isWaterUnit && !unit.isAmphibiousUnit() ->
                 citiesNotInResistance.filter { it.isNaval() }.randomOrNull(rng) ?:
                 civInfo.cities.filter { it.isNaval() }.randomOrNull(rng)
             city != null -> city

@@ -759,15 +759,21 @@ class CityConstructions : IsPartOfGameInfoSerialization {
         tile: Tile? = null
     ): Boolean {
         // Support UniqueType.CreatesOneImprovement: it is active when getImprovementToCreate returns an improvement
-        val building = (construction as? Building) ?: return false
-        val improvementToPlace = building.getImprovementToCreate(city.getRuleset(), city.civ)
-        if (improvementToPlace != null) {
-            // If active without a predetermined tile to place the improvement on, automate a tile
-            val finalTile = tile
-                ?: Automation.getTileForConstructionImprovement(city, improvementToPlace)
-                ?: return false // This was never reached in testing
-            if (!tryPlaceCreateOneImprovementMarker(improvementToPlace, finalTile, building.name)) return false
-            // postBuildEvent does the rest by calling cityConstructions.applyCreateOneImprovement
+        if (construction is Building) {
+            val improvementToPlace = construction.getImprovementToCreate(city.getRuleset(), city.civ)
+            if (improvementToPlace != null) {
+                // If active without a predetermined tile to place the improvement on, automate a tile
+                val finalTile = tile
+                    ?: Automation.getTileForConstructionImprovement(city, improvementToPlace)
+                    ?: return false // This was never reached in testing
+                if (!tryPlaceCreateOneImprovementMarker(
+                        improvementToPlace,
+                        finalTile,
+                        construction.name
+                    )
+                ) return false
+                // postBuildEvent does the rest by calling cityConstructions.applyCreateOneImprovement
+            }
         }
 
         if (construction is Building) construction.construct(this)

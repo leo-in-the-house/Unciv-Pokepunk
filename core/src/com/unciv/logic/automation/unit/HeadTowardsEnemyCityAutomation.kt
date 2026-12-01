@@ -10,6 +10,7 @@ import com.unciv.logic.city.City
 import com.unciv.logic.map.mapunit.MapUnit
 import com.unciv.logic.map.mapunit.movement.PathsToTilesWithinTurn
 import com.unciv.logic.map.tile.Tile
+import com.unciv.models.ruleset.unique.UniqueType
 import yairm210.purity.annotations.Readonly
 
 object HeadTowardsEnemyCityAutomation {
@@ -50,7 +51,7 @@ object HeadTowardsEnemyCityAutomation {
             .sortedBy { it.value }.map { it.key } // sort the list by closeness to target - least is best!
 
         if (unit.baseUnit.isRanged()) // ranged units don't harm capturable cities, waste of a turn
-            enemyCitiesByPriority = enemyCitiesByPriority.filterNot { it.health == 1 }
+            enemyCitiesByPriority = enemyCitiesByPriority.filterNot { !unit.hasUnique(UniqueType.CanCaptureCities) && it.health == 1 }
 
         return enemyCitiesByPriority
     }

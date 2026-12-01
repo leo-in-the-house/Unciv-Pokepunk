@@ -978,7 +978,7 @@
             "Unbuildable", 
             "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
             "Only available <after adopting [Blue Archive]>",
-            //TODO: Can capture cities
+            "Can capture cities",
             "Triggers a [Kivotos Graduation] event <in [Knowledge] tiles> <by consuming this unit> <AI will always use>",
             "Never appears as a Barbarian unit",
             "No damage penalty for wounded units"

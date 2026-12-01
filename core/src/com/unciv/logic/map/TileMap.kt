@@ -716,7 +716,7 @@ class TileMap(initialCapacity: Int = 10) : IsPartOfGameInfoSerialization {
                 val allTiles get() = primary.asSequence() + secondary
             }
 
-            val isRestrictedLandUnit = unit.baseUnit.isLandUnit && !unit.cache.canMoveOnWater
+            val isRestrictedLandUnit = unit.baseUnit.isLandUnit && !unit.baseUnit.isAmphibiousUnit() && !unit.cache.canMoveOnWater
             var tryCount = 0
             val checkedCandidates = mutableSetOf<Tile>()
             var potentialCandidates = TileCandidates(isRestrictedLandUnit, getPassableNeighbours(currentTile).asIterable())

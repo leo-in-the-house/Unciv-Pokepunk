@@ -556,7 +556,7 @@ object UnitAutomation {
                 unit.getMaxMovement() * CLOSE_ENEMY_TURNS_AWAY_LIMIT
         )
         val closeEnemy = TargetHelper.getAttackableEnemies(unit, unitDistanceToTiles, tilesToCheck = unit.getTile().getTilesInDistance(CLOSE_ENEMY_TILES_AWAY_LIMIT).toList())
-            .filterNot { unitView.getBaseUnit().isRanged() && it.tileToAttack.isCityCenter() && it.tileToAttack.getCity()!!.health == 1 } // occurs fairly often probably because AI dumb
+            .filterNot { unitView.getBaseUnit().isRanged() && !unit.hasUnique(UniqueType.CanCaptureCities) && it.tileToAttack.isCityCenter() && it.tileToAttack.getCity()!!.health == 1 } // occurs fairly often probably because AI dumb
             .filter { unit.getDamageFromTerrain(it.tileToAttackFrom) <= 0 }  // Don't attack from a mountain or near enemy citadels
             .filter {
             // Ignore units that would 1-shot you if you attacked
@@ -689,7 +689,7 @@ object UnitAutomation {
 
 
         if (unitView.getBaseUnit().isRanged()) // ranged units don't harm capturable cities, waste of a turn
-            capturedCities = capturedCities.filterNot { it.health == 1 }
+            capturedCities = capturedCities.filterNot { !unit.hasUnique(UniqueType.CanCaptureCities) && it.health == 1 }
 
         val closestReachableCapturedCity = capturedCities
                 .map { it.getCenterTile() }
@@ -709,7 +709,7 @@ object UnitAutomation {
 
     private fun tryGarrisoningLandUnit(unitView: MapUnitView): Boolean {
         val unit = unitView.getUnit()
-        if (unit.baseUnit.isWaterUnit) return false // Water units don't count for Garrison bonus
+        if (unit.baseUnit.isWaterUnit && !unit.baseUnit.isAmphibiousUnit()) return false // Water units don't count for Garrison bonus
         val citiesWithoutGarrison = unit.civ.cities.filter {
             val centerTile = it.getCenterTile()
             centerTile.militaryUnit == null

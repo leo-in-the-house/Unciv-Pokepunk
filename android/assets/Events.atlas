@@ -80,16 +80,23 @@ EventImages/Breed Tauroses
   orig: 638, 500
   offset: 0, 0
   index: -1
+EventImages/Kivotos Graduation
+  rotate: false
+  xy: 814, 221
+  size: 400, 283
+  orig: 400, 283
+  offset: 0, 0
+  index: -1
 EventImages/Searching the Land
   rotate: false
-  xy: 814, 194
+  xy: 1460, 702
   size: 400, 310
   orig: 400, 310
   offset: 0, 0
   index: -1
 EventImages/Tax Collection
   rotate: false
-  xy: 1460, 702
+  xy: 1460, 384
   size: 400, 310
   orig: 400, 310
   offset: 0, 0

@@ -221,7 +221,7 @@ object Nuke {
             val attackContext = GameContext(attacker.getCivInfo(), ourCombatant = attacker, theirCombatant = CityCombatant(city), tile = tile)
             buildingModifier = city.getAggregateModifier(UniqueType.GarrisonDamageFromNukes)
             doNukeExplosionDamageToCity(city, nukeStrength, damageModifierFromMissingResource, attackContext)
-            Battle.postBattleNotifications(attacker, CityCombatant(city), city.getCenterTile())
+            Battle.postBattleNotifications(attacker, CityCombatant(city), city.getCenterTile(), canRangedCapture = false)
             Battle.destroyIfDefeated(city.civ, attacker.getCivInfo(), city.location.toHexCoord())
         }
 
@@ -242,7 +242,7 @@ object Nuke {
             } else {
                 defender.takeDamage(damage)
             }
-            Battle.postBattleNotifications(attacker, defender, defender.getTile())
+            Battle.postBattleNotifications(attacker, defender, defender.getTile(), canRangedCapture = false)
             Battle.destroyIfDefeated(defender.getCivInfo(), attacker.getCivInfo())
         }
 

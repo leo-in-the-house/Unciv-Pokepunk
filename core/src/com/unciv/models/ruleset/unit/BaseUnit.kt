@@ -281,7 +281,7 @@ class BaseUnit : RulesetObject(), INonPerpetualConstruction {
 
         val stateForConditionals = city?.state ?: civ.state
 
-        if (city != null && isWaterUnit && !city.isNaval())
+        if (city != null && isWaterUnit && !isAmphibiousUnit() && !city.isNaval())
             yield(RejectionReasonType.WaterUnitsInCoastalCities.toInstance())
 
         for (unique in getMatchingUniques(UniqueType.OnlyAvailable, GameContext.IgnoreConditionals))
@@ -657,7 +657,7 @@ class BaseUnit : RulesetObject(), INonPerpetualConstruction {
         var rangedPower = attackStrength.toFloat().pow(1.45f)
 
         // Value ranged naval units less
-        if (isWaterUnit) {
+        if (isWaterUnit && !isAmphibiousUnit()) {
             rangedPower /= 2
         }
         if (rangedPower > 0)

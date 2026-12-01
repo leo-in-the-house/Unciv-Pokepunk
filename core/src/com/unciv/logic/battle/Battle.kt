@@ -125,6 +125,7 @@ object Battle {
         if (hasWithdrawnFromRanged(attacker, defender, attackedTile)) return interceptDamage
 
         val isAlreadyDefeatedCity = defender is CityCombatant && defender.isDefeated()
+        val canRangedCapture = canRangedCaptureCity(attacker, defender, isAlreadyDefeatedCity)
 
         val extraRangedAttackDamage = tryExtraRangedAttack(attacker, defender, attackedTile)
 
@@ -137,13 +138,13 @@ object Battle {
         val captureMilitaryUnitSuccess = BattleUnitCapture.tryCaptureMilitaryUnit(attacker, defender, attackedTile)
 
         if (!captureMilitaryUnitSuccess) // capture creates a new unit, but `defender` still is the original, so this function would still show a kill message
-            postBattleNotifications(attacker, defender, attackedTile, attacker.getTile(), damageDealt)
+            postBattleNotifications(attacker, defender, attackedTile, attacker.getTile(), damageDealt, canRangedCapture)
 
         if (defender.getCivInfo().isBarbarian && attackedTile.isBarbarianEncampment())
             defender.getCivInfo().gameInfo.barbarians.campAttacked(attackedTile.position)
 
         // This needs to come BEFORE the move-to-tile, because if we haven't conquered it we can't move there =)
-        handleCityDefeated(defender, attacker)
+        handleCityDefeated(defender, attacker, canRangedCapture)
 
         
         // Add culture when defeating a barbarian when Honor policy is adopted, gold from enemy killed when honor is complete
@@ -169,7 +170,7 @@ object Battle {
 
         // Should be called after tryCaptureUnit(), as that might spawn a unit on the tile we go to
         if (!captureMilitaryUnitSuccess)
-            postBattleMoveToAttackedTile(attacker, defender, attackedTile)
+            postBattleMoveToAttackedTile(attacker, defender, attackedTile, canRangedCapture)
 
         reduceAttackerMovementPointsAndAttacks(attacker, defender, attackedTile)
 
@@ -204,10 +205,12 @@ object Battle {
             triggerDefeatUniques(attacker, defender, attackedTile)
         }
     }
-
-    private fun handleCityDefeated(defender: ICombatant, attacker: ICombatant) {
-        if (!defender.isDefeated() || defender !is CityCombatant || attacker !is MapUnitCombatant || 
-            (!attacker.isMelee() && !attacker.unit.hasUnique(UniqueType.CanDestroyCities, checkCivInfoUniques = true))
+    
+    private fun handleCityDefeated(defender: ICombatant, attacker: ICombatant, canRangedCapture: Boolean) {
+        if (!defender.isDefeated() || defender !is CityCombatant || attacker !is MapUnitCombatant ||
+            (!attacker.isMelee()
+                && !attacker.unit.hasUnique(UniqueType.CanDestroyCities, checkCivInfoUniques = true)
+                && !canRangedCapture)
             || attacker.unit.hasUnique(UniqueType.CannotCaptureCities, checkCivInfoUniques = true)
         ) return
 
@@ -251,6 +254,22 @@ object Battle {
             attacker.unit.destroy() // Remove the barbarian
         } else
             conquerCity(defender.city, attacker)
+    }
+
+    @Readonly
+    private fun canRangedCaptureCity(
+        attacker: ICombatant,
+        defender: ICombatant,
+        cityWasAlreadyDefeated: Boolean
+    ): Boolean {
+        if (attacker !is MapUnitCombatant) return false
+        if (defender !is CityCombatant) return false
+        if (!cityWasAlreadyDefeated) return false
+        if (!attacker.isRanged() || attacker.isAirUnit()) return false
+        if (attacker.getCivInfo().isBarbarian) return false
+        if (attacker.unit.hasUnique(UniqueType.CannotCaptureCities, checkCivInfoUniques = true)) return false
+        if (!attacker.unit.hasUnique(UniqueType.CanCaptureCities, checkCivInfoUniques = true)) return false
+        return attacker.unit.movement.canReachInCurrentTurn(defender.getTile())
     }
 
     private fun triggerCombatUniques(attacker: ICombatant, defender: ICombatant, attackedTile: Tile) {
@@ -519,7 +538,8 @@ object Battle {
         defender: ICombatant,
         attackedTile: Tile,
         attackerTile: Tile? = null,
-        damageDealt: DamageDealt? = null
+        damageDealt: DamageDealt? = null,
+        canRangedCapture: Boolean
     ) {
         if (attacker.getCivInfo() == defender.getCivInfo()) return
 
@@ -531,7 +551,7 @@ object Battle {
                 NotificationIcon.War to "has attacked"
             defender.isCity() && attacker.isMelee() && attacker.getCivInfo().isBarbarian ->
                 NotificationIcon.War to "has raided"
-            defender.isCity() && attacker.isMelee() ->
+            defender.isCity() && (attacker.isMelee() || canRangedCapture) ->
                 NotificationIcon.War to "has captured"
             else ->
                 NotificationIcon.Death to "has destroyed"
@@ -542,7 +562,7 @@ object Battle {
 
         val defenderString =
                 if (defender.isCity())
-                    if (defender.isDefeated() && attacker.isRanged()) "the defence of [" + defender.getName() + "]"
+                    if (defender.isDefeated() && attacker.isRanged() && !canRangedCapture) "the defence of [" + defender.getName() + "]"
                     else "[" + defender.getName() + "]"
                 else defender.getNotificationDisplay("our ")
 
@@ -566,8 +586,8 @@ object Battle {
     }
 
 
-    private fun postBattleMoveToAttackedTile(attacker: ICombatant, defender: ICombatant, attackedTile: Tile) {
-        if (!attacker.isMelee()) return
+    private fun postBattleMoveToAttackedTile(attacker: ICombatant, defender: ICombatant, attackedTile: Tile, canRangedCapture: Boolean) {
+        if (!attacker.isMelee() && !canRangedCapture) return
         if (!defender.isDefeated() && defender.getCivInfo() != attacker.getCivInfo()) return
         if (attacker !is MapUnitCombatant) return
         if (attacker.unit.cache.cannotMove) return

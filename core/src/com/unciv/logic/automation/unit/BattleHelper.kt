@@ -104,7 +104,11 @@ object BattleHelper {
         val attackerUnit = MapUnitCombatant(attacker)
         val cityUnit = CityCombatant(city)
         
-        val canCaptureCity = attacker.baseUnit.isMelee() && !attacker.hasUnique(UniqueType.CannotCaptureCities)
+        val canCaptureCity = !attacker.hasUnique(UniqueType.CannotCaptureCities) &&
+            (attacker.baseUnit.isMelee() ||
+                (attacker.baseUnit.isRanged()
+                    && attacker.hasUnique(UniqueType.CanCaptureCities)
+                    && attacker.movement.canReachInCurrentTurn(city.getCenterTile())))
         if (city.health == 1)
             return if (canCaptureCity) 10000 // Capture the city immediately!
             else 0 // No reason to attack, we won't make any difference

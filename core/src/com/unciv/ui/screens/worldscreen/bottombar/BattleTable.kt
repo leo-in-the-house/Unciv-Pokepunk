@@ -225,8 +225,13 @@ class BattleTable(val worldScreen: WorldScreen) : Table() {
         }
 
         val defenderIsCivilian = defender is MapUnitCombatantView && defender.getUnitView().isCivilian()
-        if (!attacker.isRanged() &&
-                (defenderIsCivilian || defender.isCity() && defender.isDefeated())) {
+        val canRangedCapture = attacker.isRanged() && defender.isCity() && defender.isDefeated() &&
+            attacker is MapUnitCombatantView &&
+            attacker.hasUnique(UniqueType.CanCaptureCities) &&
+            attacker.getUnitView().getUnit().movement.canReachInCurrentTurn(defender.getTile().getTile())
+
+        if ((!attacker.isRanged() && (defenderIsCivilian || defender.isCity() && defender.isDefeated()))
+            || canRangedCapture) {
             add()
             val defeatedText = when {
                 !defenderIsCivilian -> "Occupied!"

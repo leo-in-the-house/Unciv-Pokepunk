@@ -1283,6 +1283,9 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 ??? example  "Unable to capture cities"
 	Applicable to: Global, Unit
 
+??? example  "Can capture cities"
+	Applicable to: Global, Unit
+
 ??? example  "Unable to pillage tiles"
 	Applicable to: Global, Unit
 
@@ -2080,6 +2083,11 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 
 	Applicable to: Building
 
+??? example  "[positiveAmount]% of [stat] generated in this city is added to [stat]"
+	Example: "[3]% of [Culture] generated in this city is added to [Culture]"
+
+	Applicable to: Building
+
 ??? example  "Removes extra unhappiness from annexed cities"
 	Applicable to: Building
 
@@ -2552,7 +2560,13 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 ??? example  "Withdraws before melee combat"
 	Applicable to: Unit
 
+??? example  "Withdraws before ranged combat"
+	Applicable to: Unit
+
 ??? example  "Unable to capture cities"
+	Applicable to: Global, Unit
+
+??? example  "Can capture cities"
 	Applicable to: Global, Unit
 
 ??? example  "Unable to pillage tiles"
