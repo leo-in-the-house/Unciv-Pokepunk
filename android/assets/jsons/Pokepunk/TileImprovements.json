@@ -1020,6 +1020,50 @@
             }
         ]
 	},
+	// Belief building improvements
+	{
+		"name": "Basilicom",
+		"terrainsCanBeBuiltOn": ["Land","Hill","Rich Soil"],
+		"turnsToBuild": 0,
+		"buildSound": "basilicom",
+		"uniques": [
+			"Urban Improvement",
+			"Irremovable",
+			"Will not be replaced by automated units",
+			"Turn this tile into a [Urban] tile",
+			"Pillaging this improvement yields approximately [+100 Gold]",
+			"Can only be built <in [{Flat} {resourceless}] tiles> <in tiles adjacent to [Urban] tiles>"
+		],
+		"shortcutKey": "F",
+		 "civilopediaText": [
+            {
+                "text": "Urban building that must be built in flat land.  Tied to a building with the same name in the city.  If pillaged, the building will be disabled until repaired (on the tile improvement by a worker unit)."
+            }
+        ]
+	},
+	{
+		"name": "Fire Emblem Castle",
+		"terrainsCanBeBuiltOn": ["Land","Hill","Rich Soil"],
+		"turnsToBuild": 0,
+		"buildSound": "fire_emblem_castle",
+		"uniques": [
+			"Urban Improvement",
+			"Irremovable",
+			"Will not be replaced by automated units",
+			"Turn this tile into a [Urban] tile",
+			"Adjacent enemy units ending their turn take [30] damage",
+			"Gives a defensive bonus of [100]%",
+			"Gain control over [all] tiles in a [1]-tile radius",
+			"Pillaging this improvement yields approximately [+10 Gold]",
+			"Can only be built <in [{Flat} {resourceless}] tiles> <in tiles adjacent to [Urban] tiles>"
+		],
+		"shortcutKey": "F",
+		 "civilopediaText": [
+            {
+                "text": "Urban building that must be built in flat land.  Claims adjacent tiles, provides defensive bonuses, and damages nearby enemies.  Tied to a building with the same name in the city.  If pillaged, the building will be disabled until repaired (on the tile improvement by a worker unit)."
+            }
+        ]
+	},
 	// Wonder improvements
 	// Unbuildable improvements
 	{

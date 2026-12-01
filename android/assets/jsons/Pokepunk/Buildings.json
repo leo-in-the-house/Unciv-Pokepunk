@@ -485,6 +485,49 @@
             }
         ]
 	},
+	//Belief Buildings
+	{
+		"name": "Basilicom",
+		"buildSound": "basilicom",
+		"cost": 100,
+		"hurryCostModifier": 25,
+		"specialistSlots": { "Worshipper": 4 },
+		"maintenance": 4,
+		"uniques": [
+            "Unbuildable", 
+            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "Only available <after adopting [Hyperdimension Neptunia]>",
+			"[+10]% [Faith] from every [Gold] <in this city>",
+			"Creates a [Basilicom] improvement on a specific tile",
+			"Comment [Must be built on a flat, featureless or hilly land tile.]"
+		],
+		 "civilopediaText": [
+            {
+                "text": "Urban building that can be built anywhere, in flat land, only available to devotees of Hyperdimension Neptunia.  Gains +10% Faith in this city for every Gold building."
+            }
+        ]
+	},
+	{
+		"name": "Fire Emblem Castle",
+		"buildSound": "fire_emblem_castle",
+		"cost": 150,
+		"hurryCostModifier": 25,
+		"specialistSlots": { "Castle Servant": 3 },
+		"maintenance": 4,
+		"uniques": [
+            "Unbuildable", 
+            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "Only available <after adopting [Fire Emblem]>",
+			"New [Hero] units start with [15] XP [in this city]",
+			"Creates a [Fire Emblem Castle] improvement on a specific tile",
+			"Comment [Must be built on a flat, featureless or hilly land tile.]"
+		],
+		 "civilopediaText": [
+            {
+                "text": "Urban building that can be built anywhere, in flat land, only available to devotees of Fire Emblem.  Claims adjacent tiles, provides powerful defensive bonuses to the unit over the tile, damages enemies near the improvement, and provides bonus XP to newly trained heroes in this city."
+            }
+        ]
+	},
 	//Projects
 	{
 		"name": "Search the Land",

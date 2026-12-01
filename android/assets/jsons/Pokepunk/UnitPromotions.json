@@ -251,6 +251,17 @@
 		"outerColor": [255, 255, 255]
 	},
 	////////////////////
+	// Special Unit Promotions
+	////////////////////
+	{
+		"name": "Oripathy",
+		"uniques": [
+			"[100]% Attack Strength",
+			"[This Unit] takes [20] damage <when attacking> <upon entering combat>"
+		]
+	},
+
+	////////////////////
 	// Instant effects
 	////////////////////
 

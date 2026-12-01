@@ -203,7 +203,8 @@ class UnitUpgradeManager(val unit: MapUnit) {
         if (newUnit.isFortified() && !newUnit.canFortify(ignoreAlreadyFortified = true))
             newUnit.action = null
         // wake up from Guarding if can't Withdraw
-        if (newUnit.isGuarding() && !newUnit.hasUnique(UniqueType.WithdrawsBeforeMeleeCombat))
+        if (newUnit.isGuarding() && !newUnit.hasUnique(UniqueType.WithdrawsBeforeMeleeCombat)
+            && !newUnit.hasUnique(UniqueType.WithdrawsBeforeRangedCombat))
             newUnit.action = null
         // Re-escort if it was escorting
         if (newUnit.currentTile.position == position && wasEscorting)

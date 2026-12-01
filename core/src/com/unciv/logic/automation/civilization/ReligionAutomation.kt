@@ -6,6 +6,7 @@ import com.unciv.logic.civilization.Civilization
 import com.unciv.logic.civilization.managers.ReligionState
 import com.unciv.logic.map.tile.Tile
 import com.unciv.models.Counter
+import com.unciv.models.Religion
 import com.unciv.models.ruleset.Belief
 import com.unciv.models.ruleset.BeliefType
 import com.unciv.models.ruleset.unique.GameContext
@@ -445,17 +446,22 @@ object ReligionAutomation {
         val rng = civInfo.state.stateBasedRandom("ReligionAutomation.foundReligion")
         val usedReligions = civInfo.gameInfo.religions.values.mapTo(mutableSetOf()) { it.name }
         val availableReligions = civInfo.gameInfo.ruleset.religions.filterNot { it in usedReligions }
+
+        // Same order as the human picker: choose beliefs first, found afterwards
+        val beliefsToChoose = civInfo.religionManager.getBeliefsToChooseAtFounding()
+        val chosenBeliefs = chooseBeliefs(civInfo, beliefsToChoose).toList()
+        val matchedReligion = Religion.getMatchingReligionType(chosenBeliefs, civInfo.gameInfo)
+
         val favoredReligion = civInfo.nation.favoredReligion?.takeIf { it in availableReligions }
-        val allFavoredReligions = civInfo.gameInfo.civilizations.mapNotNullTo(mutableSetOf()) { it.nation.favoredReligion}
+        val allFavoredReligions = civInfo.gameInfo.civilizations.mapNotNullTo(mutableSetOf()) { it.nation.favoredReligion }
         val nonFavoredReligions = availableReligions.filterNot { it in allFavoredReligions }
-        val chosenReligion = favoredReligion
-            ?: nonFavoredReligions.randomOrNull(rng) // allow other civs to found their own favoured religion when possible
+        val chosenReligion = matchedReligion
+            ?: favoredReligion
+            ?: nonFavoredReligions.randomOrNull(rng)
             ?: availableReligions.randomOrNull(rng)
-            ?: return // Wait what? How did we pass the checking when using a great prophet but not this?
+            ?: return
 
-        civInfo.religionManager.foundReligion(chosenReligion, chosenReligion)
-
-        val chosenBeliefs = chooseBeliefs(civInfo, civInfo.religionManager.getBeliefsToChooseAtFounding()).toList()
+        civInfo.religionManager.foundReligion(chosenReligion, chosenReligion)   // default name == type name
         civInfo.religionManager.chooseBeliefs(chosenBeliefs)
     }
 
@@ -493,7 +499,7 @@ object ReligionAutomation {
 
     @Readonly
     private fun pickBeliefOfType(civInfo: Civilization, beliefType: BeliefType, additionalBeliefsToExclude: HashSet<Belief> = hashSetOf()): Belief? {
-        return civInfo.gameInfo.ruleset.beliefs.values
+        val availableBeliefs = civInfo.gameInfo.ruleset.beliefs.values
             .filter {
                 (it.type == beliefType || beliefType == BeliefType.Any)
                     && !additionalBeliefsToExclude.contains(it)
@@ -502,9 +508,25 @@ object ReligionAutomation {
                         .none { unique -> !unique.conditionalsApply(civInfo.state) }
                     && it.getMatchingUniques(UniqueType.Unavailable, civInfo.state).none()
             }
-            .maxByOrNull { rateBelief(civInfo, it) }
+
+        if (beliefType == BeliefType.Original) {
+            val favoredOriginalBelief = getFavoredOriginalBelief(civInfo)
+            if (favoredOriginalBelief != null && favoredOriginalBelief in availableBeliefs)
+                return favoredOriginalBelief
+        }
+
+        return availableBeliefs.maxByOrNull { rateBelief(civInfo, it) }
     }
 
+    /** The Original belief named after the nation's favored religion, or null if it can't be picked. */
+    @Readonly
+    private fun getFavoredOriginalBelief(civInfo: Civilization): Belief? {
+        val favoredReligion = civInfo.nation.favoredReligion ?: return null
+        if (favoredReligion !in civInfo.gameInfo.ruleset.religions 
+            || favoredReligion in civInfo.gameInfo.religions.keys) return null
+        return civInfo.gameInfo.ruleset.beliefs[favoredReligion]
+            ?.takeIf { it.type == BeliefType.Original }
+    }
 
     //endregion
 }

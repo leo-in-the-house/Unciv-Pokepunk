@@ -1095,5 +1095,19 @@
 				"text": "OK"
 			}
 		]
+	},
+	
+	{
+		"name": "Kivotos Graduation",
+		"text": "Your student has successfully graduated, turning into a new Great Person!",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "OK",
+				"uniques": [
+					"Free [Great Person] appears"
+				]
+			}
+		]
 	}
 ]

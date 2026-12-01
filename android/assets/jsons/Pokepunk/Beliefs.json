@@ -174,6 +174,56 @@
         "uniques": ["[+1 Faith, +1 Culture] from every [Crystallic] <in cities with a [Temple]>",
         "Sacred Terrain: [Crystallic]"]
     },
+///////////////////////////////////////// Original beliefs //////////////////////////////////////////
+
+    {
+        "name": "Touhou Project",
+        "type": "Original",
+        "uniques": ["[+1 Faith] [in this city] <for every [[Followers of this Religion] in [in this city] Cities]>"]
+    },
+    {
+        "name": "Hyperdimension Neptunia",
+        "type": "Original",
+        "uniques": ["May buy [Gold] buildings with [Faith] [in this city]"]
+    },
+    {
+        "name": "Arknights",
+        "type": "Original",
+        "uniques": ["[All] Units adjacent to this city heal [+50] HP per turn when healing"]
+    },
+    {
+        "name": "Blue Archive",
+        "type": "Original",
+        "uniques": ["[+50]% Great Person generation [in this city]"]
+    },
+    {
+        "name": "Fire Emblem",
+        "type": "Original",
+        "uniques": ["Earn [50]% of [Military] unit's [Strength] as [Faith] when killed within 4 tiles of a city following this religion",
+                    "Earn [50]% of [Military] unit's [Strength] as [Gold] when killed within 4 tiles of a city following this religion"]
+    },
+    /*{
+        "name": "Pilgrimage",
+        "type": "Original",
+        "uniques": ["[+2 Faith] for each global city following this religion"]
+    },
+    {
+        "name": "Tithe",
+        "type": "Original",
+        "uniques": ["[+1 Gold] from every [4] global followers [in all cities]"]
+    },
+    {
+        "name": "World Church",
+        "type": "Original",
+        "uniques": ["[+1 Culture] from every [5] global followers [in foreign cities]"]
+    },
+    {
+        "name": "Papal Primacy",
+        "type": "Original",
+        "uniques": ["Resting point for Influence with City-States following this religion [+15]",
+            "[-100]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [2]>",
+            "[-50]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [4]>"]
+    },*/
 ///////////////////////////////////////// Follower beliefs /////////////////////////////////////////
     {
         "name": "Asceticism",
@@ -214,55 +264,6 @@
         "name": "Swords into Ploughshares",
         "type": "Collab",
         "uniques": ["[+15]% growth [in this city] <when not at war>"]
-    },
-///////////////////////////////////////// Founder beliefs //////////////////////////////////////////
-
-    {
-        "name": "Ceremonial Burial",
-        "type": "Original",
-        "uniques": ["[+1 Happiness] for each global city following this religion"]
-    },
-    {
-        "name": "Church Property",
-        "type": "Original",
-        "uniques": ["[+2 Gold] for each global city following this religion"]
-    },
-    {
-        "name": "Initiation Rites",
-        "type": "Original",
-        "uniques": ["[+100 Gold] when a city adopts this religion for the first time <(modified by game speed)>"]
-    },
-    {
-        "name": "Interfaith Dialogue",
-        "type": "Original",
-        "uniques": ["When spreading religion to a city, gain [10] times the amount of followers of other religions as [Science]"]
-    },
-    {
-        "name": "Papal Primacy",
-        "type": "Original",
-        "uniques": ["Resting point for Influence with City-States following this religion [+15]",
-            "[-100]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [2]>",
-            "[-50]% weight to this choice for AI decisions <when number of [Remaining [City-State] Civilizations] is less than [4]>"]
-    },
-    {
-        "name": "Peace Loving",
-        "type": "Original",
-        "uniques": ["[+1 Happiness] from every [5] global followers [in non-enemy foreign cities]"]
-    },
-    {
-        "name": "Pilgrimage",
-        "type": "Original",
-        "uniques": ["[+2 Faith] for each global city following this religion"]
-    },
-    {
-        "name": "Tithe",
-        "type": "Original",
-        "uniques": ["[+1 Gold] from every [4] global followers [in all cities]"]
-    },
-    {
-        "name": "World Church",
-        "type": "Original",
-        "uniques": ["[+1 Culture] from every [5] global followers [in foreign cities]"]
     },
 
     ////////////////////////////////////// Enhancer beliefs ///////////////////////////////////////

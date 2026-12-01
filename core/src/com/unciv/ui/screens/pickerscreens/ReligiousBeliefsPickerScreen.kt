@@ -2,6 +2,7 @@ package com.unciv.ui.screens.pickerscreens
 
 import com.badlogic.gdx.graphics.Color
 import com.badlogic.gdx.scenes.scene2d.ui.Button
+import com.badlogic.gdx.scenes.scene2d.ui.Label
 import com.badlogic.gdx.scenes.scene2d.ui.Table
 import com.badlogic.gdx.utils.Align
 import com.unciv.Constants
@@ -28,8 +29,8 @@ import com.unciv.ui.popups.AskTextPopup
 class ReligiousBeliefsPickerScreen (
     choosingCiv: Civilization,
     numberOfBeliefsCanChoose: Counter<BeliefType>,
-    pickIconAndName: Boolean
-): ReligionPickerScreenCommon(choosingCiv, disableScroll = true) {
+    private val pickIconAndName: Boolean
+) : ReligionPickerScreenCommon(choosingCiv, disableScroll = true) {
     // Roughly follows the layout of the original (although I am not very good at UI designing, so please improve this)
 
     private val topReligionIcons = Table() // Top of the layout, contains icons for religions
@@ -52,7 +53,18 @@ class ReligiousBeliefsPickerScreen (
     private var leftSelection = Selection()
     private var leftSelectedIndex = -1
     private var rightSelection = Selection()
+    
+    //set while the type is dictated by a chosen Original belief
+    private var lockedReligionType: String? = null
+    private val isReligionTypeLocked get() = lockedReligionType != null
 
+    // Needed so the lock can update buttons created in setupChoosableReligionIcons()
+    private val religionIconButtons = LinkedHashMap<String, Button>()  // name -> button
+    private val religionIconOffsets = HashMap<String, Float>()         // name -> x in iconsTable
+    private var religionIconScrollPane: AutoScrollPane? = null
+    private lateinit var religionDescriptionLabel: Label
+    private lateinit var changeReligionNameButton: Button
+    
     private val currentReligion = choosingCiv.religionManager.religion
         ?: Religion("None", gameInfo, choosingCiv, gameInfo.turns)
 
@@ -64,6 +76,7 @@ class ReligiousBeliefsPickerScreen (
         else setupVisibleReligionIcons()
 
         updateLeftTable()
+        updateReligionLock()
 
         middlePanes.add(leftScrollPane)
         middlePanes.addSeparatorVertical()
@@ -90,35 +103,30 @@ class ReligiousBeliefsPickerScreen (
     }
 
     private fun setupChoosableReligionIcons() {
-        val descriptionLabel = "Choose an Icon and name for your Religion".toLabel()
+        religionDescriptionLabel = "Choose an Icon and name for your Religion".toLabel()
 
-        fun changeDisplayedReligionName(newReligionName: String) {
-            displayName = newReligionName
-            rightSideButton.label = "Found [$newReligionName]".toLabel()
-            descriptionLabel.setText(newReligionName.tr())
-        }
-
-        val changeReligionNameButton = Button(
+        changeReligionNameButton = Button(
             ImageGetter.getImage("OtherIcons/Pencil").apply { this.color = ImageGetter.CHARCOAL }.surroundWithCircle(30f),
             skin
         )
 
         addIconsScroll { button, religionName ->
             button.onClickSelect(iconSelection, null) {
+                if (isReligionTypeLocked) return@onClickSelect   // belt & braces, buttons are disabled anyway
                 changeDisplayedReligionName(religionName)
                 this.religionName = religionName
                 changeReligionNameButton.enable()
-
                 checkAndEnableRightSideButton()
             }
         }
 
         val labelTable = Table()
-        labelTable.add(descriptionLabel).pad(5f)
+        labelTable.add(religionDescriptionLabel).pad(5f)
         labelTable.add(changeReligionNameButton).pad(5f).row()
         topReligionIcons.add(labelTable).center().pad(5f).row()
 
         changeReligionNameButton.onClick {
+            if (isReligionTypeLocked) return@onClick
             AskTextPopup(
                 this,
                 label = "Choose a name for your religion",
@@ -136,6 +144,12 @@ class ReligiousBeliefsPickerScreen (
         changeReligionNameButton.disable()
     }
 
+    private fun changeDisplayedReligionName(newReligionName: String) {
+        displayName = newReligionName
+        rightSideButton.label = "Found [$newReligionName]".toLabel()
+        religionDescriptionLabel.setText(newReligionName.tr())
+    }
+
     private fun setupVisibleReligionIcons() {
         topReligionIcons.clear()
         religionName = currentReligion.name
@@ -148,30 +162,31 @@ class ReligiousBeliefsPickerScreen (
     }
 
     private fun addIconsScroll(buttonSetup: (Button, String)->Unit) {
+        var offset = 0f
         var scrollTo = 0f
         val iconsTable = Table()
         iconsTable.align(Align.center)
 
         for (religionName in ruleset.religions) {
-            if (religionName == this.religionName)
-                scrollTo = iconsTable.packIfNeeded().prefWidth
+            religionIconOffsets[religionName] = offset
+            if (religionName == this.religionName) scrollTo = offset
             val button = Button(ImageGetter.getReligionPortrait(religionName, 60f), skin)
+            religionIconButtons[religionName] = button
             buttonSetup(button, religionName)
             if (religionName == this.religionName) button.disable(Color(greenDisableColor))
-            else if (gameInfo.religions.keys.any { it == religionName }) button.disable(
-                redDisableColor
-            )
+            else if (gameInfo.religions.keys.any { it == religionName }) button.disable(redDisableColor)
             iconsTable.add(button).pad(5f)
+            offset = iconsTable.packIfNeeded().prefWidth   // same value the old code used for scrollTo
         }
         iconsTable.row()
 
-        AutoScrollPane(iconsTable, skin).apply {
+        religionIconScrollPane = AutoScrollPane(iconsTable, skin).apply {
             setScrollingDisabled(false, true)
             setupFadeScrollBars(0f, 0f)  // only way to "remove" scrollbar
             setScrollbarsOnTop(true) // don't waste space on scrollbar
             topReligionIcons.add(this).padBottom(10f).row()
             layout()
-            scrollX = scrollTo - (width - 70f) / 2  // 70 = button width incl pad
+            scrollX = scrollTo - (width - 70f) / 2// 70 = button width incl pad
         }
     }
 
@@ -232,6 +247,7 @@ class ReligiousBeliefsPickerScreen (
                     beliefButton.onClickSelect(rightSelection, belief) {
                         beliefsToChoose[leftButtonIndex].belief = belief
                         updateLeftTable()
+                        updateReligionLock()
                         checkAndEnableRightSideButton()
                     }
             }
@@ -269,5 +285,50 @@ class ReligiousBeliefsPickerScreen (
             leftSelectedIndex = index
             loadRightTable(beliefType, index)
         }
+    }
+
+    /** Auto-selects and locks the religion type matching a chosen Original belief, and unlocks when it no longer matches. */
+    private fun updateReligionLock() {
+        if (!pickIconAndName) return   // Enhance / Reform screens have no editable type or name
+
+        val matched = Religion.getMatchingReligionType(beliefsToChoose.mapNotNull { it.belief }, gameInfo)
+        if (matched == lockedReligionType) return
+
+        lockedReligionType = matched
+        if (matched != null) {
+            iconSelection.clear()
+            religionName = matched
+            changeDisplayedReligionName(matched)   // type + display name + "Found [...]" label
+            changeReligionNameButton.disable()
+        } else if (religionName != null) {
+            // Leaving the auto-selected type/name in place; player may now change either again
+            changeReligionNameButton.enable()
+        }
+        updateReligionIconStates()
+        scrollReligionIconsTo(matched)
+    }
+
+    private fun updateReligionIconStates() {
+        if (!pickIconAndName) return
+        for ((name, button) in religionIconButtons) {
+            when {
+                isReligionTypeLocked && name == lockedReligionType -> button.disable(Color(greenDisableColor)) // selected
+                isReligionTypeLocked -> button.disable(Color.GRAY)                                            // locked out
+                name == religionName -> button.disable(Color(greenDisableColor))
+                name in gameInfo.religions.keys -> button.disable(redDisableColor)
+                else -> {
+                    button.enable()
+                    button.color = Color.WHITE   // Button.enable() does not reset the tint
+                }
+            }
+        }
+    }
+
+    private fun scrollReligionIconsTo(name: String?) {
+        val scrollPane = religionIconScrollPane ?: return
+        val offset = religionIconOffsets[name] ?: return
+        scrollPane.layout()
+        scrollPane.scrollX = offset - (scrollPane.width - 70f) / 2
+        scrollPane.updateVisualScroll()
     }
 }

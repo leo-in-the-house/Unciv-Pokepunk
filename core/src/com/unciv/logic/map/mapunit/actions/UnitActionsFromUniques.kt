@@ -184,7 +184,9 @@ object UnitActionsFromUniques {
     // Instead of Withdrawing, stand your ground!
     // Different than Fortify
     internal fun getGuardActions(unit: MapUnit, tile: Tile): Sequence<UnitAction> {
-        val unique = unit.getMatchingUniques(UniqueType.WithdrawsBeforeMeleeCombat).firstOrNull() ?: return emptySequence()
+        val unique = unit.getMatchingUniques(UniqueType.WithdrawsBeforeMeleeCombat).firstOrNull()
+            ?: unit.getMatchingUniques(UniqueType.WithdrawsBeforeRangedCombat).firstOrNull()
+            ?: return emptySequence()
 
         if (unit.isGuarding()) {
             val title = if (unit.canFortify()) "${"Guarding".tr()} ${unit.getFortificationTurns() * 20}%" else "Guarding".tr()

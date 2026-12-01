@@ -122,6 +122,7 @@ object Battle {
         } else interceptDamage = DamageDealt.None
 
         if (hasWithdrawnFromMelee(attacker, defender, attackedTile)) return DamageDealt.None
+        if (hasWithdrawnFromRanged(attacker, defender, attackedTile)) return interceptDamage
 
         val isAlreadyDefeatedCity = defender is CityCombatant && defender.isDefeated()
 
@@ -778,10 +779,19 @@ object Battle {
             theirCombatant = attacker,
             tile = attackedTile
         )) 
-                && doWithdrawFromMeleeAbility(attacker, defender))
+                && doWithdrawAbility(attacker, defender))
     }
 
-    private fun doWithdrawFromMeleeAbility(attacker: MapUnitCombatant, defender: MapUnitCombatant): Boolean {
+    private fun hasWithdrawnFromRanged(attacker: ICombatant, defender: ICombatant, attackedTile: Tile): Boolean {
+        return (attacker is MapUnitCombatant && attacker.isRanged() && !attacker.isAirUnit() && defender is MapUnitCombatant
+            && defender.unit.hasUnique(UniqueType.WithdrawsBeforeRangedCombat, gameContext = GameContext(
+            civInfo = defender.getCivInfo(),
+            ourCombatant = defender, theirCombatant = attacker,
+            tile = attackedTile
+        )) && doWithdrawAbility(attacker, defender))
+    }
+
+    private fun doWithdrawAbility(attacker: MapUnitCombatant, defender: MapUnitCombatant): Boolean {
         if (defender.unit.isEmbarked()) return false
         if (defender.unit.cache.cannotMove) return false
         if (defender.unit.isEscorting()) return false // running away and leaving the escorted unit defeats the purpose of escorting
@@ -791,7 +801,7 @@ object Battle {
         val fromTile = defender.getTile()
         val attackerTile = attacker.getTile()
         val attackContext = GameContext(attacker, defender, fromTile, CombatAction.Defend)
-        val rng = attackContext.stateBasedRandom("Battle.doWithdrawFromMeleeAbility")
+        val rng = attackContext.stateBasedRandom("Battle.doWithdrawAbility")
 
         @Readonly
         fun canNotWithdrawTo(tile: Tile): Boolean { // if the tile is what the defender can't withdraw to, this fun will return true

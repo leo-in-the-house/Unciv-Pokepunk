@@ -20,6 +20,28 @@ class Religion() : INamed, IsPartOfGameInfoSerialization {
     var displayName: String? = null
     var foundingTurn = 0
 
+    companion object {
+        /** Religion types from [Ruleset.religions]
+         *  Same test as the picker's red "taken" icons and [ReligionAutomation]'s availability check. */
+        @Readonly
+        fun getAvailableReligionTypes(gameInfo: GameInfo): List<String> =
+            gameInfo.ruleset.religions.filterNot { it in gameInfo.religions.keys }
+
+        /** If any of [beliefs] is an Original belief whose name is an available religion type,
+         *  return that type name, else null. */
+        @Readonly
+        fun getMatchingReligionType(beliefs: Iterable<Belief>, gameInfo: GameInfo): String? {
+            val originalBeliefNames = beliefs.asSequence()
+                .filter { it.type == BeliefType.Original }
+                .map { it.name }
+                .toHashSet()
+            if (originalBeliefNames.isEmpty()) return null
+            return gameInfo.ruleset.religions.firstOrNull {
+                it in originalBeliefNames && it !in gameInfo.religions.keys
+            }
+        }
+    }
+
     private var founderBeliefs: HashSet<String> = hashSetOf()
     private var followerBeliefs: HashSet<String> = hashSetOf()
 

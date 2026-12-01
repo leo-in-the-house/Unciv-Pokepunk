@@ -482,6 +482,39 @@
             }
         ]
 	},
+    {
+		"name": "Angel",
+		"unitType": "Civilian",
+		"secondaryUnitType": "Divine",
+		"uniques": [
+			"May found a religion <by consuming this unit> <if it hasn't used other actions yet>",
+            "May enhance a religion <by consuming this unit> <if it hasn't used other actions yet>",
+			"[-1] Sight",
+			"Unbuildable",
+			"Uncapturable",
+			"Religious Unit",
+			"Only available <when religion is enabled>",
+			"Takes your religion over the one in their birth city",
+            "Is part of Great Person group [Angel]",
+			"Great Person - [Faith]"
+		],
+		"movement": 2,
+		"cost": 300,
+		"selectSound":"angel",
+		 "civilopediaText": [
+            {
+                "text": "Magical Great Person that can found or enhance a fandom."
+            },
+            { "separator": true },
+            {
+                "text": "Founding a fandom will create a holy city where it was founded, and create a fandom with an Original belief of your choosing."
+            },
+            { "separator": true },
+            {
+                "text": "Enhancing a fandom will add an additional Subculture belief to your fandom.  You may only Enhance a fandom once."
+            }
+        ]
+	},
     //Other Civilians
     //Military Units
     {
@@ -867,6 +900,93 @@
 		"civilopediaText": [
             {
                 "text": "Ranged unit only effective against wild Pokémon, dealing heavy damage at range to them.  Can build any number of Hunting Camp improvements on Huntable Pokémon."
+            }
+        ]
+	},
+	////////////////////
+	// Belief Units
+	////////////////////
+	{
+		"name": "Danmaku Fairy",
+		"unitType": "Air Shooter",
+		"secondaryUnitType": "Fairy",
+        "supplyCost": 3,
+		"movement": 2,
+		"hurryCostModifier": 20,
+		"attackStrength": 30,
+		"defenseStrength": 20,
+        "range": 3,
+		"selectSound":"danmaku_fairy",
+		"attackSound": "danmaku_fairy_attack",
+		"uniques": [
+            "Unbuildable", 
+            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "Only available <after adopting [Touhou Project]>",
+            "Ranged attacks may be performed over obstacles",
+            "Withdraws before ranged combat <with [80]% chance>",
+			"All adjacent units heal [+20] HP when healing",
+            "Never appears as a Barbarian unit",
+            "No damage penalty for wounded units"
+		],
+		"cost": 140,
+		"civilopediaText": [
+            {
+                "text": "Long-ranged flying fairy only available to devotees of Touhou Project.  Fires danmaku at very long range, and can dodge ranged attacks (but not air or city attacks).  Can heal adjacent units as well, however is extremely fragile and dies quite easily."
+            }
+        ]
+	},
+	{
+		"name": "Oripath",
+		"unitType": "Spellcaster",
+		"secondaryUnitType": "Beastkin",
+        "supplyCost": 2,
+		"hurryCostModifier": 20,
+		"attackStrength": 20,
+		"defenseStrength": 40,
+        "range": 2,
+		"movement": 1,
+		"selectSound":"oripath",
+		"attackSound": "oripath_attack",
+		"uniques": [
+            "Unbuildable", 
+            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "Only available <after adopting [Arknights]>",
+            "[This Unit] gains the [Oripathy] promotion",
+            "Never appears as a Barbarian unit",
+            "No damage penalty for wounded units"
+		],
+		"cost": 140,
+		"civilopediaText": [
+            {
+                "text": "Ranged attacker only available to devotees of Arknights.  Fires potent magic that deals very high damage when attacking, but loses HP whenever it attacks."
+            }
+        ]
+	},
+	{
+		"name": "Kivotos Student",
+		"unitType": "Shooter",
+		"secondaryUnitType": "Divine",
+        "supplyCost": 2,
+		"hurryCostModifier": 20,
+		"attackStrength": 20,
+		"defenseStrength": 50,
+        "range": 1,
+		"movement": 1,
+		"selectSound":"kivotos_student",
+		"attackSound": "kivotos_student_attack",
+		"uniques": [
+            "Unbuildable", 
+            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "Only available <after adopting [Blue Archive]>",
+            //TODO: Can capture cities
+            "Triggers a [Kivotos Graduation] event <in [Knowledge] tiles> <by consuming this unit> <AI will always use>",
+            "Never appears as a Barbarian unit",
+            "No damage penalty for wounded units"
+		],
+		"cost": 140,
+		"civilopediaText": [
+            {
+                "text": "Durable ranged soldier that can capture cities only available to devotees of Blue Archive.  Can Graduate into a random Great Person over a Knowledge tile."
             }
         ]
 	},

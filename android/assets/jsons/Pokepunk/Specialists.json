@@ -5,6 +5,12 @@
 		"color": [200,200,255]
 	},
 	{
+		"name":"Castle Servant",
+		"culture": 2,
+		"greatPersonPoints": {"General": 5},
+		"color": [125,25,25]
+	},
+	{
 		"name":"Officer",
 		"science": 2,
 		"greatPersonPoints": {"General": 5},

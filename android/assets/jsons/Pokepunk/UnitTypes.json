@@ -4,6 +4,10 @@
         "movementType": "Land"
     },
     {
+        "name": "Hero",
+        "movementType": "Land"
+    },
+    {
         "name": "Recon",
         "movementType": "Land"
     },
@@ -13,6 +17,10 @@
     },
     {
         "name": "Missile Infantry",
+        "movementType": "Land"
+    },
+    {
+        "name": "Shooter",
         "movementType": "Land"
     },
     {
@@ -45,6 +53,18 @@
     },
     {
         "name": "Elf",
+        "movementType": "Other"
+    },
+    {
+        "name": "Fairy",
+        "movementType": "Other"
+    },
+    {
+        "name": "Beastkin",
+        "movementType": "Other"
+    },
+    {
+        "name": "Divine",
         "movementType": "Other"
     },
     {
@@ -118,6 +138,10 @@
     {
         "name": "Gastly-Line",
         "movementType": "Amphibious"
+    },
+    {
+        "name": "Air Shooter",
+        "movementType": "Airborne"
     },
     {
         "name": "Hoothoot-Line",
