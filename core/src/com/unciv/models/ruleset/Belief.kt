@@ -4,6 +4,9 @@ import com.unciv.Constants
 import com.unciv.logic.MultiFilter
 import com.unciv.UncivGame
 import com.unciv.models.ruleset.unique.GameContext
+import com.unciv.models.ruleset.tile.TileImprovement
+import com.unciv.models.ruleset.unit.BaseUnit
+import com.unciv.models.ruleset.unique.UniqueType
 import com.unciv.models.ruleset.unique.UniqueTarget
 import com.unciv.models.translations.tr
 import com.unciv.ui.objectdescriptions.FormattedLineListBuilder
@@ -50,11 +53,11 @@ class Belief() : RulesetObject() {
     override fun getSubCategory(ruleset: Ruleset) = type.getSubCategory()
 
     override fun getCivilopediaTextLines(ruleset: Ruleset): List<FormattedLine> {
-        return getCivilopediaTextLines(false)
+        return getCivilopediaTextLines(false, ruleset)
     }
 
     // This special overload is called from Religion overview and Religion picker
-    fun getCivilopediaTextLines(withHeader: Boolean) = buildCivilopediaText {
+    fun getCivilopediaTextLines(withHeader: Boolean, ruleset: Ruleset) = buildCivilopediaText {
         if (withHeader) {
             add(name, size = Constants.headingFontSize, centered = true, link = makeLink())
             space()
@@ -62,7 +65,68 @@ class Belief() : RulesetObject() {
         if (type != BeliefType.None)
             add("{Type}: {$type}", color = type.color, centered = withHeader)
         addUniques(FormattedLineListBuilder.SeparatorType.None)
+        val (enabledBuildings, enabledUnits, enabledImprovements) = getEnabledObjects(ruleset)
+        if (enabledBuildings.isNotEmpty() || enabledUnits.isNotEmpty() || enabledImprovements.isNotEmpty()) {
+            space()
+            if (enabledBuildings.isNotEmpty()) {
+                add("Buildings enabled:", header = 3)
+                for (building in enabledBuildings)
+                    add(" • ${building.name.tr()} (${building.getShortDescription()})",
+                        link = building.makeLink(), indent = 1)
+            }
+            if (enabledUnits.isNotEmpty()) {
+                add("Units enabled:", header = 3)
+                for (unit in enabledUnits)
+                    add(" • ${unit.name.tr()} (${unit.getShortDescription()})",
+                        link = unit.makeLink(), indent = 1)
+            }
+            if (enabledImprovements.isNotEmpty()) {
+                add("Improvements enabled:", header = 3)
+                for (improvement in enabledImprovements)
+                    add(" • ${improvement.name.tr()}", link = improvement.makeLink(), indent = 1)
+            }
+        }
     }
+
+    /** Returns the Buildings / Units / Tile Improvements that this belief unlocks, for display in the Religion screen. */
+    @Readonly
+    fun getEnabledObjects(ruleset: Ruleset): Triple<List<Building>, List<BaseUnit>, List<TileImprovement>> =
+        Triple(
+            ruleset.buildings.values.filter { isEnabledByBelief(it) }.toList(),
+            ruleset.units.values.filter { isEnabledByBelief(it) }.toList(),
+            ruleset.tileImprovements.values.filter { isEnabledByBelief(it) }.toList()
+        )
+
+    /** Used in ReligionOverviewTab to display which Buildings/Units/Improvements this belief unlocks. */
+    fun getDescription(ruleset: Ruleset): String {
+        val (enabledBuildings, enabledUnits, enabledImprovements) = getEnabledObjects(ruleset)
+        val lineList = mutableListOf<String>()
+        if (enabledBuildings.isNotEmpty()) {
+            lineList += "Buildings enabled: \n"
+            for (building in enabledBuildings)
+                lineList += " • ${building.name.tr()} (${building.getShortDescription()})\n"
+        }
+        if (enabledUnits.isNotEmpty()) {
+            lineList += "Units enabled: \n"
+            for (unit in enabledUnits)
+                lineList += " • ${unit.name.tr()} (${unit.getShortDescription()})\n"
+        }
+        if (enabledImprovements.isNotEmpty()) {
+            lineList += "Improvements enabled: \n"
+            for (improvement in enabledImprovements)
+                lineList += " • ${improvement.name.tr()} "
+        }
+        return lineList.joinToString("")
+    }
+
+    @Readonly
+    private fun isEnabledByBelief(rulesetObject: IRulesetObject) =
+        rulesetObject.getMatchingUniques(UniqueType.OnlyAvailable, GameContext.IgnoreConditionals).any {
+            it.getModifiers(UniqueType.ConditionalAfterPolicyOrBelief).any { it.params[0] == name }
+        }
+            || rulesetObject.getMatchingUniques(UniqueType.Unavailable).any {
+            it.getModifiers(UniqueType.ConditionalBeforePolicyOrBelief).any { it.params[0] == name }
+        }
 
     companion object {
         @Readonly

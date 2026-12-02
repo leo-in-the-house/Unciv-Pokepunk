@@ -86,8 +86,15 @@ abstract class ReligionPickerScreenCommon(
                         add(belief.type.name.toLabel(fontColor = Color.valueOf(belief.type.color))).row()
                     val nameLabel = WrappableLabel(belief.name, labelWidth, fontSize = Constants.headingFontSize)
                     add(nameLabel.apply { wrap = true }).row()
-                    val effectLabel = WrappableLabel(belief.uniqueObjects.filter { !it.isHiddenToUsers() }.map { it.getDisplayText() }
-                        .joinToString("\n") { it.tr() }, labelWidth)
+                    val effectText = belief.uniqueObjects.filter { !it.isHiddenToUsers() }.map { it.getDisplayText() }
+                        .joinToString("\n") { it.tr() }
+                    val enabledObjectsText = belief.getDescription(ruleset).trimEnd()
+                    val effectLabelText = when {
+                        enabledObjectsText.isEmpty() -> effectText
+                        effectText.isEmpty() -> enabledObjectsText
+                        else -> "$effectText\n$enabledObjectsText"
+                    }
+                    val effectLabel = WrappableLabel(effectLabelText, labelWidth)
                     add(effectLabel.apply { wrap = true })
                 }
                 beliefType == BeliefType.Any ->
@@ -112,7 +119,7 @@ abstract class ReligionPickerScreenCommon(
             descriptionTable.apply {
                 add(
                     MarkupRenderer.render(
-                        belief.getCivilopediaTextLines(withHeader = true), labelWidth
+                        belief.getCivilopediaTextLines(withHeader = true, ruleset), labelWidth
                     ) { openCivilopedia(it) }
                 )
                 // Icon should it be needed:  CivilopediaImageGetters.belief(belief.getIconName(), 50f)
