@@ -192,7 +192,8 @@ class ReligionOverviewTab(
 
     private fun createBeliefDescription(belief: Belief) =
         MarkupRenderer.render(
-            belief.getCivilopediaTextLines(withHeader = true, gameInfo.ruleset)
+            belief.getCivilopediaTextLines(withHeader = true, gameInfo.ruleset),
+            overviewScreen.stage.width * 0.5f - 40f
         ) {
             overviewScreen.openCivilopedia(it)
         }.apply {
