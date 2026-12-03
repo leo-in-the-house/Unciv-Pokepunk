@@ -884,6 +884,7 @@ enum class UniqueType(
     ConditionalInThisCity("in this city", UniqueTarget.Conditional),
     ConditionalCityFilter("in [cityFilter] cities", UniqueTarget.Conditional),
     ConditionalCityConnected("in cities connected to the capital", UniqueTarget.Conditional),
+    ConditionalInternationalCityConnected("in cities connected to a foreign capital", UniqueTarget.Conditional),
     ConditionalCityReligion("in cities with a [religionFilter] religion", UniqueTarget.Conditional),
     ConditionalCityNotReligion("in cities not following a [religionFilter] religion", UniqueTarget.Conditional),
     ConditionalCityMajorReligion("in cities with a major religion", UniqueTarget.Conditional),

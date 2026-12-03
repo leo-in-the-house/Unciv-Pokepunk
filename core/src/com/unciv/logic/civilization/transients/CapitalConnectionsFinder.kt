@@ -92,7 +92,10 @@ class CapitalConnectionsFinder(private val civInfo: Civilization) {
                 CapitalConnectionMedium.HarborFromRailroad else CapitalConnectionMedium.HarborFromRoad,
             overridingTransportType = CapitalConnectionMedium.HarborFromRailroad,
             tileFilter = { tile -> tile.isWater },
-            cityFilter = { city -> city.civ == civInfo && city.containsHarbor() && !city.isBlockaded() } // use only own harbors
+            cityFilter = { city ->
+                city.containsHarbor() && !city.isBlockaded() &&
+                    (city.civ == civInfo || canEnterBordersOf(city.civ))
+            } // use only own harbors
         )
     }
 
@@ -148,11 +151,13 @@ class CapitalConnectionsFinder(private val civInfo: Civilization) {
     @Readonly
     private fun canEnterBordersOf(otherCiv: Civilization): Boolean {
         if (otherCiv == civInfo) return true // own borders are always open
-        if (otherCiv.isBarbarian || civInfo.isBarbarian) return false // barbarians blocks the routes
+        if (otherCiv.isBarbarian || civInfo.isBarbarian) return false // barbarians block the routes
         val diplomacyManager = civInfo.getDiplomacyManager(otherCiv)
             ?: return false // not encountered yet
-        if (otherCiv.isCityState && diplomacyManager.diplomaticStatus != DiplomaticStatus.War) return true
-        return diplomacyManager.hasOpenBorders
+        // At war: no international trade routes either way, regardless of open borders state.
+        if (civInfo.isAtWarWith(otherCiv)) return false
+        if (otherCiv.isCityState) return true // city states: open to all non-war civs (no open borders needed)
+        return diplomacyManager.hasOpenBorders // major civs need open borders (and are not at war)
     }
 
 }

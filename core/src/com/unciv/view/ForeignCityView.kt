@@ -62,6 +62,9 @@ open class ForeignCityView(protected open val city: City,
     @Readonly fun isWeLoveTheKingDayActive(): Boolean = city.isWeLoveTheKingDayActive()
     @Readonly fun isBlockaded(): Boolean = city.isBlockaded()
     @Readonly fun isConnectedToCapital(): Boolean = city.isConnectedToCapital()
+    @Readonly
+    fun isConnectedToViewerCapitalByInternationalTrade(): Boolean =
+        city.civ != viewer && viewer.cache.citiesConnectedToCapitalToMediums.containsKey(city)
     @Readonly fun isSameCivAs(other: ForeignCityView): Boolean = city.civ === other.city.civ
     @Readonly fun getProductionMarkup(): FormattedLine = city.cityConstructions.getProductionMarkup(city.getRuleset())
 

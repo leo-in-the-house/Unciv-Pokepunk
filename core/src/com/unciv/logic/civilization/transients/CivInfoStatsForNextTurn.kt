@@ -287,6 +287,23 @@ class CivInfoStatsForNextTurn(val civInfo: Civilization) {
         for ((key, value) in getGlobalStatsFromUniques())
             statMap.add(key,value)
 
+        // Civ-wide stats (gold, etc.) from international trade routes go to the civ's capital — food/production ignored.
+        val capital = civInfo.getCapital()
+        if (capital != null) {
+            val internationalTradeStats = Stats()
+            for ((city, _) in civInfo.cache.citiesConnectedToCapitalToMediums) {
+                if (city.civ != civInfo && !city.civ.isBarbarian) {
+                    internationalTradeStats.gold +=
+                        capital.population.population * 0.15f + city.population.population * 1.1f - 1
+                    city.forEachMatchingUnique(UniqueType.StatsFromTradeRoute) { unique ->
+                        internationalTradeStats.add(unique.stats)
+                    }
+                }
+            }
+            if (!internationalTradeStats.isEmpty())
+                statMap.add("International Trade Routes", internationalTradeStats)
+        }
+
         return statMap
     }
 

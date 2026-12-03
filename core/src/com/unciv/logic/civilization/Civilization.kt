@@ -546,6 +546,10 @@ class Civilization : IsPartOfGameInfoSerialization {
     }
 
     @Readonly fun isCapitalConnectedToCity(city: City): Boolean = cache.citiesConnectedToCapitalToMediums.keys.contains(city)
+    
+    @Readonly
+    fun isCityConnectedToCapitalByInternationalTrade(city: City): Boolean =
+        city.civ != this && cache.citiesConnectedToCapitalToMediums.containsKey(city)
 
 
     /**

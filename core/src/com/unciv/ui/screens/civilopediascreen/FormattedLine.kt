@@ -317,7 +317,7 @@ data class FormattedLine (
                 textToDisplay.toLabel(labelColor, fontSize, hideIcons = iconCount != 0)
             label.wrap = !centered && labelWidth > 0f
             label.setAlignment(align)
-            if (labelWidth == 0f)
+            if (labelWidth == 0f || centered)
                 table.add(label)
                     .padLeft(indentWidth.coerceAtLeast(0f))
                     .padRight((-indentWidth).coerceAtLeast(0f))

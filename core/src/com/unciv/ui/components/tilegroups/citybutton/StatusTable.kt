@@ -27,6 +27,9 @@ internal class StatusTable(
                 val connectionImage = ImageGetter.getStatIcon("CityConnection")
                 add(connectionImage).size(iconSize)
             }
+        } else if (cityView.isConnectedToViewerCapitalByInternationalTrade()) {
+            val connectionImage = ImageGetter.getStatIcon("ForeignCityConnection")
+            add(connectionImage).size(iconSize)
         }
 
         if (cityView.isInResistance()) {

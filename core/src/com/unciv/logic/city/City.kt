@@ -245,6 +245,21 @@ class City : IsPartOfGameInfoSerialization, INamed {
         return connectionTypePredicate(mediumTypes)
     }
 
+    /** True if this city is connected to a foreign capital (not its own) by an international trade route. */
+    @Readonly
+    fun isConnectedToForeignCapitalByInternationalTrade(): Boolean {
+        return civ.gameInfo.civilizations.any { otherCiv ->
+            otherCiv != civ && otherCiv.isAlive() &&
+                otherCiv.cache.citiesConnectedToCapitalToMediums.containsKey(this)
+        }
+    }
+
+    /** True if this city is connected to [civ]'s capital by any trade route (domestic or international). */
+    @Readonly
+    fun isConnectedToCivsCapital(civ: Civilization): Boolean {
+        return civ.cache.citiesConnectedToCapitalToMediums.containsKey(this)
+    }
+
     @Readonly
     fun getLandAttackPath(destination: City, maxTurns: Int = PathingMap.MAX_VALID_TURNS): List<Tile>? {
         @LocalState val pathingCache = landAttackPathing.getOrPut(destination.civ, {PathingMap.createLandAttackPathingMap(civ, centerTile, destination.civ)})
@@ -627,6 +642,10 @@ class City : IsPartOfGameInfoSerialization, INamed {
             "in all cities with a world wonder" -> cityConstructions.getBuiltBuildings()
                 .any { it.isWonder }
             "in all cities connected to capital" -> isConnectedToCapital()
+            "in all cities connected to foreign capital by international trade" ->
+                isConnectedToForeignCapitalByInternationalTrade()
+            "in all cities connected to your capital" ->
+                viewingCiv != null && isConnectedToCivsCapital(viewingCiv)
             "in all cities with a garrison", "Garrisoned" -> isGarrisoned()
             "in all cities in which the majority religion is a major religion" ->
                 religion.getMajorityReligionName() != null

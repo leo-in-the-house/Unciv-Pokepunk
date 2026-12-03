@@ -307,7 +307,17 @@ class CivInfoTransientCache(val civInfo: Civilization) {
                 civInfo.addNotification("[${city.name}] has been connected to your capital!",
                     city.location, NotificationCategory.Cities, NotificationIcon.Gold
                 )
-
+            else if (city !in oldConnectedCities && city.civ != civInfo) {
+                civInfo.addNotification("The foreign city [${city.name}] has been connected to your capital!",
+                    city.location, NotificationCategory.Cities, NotificationIcon.Gold
+                )
+                // Foreign city newly connected to our capital via international trade route.
+                // Revealed to the capital owner, but foreign owner is not revealed to city owner
+                city.getCenterTile().forEachTileInDistance(2) { tile ->
+                    tile.setExplored(civInfo, true)
+                }
+            }
+        
         // This may still contain cities that have just been destroyed by razing - thus the population test
         for (city in oldConnectedCities)
             if (city !in newConnectedCities && city.civ == civInfo && city.population.population > 0)

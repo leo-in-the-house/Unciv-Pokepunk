@@ -401,7 +401,8 @@ class WorkerAutomation(
                     || (unit.isCivilian() && (tile.civilianUnit == null || !tile.civilianUnit!!.cache.hasUniqueToBuildImprovements))
                     || (unit.isMilitary() && (tile.militaryUnit == null || !tile.militaryUnit!!.cache.hasUniqueToBuildImprovements))))
             return false
-        if (tile.owningCity != null && tile.getOwner() != civInfo) return false
+        if (tile.owningCity != null && tile.getOwner() != civInfo
+            && tile !in roadBetweenCitiesAutomation.tilesOfRoadsMap) return false
         if (tile.isCityCenter()) return false
         if (tile in roadBetweenCitiesAutomation.tilesOfRoadsMap) return true
         // Don't try to improve tiles we can't benefit from at all

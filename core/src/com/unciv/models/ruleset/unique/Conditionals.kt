@@ -249,6 +249,8 @@ object Conditionals {
             UniqueType.ConditionalInThisCity -> state.relevantCity != null
             UniqueType.ConditionalCityFilter -> checkOnCity { matchesFilter(conditional.params[0], state.relevantCiv) }
             UniqueType.ConditionalCityConnected -> checkOnCity { isConnectedToCapital() }
+            UniqueType.ConditionalInternationalCityConnected ->
+                checkOnCity { isConnectedToForeignCapitalByInternationalTrade() }
             UniqueType.ConditionalCityReligion -> checkOnCity {
                 religion.getMajorityReligion()
                     ?.matchesFilter(conditional.params[0], state, state.relevantCiv) == true

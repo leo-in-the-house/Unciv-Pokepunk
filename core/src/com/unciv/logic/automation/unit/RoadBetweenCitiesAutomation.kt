@@ -109,6 +109,10 @@ class RoadBetweenCitiesAutomation(val civInfo: Civilization, private val cachedF
         val numberOfRoadsToBuild: Int by lazy { tiles.count { it.getUnpillagedRoad() != bestRoadAvailable } }
     }
 
+    @Readonly
+    private fun Civilization.canBuildRoadsTo(otherCiv: Civilization): Boolean =
+        otherCiv == civInfo || (!isAtWarWith(otherCiv) && getDiplomacyManager(otherCiv)?.hasOpenBorders == true)
+
     /**
      * Tries to return a list of road plans to connect [city] to the surrounding cities.
      * If there are no surrounding cities to connect to and [city] is still unconnected to the capital it will try and build a special road to the capital.
@@ -135,7 +139,7 @@ class RoadBetweenCitiesAutomation(val civInfo: Civilization, private val cachedF
 
         val basePriority = rankRoadCapitalPriority(roadToCapitalStatus)
         val roadPlans: MutableList<RoadPlan> = mutableListOf()
-        for (closeCity in city.getNeighboringCities(8).filter { it.civ == civInfo }) {
+        for (closeCity in city.getNeighboringCities(8).filter { civInfo.canBuildRoadsTo(it.civ) }) {
             // Try to find if the other city has planned to build a road to this city
             if (roadsToBuildByCitiesCache.containsKey(closeCity)) {
                 // There should only ever be one or zero possible connections from their city to this city
