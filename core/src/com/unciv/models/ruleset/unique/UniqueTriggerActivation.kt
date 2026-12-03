@@ -1319,6 +1319,28 @@ object UniqueTriggerActivation {
                     true
                 }
             }
+            UniqueType.OneTimeUnitResetMovement -> {
+                if (unit == null) return null
+                if (getAllUnitsInRange(unique, unit).none()) return null
+                return {
+                    // Reset movement to the unit's base max (currentMovement - max is <= 0,
+                    // so useMovementPoints treats it as a gain and clamps to maxMovement)
+                    unit.useMovementPoints(unit.currentMovement - unit.getMaxMovement().toFloat())
+                    if (notification != null)
+                        unit.civ.addNotification(notification, MapUnitAction(unit), NotificationCategory.Units, unit.name)
+                    true
+                }
+            }
+            UniqueType.OneTimeUnitResetAttacks -> {
+                if (unit == null) return null
+                if (getAllUnitsInRange(unique, unit).none()) return null
+                return {
+                    unit.attacksThisTurn = 0
+                    if (notification != null)
+                        unit.civ.addNotification(notification, MapUnitAction(unit), NotificationCategory.Units, unit.name)
+                    true
+                }
+            }
             UniqueType.OneTimeUnitGainStatus -> {
                 if (unit == null) return null
                 if (getAllUnitsInRange(unique, unit).none()) return null
