@@ -226,44 +226,24 @@
     },*/
 ///////////////////////////////////////// Follower beliefs /////////////////////////////////////////
     {
-        "name": "Asceticism",
-        "type": "Collab",
-        "uniques": ["[+1 Happiness] from every [Shrine] <in cities with at least [3] [Followers of this Religion]>"]
+        "name": "The Odyssey",
+        "type": "Collab"
     },
     {
-        "name": "Choral Music",
-        "type": "Collab",
-        "uniques": ["[+2 Culture] from every [Shrine] <in cities with at least [5] [Followers of this Religion]>"]
+        "name": "Journey to the West",
+        "type": "Collab"
     },
     {
-        "name": "Divine inspiration",
-        "type": "Collab",
-        "uniques": ["[+2 Faith] from every [Wonder]"]
+        "name": "Alice in Wonderland",
+        "type": "Collab"
     },
     {
-        "name": "Feed the World",
-        "type": "Collab",
-        "uniques": ["[+1 Food] from every [Shrine]"]
+        "name": "Star Wars",
+        "type": "Collab"
     },
     {
-        "name": "Guruship",
-        "type": "Collab",
-        "uniques": ["[+2 Production] [in cities following this religion] <in cities with at least [1] [Specialists]>"]
-    },
-    {
-        "name": "Holy Warriors",
-        "type": "Collab",
-        "uniques": ["May buy [{pre-[Industrial Age]} {Military} {Land}] units with [Faith] for [2] times their normal Production cost <in [in cities following this religion] cities>"]
-    },
-    {
-        "name": "Religious Community",
-        "type": "Collab",
-        "uniques": ["[+1]% [Production] from every follower, up to [15]%"]
-    },
-    {
-        "name": "Swords into Ploughshares",
-        "type": "Collab",
-        "uniques": ["[+15]% growth [in this city] <when not at war>"]
+        "name": "Lord of the Rings",
+        "type": "Collab"
     },
 
     ////////////////////////////////////// Enhancer beliefs ///////////////////////////////////////

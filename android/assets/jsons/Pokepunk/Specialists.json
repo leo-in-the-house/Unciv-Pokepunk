@@ -11,6 +11,12 @@
 		"color": [125,25,25]
 	},
 	{
+		"name":"Mordor Servant",
+		"production": 5,
+		"greatPersonPoints": {"General": 3},
+		"color": [200,0,0]
+	},
+	{
 		"name":"Officer",
 		"science": 2,
 		"greatPersonPoints": {"General": 5},

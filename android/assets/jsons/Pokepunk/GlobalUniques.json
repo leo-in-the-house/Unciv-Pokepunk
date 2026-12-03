@@ -22,7 +22,9 @@
         "[-1] Sight <for [Embarked] units>",
         //Technology and Magic Card costs:
         "[+2]% Culture cost of adopting new Policies <for every [Researched [All] Technologies]>",
-        "[+3]% Science cost of researching new Technologies <for every [Adopted [All] Policies]>"
+        "[+100]% Culture cost of adopting new Policies <for every [Era number]>",
+        "[+3]% Science cost of researching new Technologies <for every [Adopted [All] Policies]>",
+        "[+100]% Science cost of researching new Technologies <Completed Policy branches]>"
         
         //TEST
        // "[50] Supply Limit",
@@ -94,8 +96,10 @@
         //Fallout
 		"[This Unit] takes [30] damage <in [Fallout] tiles> <for [non-[Poison-Type]] units> <for [non-[Dragon-Type]] units> <upon turn end>",
         //Red Fog
-		"[This Unit] takes [10] damage <for [non-[Ghost-Type]] units> <for [non-[Talisman]] units> <in [Red Fog] tiles> <upon turn end>"
-	],
+		"[This Unit] takes [10] damage <for [non-[Ghost-Type]] units> <for [non-[Talisman]] units> <in [Red Fog] tiles> <upon turn end>",
+        //Paradrops
+        "May Paradrop to [Rabbit Hole] tiles up to [999] tiles away <for [Land] units> <in [Rabbit Hole] tiles>"
+    ],
     "civilopediaText": [
         {"text": "Global uniques are ruleset-wide modifiers that apply to all civilizations."}
     ]

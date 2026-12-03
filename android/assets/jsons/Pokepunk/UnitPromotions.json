@@ -260,6 +260,13 @@
 			"[This Unit] takes [20] damage <when attacking> <upon entering combat>"
 		]
 	},
+	{
+		"name": "Eye of Sauron",
+		"uniques": [
+			"[100]% Strength <in [Ashlands|Volcanic] tiles>",
+			"No defensive terrain penalty <in [Ashlands|Volcanic] tiles>"
+		]
+	},
 
 	////////////////////
 	// Instant effects
@@ -312,7 +319,7 @@
 		"uniques": [
 			"[25]% Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 0,
         "column": 1
 	},
@@ -322,7 +329,7 @@
 		"uniques": [
 			"[25]% Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 1,
         "column": 1
 	},
@@ -332,7 +339,7 @@
 		"uniques": [
 			"[25]% Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 2,
         "column": 1
 	},
@@ -342,7 +349,7 @@
 		"uniques": [
 			"[25]% Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 3,
         "column": 1
 	},
@@ -352,7 +359,7 @@
 		"uniques": [
 			"[25]% Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 4,
         "column": 1
 	},
@@ -362,7 +369,7 @@
 		"uniques": [
 			"[25]% Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 5,
         "column": 1
 	},
@@ -371,7 +378,7 @@
 		"uniques": [
 			"[50]% Attack Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 0,
         "column": 2
 	},
@@ -381,7 +388,7 @@
 		"uniques": [
 			"[50]% Attack Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 1,
         "column": 2
 	},
@@ -391,7 +398,7 @@
 		"uniques": [
 			"[50]% Attack Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 2,
         "column": 2
 	},
@@ -400,7 +407,7 @@
 		"uniques": [
 			"[50]% Defense Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 0,
         "column": 3
 	},
@@ -410,7 +417,7 @@
 		"uniques": [
 			"[50]% Defense Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 1,
         "column": 3
 	},
@@ -420,7 +427,7 @@
 		"uniques": [
 			"[50]% Defense Strength"
 		],
-		"unitTypes": ["Pokémon"],
+		"unitTypes": ["Pokémon", "Tame Pokémon"],
 		"row": 2,
         "column": 3
 	},
@@ -430,7 +437,7 @@
 	{
 		"name": "Rage I",
 		"uniques": ["[20]% Strength <when [Wounded]>"],
-		"unitTypes": ["Charmander-Line"],
+		"unitTypes": ["Charmander-Line","Mankey-Line"],
 		"row": 0,
         "column": 4
 	},
@@ -438,7 +445,7 @@
 		"name": "Rage II",
 		"prerequisites": ["Rage I"],
 		"uniques": ["[40]% Strength <when [Wounded]>"],
-		"unitTypes": ["Charmander-Line"],
+		"unitTypes": ["Charmander-Line","Mankey-Line"],
 		"row": 1,
         "column": 4
 	},
@@ -446,7 +453,7 @@
 		"name": "Rage III",
 		"prerequisites": ["Rage II"],
 		"uniques": ["[80]% Strength <when [Wounded]>"],
-		"unitTypes": ["Charmander-Line"],
+		"unitTypes": ["Charmander-Line","Mankey-Line"],
 		"row": 2,
         "column": 4
 	},
@@ -653,6 +660,52 @@
 		"unitTypes": ["Weedle-Line"],
 		"row": 1,
         "column": 5
+	},
+	////////////////////
+	// Mankey
+	////////////////////
+	{
+		"name": "Rage Fist I",
+		"uniques": [
+            "Comment [Gains [Strengthened] for 2 turn when it is attacked.]",
+			"[This Unit] gains the [Strengthened] status for [2] turn(s) <when defending> <upon entering combat> <hidden from users>",
+            "Unavailable <for [non-[Primeape]] units> <for [non-[Annihilape]] units> <for [non-[Annihilape Wukong]] units>"
+		],
+		"unitTypes": ["Mankey-Line"],
+		"row": 0,
+        "column": 5
+	},
+	{
+		"name": "Rage Fist II",
+		"prerequisites": ["Rage Fist I"],
+		"uniques": [
+            "Comment [Gains [Strengthened] for 3 turn when it is attacked.]",
+			"[This Unit] gains the [Strengthened] status for [3] turn(s) <when defending> <upon entering combat> <hidden from users>",
+            "Unavailable <for [non-[Primeape]] units> <for [non-[Annihilape]] units> <for [non-[Annihilape Wukong]] units>"
+		],
+		"unitTypes": ["Mankey-Line"],
+		"row": 1,
+        "column": 5
+	},
+	{
+		"name": "Fatality",
+		"uniques": [
+           	"Free [Annihilape] appears on the current tile <upon being defeated> <when [non-[Annihilape]]>",
+            "Unavailable <for [non-[Primeape]] units>"
+		],
+		"unitTypes": ["Mankey-Line"],
+		"row": 0,
+        "column": 6
+	},
+	{
+		"name": "Vital Spirit",
+		"uniques": [
+           	"Prevents negative statuses <when [Wounded]>",
+            "Unavailable <for [non-[Annihilape]] units> <for [non-[Annihilape Wukong]] units>"
+		],
+		"unitTypes": ["Mankey-Line"],
+		"row": 0,
+        "column": 7
 	},
 	////////////////////
 	// Pichu

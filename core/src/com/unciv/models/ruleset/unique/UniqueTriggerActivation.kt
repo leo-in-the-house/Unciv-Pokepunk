@@ -285,6 +285,39 @@ object UniqueTriggerActivation {
                 }
                 return { placeUnit() }
             }
+            UniqueType.OneTimeFreeUnitOnTile -> {
+                val viableUnits = ruleset.units.values.filter { it.matchesFilter(unique.params[0]) }
+                if (viableUnits.isEmpty()) return null
+                val baseUnit = viableUnits.random(rng)
+                val civUnit = civInfo.getEquivalentUnit(baseUnit)
+                if (civUnit.isCityFounder() && civInfo.isOneCityChallenger())
+                    return null
+
+                val limit = civUnit.getMatchingUniques(UniqueType.MaxNumberBuildable)
+                    .map { it.params[0].toInt() }.minOrNull()
+                if (limit != null && limit <= civInfo.units.getCivUnits().count { it.name == civUnit.name })
+                    return null
+
+                fun placeUnit(): Boolean {
+                    if (tile == null) return false
+
+                    val placedUnit = civInfo.units.placeUnitNearTile(tile.position, civUnit) ?: return false
+
+                    val notificationText = getNotificationText(
+                        notification, triggerNotificationText,
+                        "Gained [1] [${civUnit.name}] unit(s)"
+                    )
+                    if (notificationText != null)
+                        civInfo.addNotification(
+                            notificationText,
+                            MapUnitAction(placedUnit),
+                            NotificationCategory.Units,
+                            placedUnit.name
+                        )
+                    return true
+                }
+                return { placeUnit() }
+            }
 
             UniqueType.OneTimeAmountFreeUnits -> {
                 val viableUnits = ruleset.units.values.filter { it.matchesFilter(unique.params[1]) }

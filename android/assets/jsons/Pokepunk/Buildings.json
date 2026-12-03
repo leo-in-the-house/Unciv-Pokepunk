@@ -490,12 +490,12 @@
 		"name": "Basilicom",
 		"buildSound": "basilicom",
 		"cost": 100,
-		"hurryCostModifier": 25,
+		"hurryCostModifier": 200,
 		"specialistSlots": { "Worshipper": 4 },
 		"maintenance": 4,
 		"uniques": [
             "Unbuildable", 
-            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "Can be purchased for [400] [Faith] [in all cities in which the majority religion is a major religion]",
             "Only available <after adopting [Hyperdimension Neptunia]>",
 			"[+10]% [Faith] from every [Gold] <in this city>",
 			"Creates a [Basilicom] improvement on a specific tile",
@@ -510,13 +510,13 @@
 	{
 		"name": "Fire Emblem Castle",
 		"buildSound": "fire_emblem_castle",
-		"cost": 150,
-		"hurryCostModifier": 25,
+		"cost": 200,
+		"hurryCostModifier": 200,
 		"specialistSlots": { "Castle Servant": 3 },
 		"maintenance": 4,
 		"uniques": [
             "Unbuildable", 
-            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "Can be purchased for [500] [Faith] [in all cities in which the majority religion is a major religion]",
             "Only available <after adopting [Fire Emblem]>",
 			"New [Hero] units start with [15] XP [in this city]",
 			"Creates a [Fire Emblem Castle] improvement on a specific tile",
@@ -525,6 +525,31 @@
 		 "civilopediaText": [
             {
                 "text": "Urban building that can be built anywhere, in flat land, only available to devotees of Fire Emblem.  Claims adjacent tiles, provides powerful defensive bonuses to the unit over the tile, damages enemies near the improvement, and provides bonus XP to newly trained heroes in this city."
+            }
+        ]
+	},
+	{
+		"name": "Barad-Dur",
+		"buildSound": "barad_dur",
+		"cost": 150,
+		"hurryCostModifier": 200,
+		"specialistSlots": { "Mordor Servant": 2 },
+		"maintenance": 4,
+		"uniques": [
+            "Unbuildable", 
+            "Can be purchased for [500] [Faith] [in all cities in which the majority religion is a major religion]",
+            "Only available <after adopting [Lord of the Rings]>",
+			"All newly-trained [Military] units [in this city] receive the [Eye of Sauron] promotion",
+			"Creates a [Barad-Dur] improvement on a specific tile",
+			"Comment [Must be built on a flat, featureless or hilly land tile.]"
+		],
+		 "civilopediaText": [
+            {
+                "text": "Rural building that can be built anywhere, in flat land, only available to devotees of Lord of the Rings.  Claims adjacent tiles, provides powerful defensive bonuses to the unit over the tile, damages enemies near the improvement, and provides 2 Mordor Servants that provide production boosts and spawns Generals."
+            },
+            { "separator": true },
+            {
+                "text": "Military units trained in this unit gain the Eye of Sauron promotion, removing defensive terrain penalties and increasing the strength of these units by 100% on Ashlands and Volcanic tiles."
             }
         ]
 	},

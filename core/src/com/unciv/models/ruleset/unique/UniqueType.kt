@@ -993,6 +993,7 @@ enum class UniqueType(
 
 
     OneTimeFreeUnit("Free [mapUnitFilter] appears", UniqueTarget.Triggerable),  // used in Policies, Buildings
+    OneTimeFreeUnitOnTile("Free [mapUnitFilter] appears on the current tile", UniqueTarget.Triggerable),  // used in Policies, Buildings
     OneTimeAmountFreeUnits("[positiveAmount] free [mapUnitFilter] units appear", UniqueTarget.Triggerable), // used in Buildings
     OneTimeRebel("A [mapUnitFilter] rebels", UniqueTarget.Triggerable),  // used in Policies, Buildings
     OneTimeRebelOnTile("A [mapUnitFilter] rebels on the current tile", UniqueTarget.Triggerable),  // used in Policies, Buildings

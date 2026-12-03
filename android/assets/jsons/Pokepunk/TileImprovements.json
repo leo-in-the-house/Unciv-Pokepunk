@@ -295,7 +295,7 @@
 		"buildSound": "stone_pit",
 		"uniques": [
 			"Excavation",
-			"Cannot be built on [Strategic resource|Luxury resource|Bonus resource] tiles",
+			"Can only be built on [resourceless] tiles",
 			"Pillaging this improvement yields approximately [+10 Gold]"
 		],
 		"shortcutKey": "F",
@@ -318,7 +318,7 @@
 			"Slave-Based",
 			"Costs [1] [Slaves]",
 			"Tile provides yield without assigned population",
-			"Cannot be built on [Strategic resource|Luxury resource|Bonus resource] tiles",
+			"Can only be built on [resourceless] tiles",
 			"Pillaging this improvement yields approximately [+10 Gold]"
 		],
 		"shortcutKey": "F",
@@ -1020,6 +1020,35 @@
             }
         ]
 	},
+	// Belief improvements
+	{
+		"name": "Rabbit Hole",
+		"terrainsCanBeBuiltOn": ["Enchanted","Forest","Hill"],
+		"turnsToBuild": 0,
+		"culture": 4,
+		"resourceType": "Mana",
+		"resourceAmount": 4,
+		"buildSound": "rabbit_hole",
+		"uniques": [
+			"Excavation",
+			"Horticulture",
+			"Irremovable",
+            "Only available <after adopting [Alice in Wonderland]>",
+			"Free Social Policy",
+			"Can only be built <in [{resourceless} {Enchanted}] tiles> <in tiles not adjacent to [Rabbit Hole] tiles>",
+			"Pillaging this improvement yields approximately [+50 Culture]"
+		],
+		"shortcutKey": "F",
+		 "civilopediaText": [
+            {
+                "text": "Can be built only over Enchanted tiles not adjacent to another Rabbit Hole, including Enchanted Forest and Hills, mainly by Diggers and Gardeners and for devotees of Alice in Wonderland."
+            },
+            { "separator": true },
+            {
+                "text": "Cannot be removed, but provides a free Magic Card when built, in additional to a source of culture and mana.  Land units can paradrop between Rabbit Holes."
+            }
+        ]
+	},
 	// Belief building improvements
 	{
 		"name": "Basilicom",
@@ -1061,6 +1090,28 @@
 		 "civilopediaText": [
             {
                 "text": "Urban building that must be built in flat land.  Claims adjacent tiles, provides defensive bonuses, and damages nearby enemies.  Tied to a building with the same name in the city.  If pillaged, the building will be disabled until repaired (on the tile improvement by a worker unit)."
+            }
+        ]
+	},
+	{
+		"name": "Barad-Dur",
+		"terrainsCanBeBuiltOn": ["Ashlands","Volcanic","Hill","Rich Soil"],
+		"turnsToBuild": 0,
+		"buildSound": "barad_dur",
+		"uniques": [
+			"Rural Improvement",
+			"Irremovable",
+			"Will not be replaced by automated units",
+			"Adjacent enemy units ending their turn take [30] damage",
+			"Gives a defensive bonus of [100]%",
+			"Gain control over [all] tiles in a [1]-tile radius",
+			"Pillaging this improvement yields approximately [+10 Gold]",
+			"Can only be built <in [{resourceless} {Ashlands|Volcanic}] tiles>"
+		],
+		"shortcutKey": "F",
+		 "civilopediaText": [
+            {
+                "text": "Rural building that must be built in Ashlands or Volcanic tiles.  Claims adjacent tiles, provides defensive bonuses, and damages nearby enemies.  Tied to a building with the same name in the city.  If pillaged, the building will be disabled until repaired (on the tile improvement by a worker unit)."
             }
         ]
 	},

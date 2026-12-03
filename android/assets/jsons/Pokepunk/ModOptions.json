@@ -6,7 +6,7 @@
     "cityStrengthFromTechsMultiplier":0.0,
     "cityStrengthFromTechsExponent":0.0,
     "cityStrengthFromTechsFullMultiplier":0.0,
-    "cityStrengthFromGarrison":1.5,
+    "cityStrengthFromGarrison":0.2,
     "cityWorkRange":5,
     "cityExpandRange":5,
     "cityAirUnitCapacity":1,

@@ -770,7 +770,8 @@
 	},
 	{
 		"name": "Poochyena Scout",
-		"unitType": "Recon",
+		"unitType": "Poochyena-Line",
+		"secondaryUnitType": "Tame Pokémon",
         "requiredTech": "Pokémon Taming",
         "supplyCost": 1,
 		"movement": 2,
@@ -920,7 +921,7 @@
 		"attackSound": "danmaku_fairy_attack",
 		"uniques": [
             "Unbuildable", 
-            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
             "Only available <after adopting [Touhou Project]>",
             "Ranged attacks may be performed over obstacles",
             "Withdraws before ranged combat <with [80]% chance>",
@@ -949,7 +950,7 @@
 		"attackSound": "oripath_attack",
 		"uniques": [
             "Unbuildable", 
-            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "Can be purchased for [100] [Faith] [in all cities in which the majority religion is a major religion]",
             "Only available <after adopting [Arknights]>",
             "[This Unit] gains the [Oripathy] promotion",
             "Never appears as a Barbarian unit",
@@ -976,7 +977,7 @@
 		"attackSound": "kivotos_student_attack",
 		"uniques": [
             "Unbuildable", 
-            "Can be purchased with [Faith] [in all cities in which the majority religion is a major religion]",
+            "Can be purchased for [300] [Faith] [in all cities in which the majority religion is a major religion]",
             "Only available <after adopting [Blue Archive]>",
             "Can capture cities",
             "Triggers a [Kivotos Graduation] event <in [Knowledge] tiles> <by consuming this unit> <AI will always use>",
@@ -987,6 +988,91 @@
 		"civilopediaText": [
             {
                 "text": "Durable ranged soldier that can capture cities only available to devotees of Blue Archive.  Can Graduate into a random Great Person over a Knowledge tile."
+            }
+        ]
+	},
+    {
+		"name": "Argo",
+		"unitType": "Ship",
+		"secondaryUnitType": "Vehicle",
+        "supplyCost": 4,
+		"attackStrength": 20,
+		"defenseStrength": 90,
+		"movement": 5,
+		"cost": 300,
+		"selectSound": "argo",
+		"attackSound": "argo_attack",
+        "uniques": [
+            "Unbuildable", 
+            "Can be purchased for [500] [Faith] [in all cities in which the majority religion is a major religion]",
+			"Costs [15] [Wood]",
+            "Only available <after adopting [The Odyssey]>",
+            "[+1] Sight",
+            "May heal outside of friendly territory",
+            "Eliminates combat penalty for attacking across a coast",
+            "Cannot enter ocean tiles",
+            "Never appears as a Barbarian unit",
+            "No damage penalty for wounded units"
+        ],
+		"civilopediaText": [
+            {
+                "text": "Fast, powerful melee scout/assault ship only available to devotees of The Odyssey.  Can only travel on coasts, but has high speed, line of sight, and can attack across a coast without penalty.  Can heal outside of home territory."
+            }
+        ]
+	},
+    {
+		"name": "Annihilape Wukong",
+		"unitType": "Mankey-Line",
+		"secondaryUnitType": "Tame Pokémon",
+        "supplyCost": 4,
+		"attackStrength": 20,
+		"defenseStrength": 80,
+		"movement": 3,
+		"cost": 50,
+		"selectSound": "annihilape_wukong",
+		"attackSound": "annihilape_wukong_hit",
+        "uniques": [
+            "Unbuildable", 
+            "Can be purchased for [400] [Faith] [in all cities in which the majority religion is a major religion]",
+            "[This Unit] gains the [Fighting-Type] promotion",
+            "[This Unit] gains the [Ghost-Type] promotion",
+            "Only available <after adopting [Journey to the West]>",
+            "May heal outside of friendly territory",
+			"Ignores terrain cost",
+			"Ignores Zone of Control",
+            "[100]% XP gained from combat",
+            "Never appears as a Barbarian unit",
+            "No damage penalty for wounded units"
+        ],
+		"civilopediaText": [
+            {
+                "text": "Fast Pokémon recon infantry with high mobility only available to devotees of Journey to the West.  Can gain XP twice as fast as a regular Pokémon.   Can heal outside of friendly territory."
+            }
+        ]
+	},
+    {
+		"name": "Jedi Knight",
+		"unitType": "Infantry",
+		"secondaryUnitType": "Alien",
+        "supplyCost": 3,
+		"attackStrength": 20,
+		"defenseStrength": 40,
+		"movement": 2,
+		"cost": 100,
+		"selectSound": "jedi_knight",
+		"attackSound": "jedi_knight_attack",
+        "uniques": [
+            "Unbuildable", 
+            "Can be purchased for [250] [Faith] [in all cities in which the majority religion is a major religion]",
+            "Only available <after adopting [Star Wars]>",
+            "[This Unit] refreshes movement <in all [All] tiles in [1] to [1] radius> <costs [+100 Faith] stats> <for all movement> <AI will always use>",
+            "[This Unit] refreshes attacks <in all [All] tiles in [1] to [1] radius> <costs [+100 Faith] stats> <for all movement>",
+            "Never appears as a Barbarian unit",
+            "No damage penalty for wounded units"
+        ],
+		"civilopediaText": [
+            {
+                "text": "Versatile melee warrior only available to devotees of Star Wars.  Can spend 100 Faith and all movement to refresh the movement or the attack of all adjacent units."
             }
         ]
 	},
@@ -1255,7 +1341,7 @@
             "Unevolved",
             "[This Unit] gains the [Normal-Type] promotion",
             "Remove [Forest] features from this tile <for [Barbarians] Civilizations> <in [Forest] tiles> <every [2] turns> <upon turn start> <hidden from users>",
-            "Can only be built <for [Barbarians] Civilizations> <in [Plains] tiles> <within [3] tiles of a [Forest]> <in [non-[Hazardous]] tiles> <hidden from users>",
+            "Can only be built <for [Barbarians] Civilizations> <in [Fertile] tiles> <within [3] tiles of a [Forest]> <in [non-[Hazardous]] tiles> <hidden from users>",
 			"Can transform to [Raticate] <for units with [Level 2]>"
         ],
 		"selectSound":"rattata",
@@ -1283,7 +1369,7 @@
             "[This Unit] gains the [Normal-Type] promotion",
             "Remove [Forest] features from this tile <for [Barbarians] Civilizations> <in [Forest] tiles> <every [2] turns> <upon turn start> <hidden from users>",
             "[This Unit] gains the [Hyper Fang I] promotion <for [Barbarians] Civilizations> <hidden from users>",
-            "Can only be built <for [Barbarians] Civilizations> <starting from the [Exploration Age]> <in [Plains] tiles> <within [3] tiles of a [Forest]> <in [non-[Hazardous]] tiles> <hidden from users>"
+            "Can only be built <for [Barbarians] Civilizations> <starting from the [Exploration Age]> <in [Fertile] tiles> <within [3] tiles of a [Forest]> <in [non-[Hazardous]] tiles> <hidden from users>"
         ],
 		"selectSound":"raticate",
 		"attackSound":"raticate",
@@ -1421,7 +1507,7 @@
             "[This Unit] gains the [Electric-Type] promotion",
             "Can only be built <for [Barbarians] Civilizations> <starting from the [Digital Age]> <in [non-[Hazardous]] tiles> <hidden from users>",
             "[This Unit] gains the [Thunderbolt I] promotion <for [Barbarians] Civilizations> <hidden from users>",
-            "[This Unit] gains the [Volt Tackle I] promotion <for [Barbarians] Civilizations> <hidden from users>",
+            "[This Unit] gains the [Volt Tackle I] promotion <for [Barbarians] Civilizations> <hidden from users>"
         ],
 		"selectSound":"raichu",
 		"attackSound":"raichu",
@@ -1434,6 +1520,87 @@
                 "text": "Ranged Pokémon that appears in most climates.  Its potent electricity can paralyze or provide electricity. It deals heavy damage, but also takes damage when it strikes."
             }
             
+        ]
+	},
+	{
+		"name": "Mankey",
+		"unitType": "Mankey-Line",
+		"secondaryUnitType": "Pokémon",
+		"attackStrength": 20,
+		"defenseStrength": 30,
+		"movement": 1,
+		"cost": 10,
+        "uniques": [
+            "Unevolved",
+            "[This Unit] gains the [Fighting-Type] promotion",
+            "Can only be built <for [Barbarians] Civilizations> <starting from the [Medieval Age]> <in [Hot] tiles> <in [non-[Hazardous]] tiles> <hidden from users>",
+			"[This Unit] gains the [Rage I] promotion <for [Barbarians] Civilizations> <hidden from users>",
+            "Can transform to [Primeape] <for units with [Level 2]>"
+        ],
+		"selectSound":"mankey",
+		"attackSound":"mankey",
+        "civilopediaText": [
+            {
+                "text": "'Extremely quick to anger. It could be docile one moment then thrashing away the next instant.' - Kanto Pokédex"
+             },
+            { "separator": true },
+            {
+                "text": "Aggressive Pokémon that hits hard, and gets stronger when Wounded.  Navigate with caution."
+            }
+            
+        ]
+	},
+	{
+		"name": "Primeape",
+		"unitType": "Mankey-Line",
+		"secondaryUnitType": "Pokémon",
+		"attackStrength": 30,
+		"defenseStrength": 50,
+		"movement": 1,
+		"cost": 50,
+        "uniques": [
+            "[This Unit] gains the [Fighting-Type] promotion",
+            "Can only be built <for [Barbarians] Civilizations> <starting from the [Industrial Age]> <in [Hot] tiles> <in [non-[Hazardous]] tiles> <hidden from users>",
+            "[This Unit] gains the [Fatality] promotion <for [Barbarians] Civilizations> <hidden from users>",
+            "Can transform to [Annihilape] <for units with [Rage Fist II]>"
+        ],
+		"selectSound":"primeape",
+		"attackSound":"primeape",
+        "civilopediaText": [
+            {
+                "text": "'Always furious and tenacious to boot. It will not abandon chasing its quarry until it is caught.' - Kanto Pokédex"
+             },
+            { "separator": true },
+            {
+                "text": "Aggressive Pokémon that hits hard, and transforms into an Annihilape on death.  Navigate with extreme caution."
+            }
+        ]
+	},
+	{
+		"name": "Annihilape",
+		"unitType": "Mankey-Line",
+		"secondaryUnitType": "Pokémon",
+		"attackStrength": 40,
+		"defenseStrength": 70,
+		"movement": 1,
+		"cost": 120,
+        "uniques": [
+            "[This Unit] gains the [Fighting-Type] promotion",
+            "[This Unit] gains the [Ghost-Type] promotion",
+            "Can only be built <for [Barbarians] Civilizations> <starting from the [Digital Age]> <in [Hot|Haunted] tiles> <hidden from users>",
+            "[This Unit] gains the [Rage I] promotion <for [Barbarians] Civilizations> <hidden from users>",
+            "[This Unit] gains the [Rage Fist II] promotion <for [Barbarians] Civilizations> <hidden from users>"
+        ],
+		"selectSound":"annihilape",
+		"attackSound":"annihilape",
+        "civilopediaText": [
+            {
+                "text": "'Primeape evolved into Annihilape after repeatedly using a move with enough force to burst the blood vessels in its head.' - Kanto Pokédex"
+             },
+            { "separator": true },
+            {
+                "text": "Aggressive ghost Pokémon that hits hard, and gets stronger when Wounded.  Gains Strengthened whenever it is hit by an attack.  Navigate with extreme caution."
+            }
         ]
 	},
     {
@@ -1463,7 +1630,6 @@
             {
                 "text": "Slow lava Pokémon that appears in Volcanic regions.  Can create Lava Pools from Volcanic tiles, or consume Lava Pools to heal itself."
             }
-            
         ]
 	},
     {

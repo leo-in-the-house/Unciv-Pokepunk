@@ -30,6 +30,11 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 
 	Applicable to: Triggerable
 
+??? example  "Free [mapUnitFilter] appears on the current tile"
+	Example: "Free [Wounded] appears on the current tile"
+
+	Applicable to: Triggerable
+
 ??? example  "[positiveAmount] free [mapUnitFilter] units appear"
 	Example: "[3] free [Wounded] units appear"
 
@@ -370,6 +375,16 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 
 ??? example  "[unitTriggerTarget] loses [positiveAmount] movement"
 	Example: "[This Unit] loses [3] movement"
+
+	Applicable to: UnitTriggerable
+
+??? example  "[unitTriggerTarget] refreshes movement"
+	Example: "[This Unit] refreshes movement"
+
+	Applicable to: UnitTriggerable
+
+??? example  "[unitTriggerTarget] refreshes attacks"
+	Example: "[This Unit] refreshes attacks"
 
 	Applicable to: UnitTriggerable
 

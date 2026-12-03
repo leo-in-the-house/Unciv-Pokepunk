@@ -312,212 +312,226 @@ UnitPromotionIcons/Operational Range
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Fairy-Type
+UnitPromotionIcons/Eye of Sauron
   rotate: false
   xy: 62, 294
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
+UnitPromotionIcons/Fairy-Type
+  rotate: false
+  xy: 62, 236
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
 UnitPromotionIcons/Fallback
-  rotate: false
-  xy: 62, 236
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Great Generals
-  rotate: false
-  xy: 62, 236
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Quick Study
-  rotate: false
-  xy: 62, 236
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Fighting-Type
   rotate: false
   xy: 62, 178
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Fire-Type
+UnitPromotionIcons/Great Generals
+  rotate: false
+  xy: 62, 178
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Quick Study
+  rotate: false
+  xy: 62, 178
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Fatality
   rotate: false
   xy: 62, 120
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Flamethrower
+UnitPromotionIcons/Fighting-Type
   rotate: false
   xy: 62, 62
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Flight Deck
+UnitPromotionIcons/Fire-Type
   rotate: false
   xy: 62, 4
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Flying
+UnitPromotionIcons/Flamethrower
   rotate: false
   xy: 120, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Flying-Type
+UnitPromotionIcons/Flight Deck
   rotate: false
   xy: 120, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Foresight
+UnitPromotionIcons/Flying
   rotate: false
   xy: 178, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Formation
+UnitPromotionIcons/Flying-Type
   rotate: false
   xy: 120, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Freeze-Dry
+UnitPromotionIcons/Foresight
   rotate: false
   xy: 178, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Frisk
+UnitPromotionIcons/Formation
   rotate: false
   xy: 236, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Frost Breath
+UnitPromotionIcons/Freeze-Dry
   rotate: false
   xy: 120, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Frozen
+UnitPromotionIcons/Frisk
   rotate: false
   xy: 178, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Full Restore
+UnitPromotionIcons/Frost Breath
   rotate: false
   xy: 236, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Ghost-Type
+UnitPromotionIcons/Frozen
   rotate: false
   xy: 294, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Grass-Type
+UnitPromotionIcons/Full Restore
   rotate: false
   xy: 120, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Ground-Type
+UnitPromotionIcons/Ghost-Type
   rotate: false
   xy: 178, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Gust
+UnitPromotionIcons/Grass-Type
   rotate: false
   xy: 236, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Haka War Dance
+UnitPromotionIcons/Ground-Type
   rotate: false
   xy: 294, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Harden
+UnitPromotionIcons/Gust
   rotate: false
   xy: 352, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Hasted
+UnitPromotionIcons/Haka War Dance
   rotate: false
   xy: 120, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Heal Block
+UnitPromotionIcons/Harden
   rotate: false
   xy: 178, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Heal Instantly
+UnitPromotionIcons/Hasted
   rotate: false
   xy: 236, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Home Sweet Home
+UnitPromotionIcons/Heal Block
   rotate: false
   xy: 294, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Hyper Fang
+UnitPromotionIcons/Heal Instantly
   rotate: false
   xy: 352, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Hypnosis
+UnitPromotionIcons/Home Sweet Home
   rotate: false
   xy: 410, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Ice-Type
+UnitPromotionIcons/Hyper Fang
   rotate: false
   xy: 178, 54
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Hypnosis
+  rotate: false
+  xy: 236, 112
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Ice-Type
+  rotate: false
+  xy: 294, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
@@ -531,588 +545,602 @@ UnitPromotionIcons/Ignore terrain cost
   index: -1
 UnitPromotionIcons/Immobilized
   rotate: false
-  xy: 236, 112
+  xy: 352, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Indirect Fire
   rotate: false
-  xy: 294, 170
+  xy: 410, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Interception
   rotate: false
-  xy: 352, 228
+  xy: 468, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Jungle Guerilla
   rotate: false
-  xy: 410, 286
+  xy: 236, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Keen Eye
   rotate: false
-  xy: 468, 344
+  xy: 294, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Lava Eater
   rotate: false
-  xy: 236, 54
+  xy: 352, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Lavascape
   rotate: false
-  xy: 294, 112
+  xy: 410, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Leaf Blade
   rotate: false
-  xy: 352, 170
+  xy: 468, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Leaf Guard
   rotate: false
-  xy: 410, 228
+  xy: 526, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Level 1
   rotate: false
-  xy: 468, 286
+  xy: 294, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Level 2
   rotate: false
-  xy: 526, 344
+  xy: 352, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Level 3
   rotate: false
-  xy: 294, 54
+  xy: 410, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Level 4
   rotate: false
-  xy: 352, 112
+  xy: 468, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Level 5
   rotate: false
-  xy: 410, 170
+  xy: 526, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Level 6
   rotate: false
-  xy: 468, 228
+  xy: 584, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Light Ball
   rotate: false
-  xy: 526, 286
+  xy: 352, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Liquid Ooze
   rotate: false
-  xy: 584, 344
+  xy: 410, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Logistics
   rotate: false
-  xy: 352, 54
+  xy: 468, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Magma Armor
   rotate: false
-  xy: 410, 112
+  xy: 526, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/March
   rotate: false
-  xy: 468, 170
+  xy: 584, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Medic
   rotate: false
-  xy: 526, 228
+  xy: 642, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Mobility
   rotate: false
-  xy: 584, 286
+  xy: 410, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Morale
   rotate: false
-  xy: 642, 344
+  xy: 468, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Mountaineer
   rotate: false
-  xy: 410, 54
+  xy: 526, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Normal-Type
   rotate: false
-  xy: 468, 112
+  xy: 584, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Nurture
   rotate: false
-  xy: 526, 170
+  xy: 642, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Ocean Swimmer
   rotate: false
-  xy: 584, 228
+  xy: 700, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Oripathy
   rotate: false
-  xy: 642, 286
+  xy: 468, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Owl-Eyed
   rotate: false
-  xy: 700, 344
+  xy: 526, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Paralyzed
   rotate: false
-  xy: 468, 54
+  xy: 584, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Pictish Courage
   rotate: false
-  xy: 526, 112
+  xy: 642, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Pin Missile
   rotate: false
-  xy: 584, 170
+  xy: 700, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Plainswalker
   rotate: false
-  xy: 642, 228
+  xy: 758, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Poison Sting
   rotate: false
-  xy: 700, 286
+  xy: 526, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Poison-Type
   rotate: false
-  xy: 758, 344
+  xy: 584, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Poisoned
   rotate: false
-  xy: 526, 54
+  xy: 642, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Potion
   rotate: false
-  xy: 584, 112
+  xy: 700, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Promotion Nullifier
   rotate: false
-  xy: 642, 170
+  xy: 758, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Psychic-Type
   rotate: false
-  xy: 700, 228
+  xy: 816, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
 UnitPromotionIcons/Rage
   rotate: false
-  xy: 758, 286
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Raise Mountain
-  rotate: false
-  xy: 816, 344
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Reflect
-  rotate: false
   xy: 584, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Rejuvenation
+UnitPromotionIcons/Rage Fist
   rotate: false
   xy: 642, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Rivalry
+UnitPromotionIcons/Raise Mountain
   rotate: false
   xy: 700, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Rock-Type
+UnitPromotionIcons/Reflect
   rotate: false
   xy: 758, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Run Away
+UnitPromotionIcons/Rejuvenation
   rotate: false
   xy: 816, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Sand Spit
+UnitPromotionIcons/Rivalry
   rotate: false
   xy: 874, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Sand Tomb
+UnitPromotionIcons/Rock-Type
   rotate: false
   xy: 642, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Scouting
+UnitPromotionIcons/Run Away
   rotate: false
   xy: 700, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Sentry
-  rotate: false
-  xy: 700, 112
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-UnitPromotionIcons/Shadow Haunt
+UnitPromotionIcons/Sand Spit
   rotate: false
   xy: 758, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Shielded
+UnitPromotionIcons/Sand Tomb
   rotate: false
   xy: 816, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Shock
+UnitPromotionIcons/Scouting
   rotate: false
   xy: 874, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Sleeping
+UnitPromotionIcons/Sentry
+  rotate: false
+  xy: 874, 286
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Shadow Haunt
   rotate: false
   xy: 932, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Slinger Withdraw
+UnitPromotionIcons/Shielded
   rotate: false
   xy: 700, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Slowed
+UnitPromotionIcons/Shock
   rotate: false
   xy: 758, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Snow Cloak
+UnitPromotionIcons/Sleeping
   rotate: false
   xy: 816, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Snowscape
+UnitPromotionIcons/Slinger Withdraw
   rotate: false
   xy: 874, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Sortie
+UnitPromotionIcons/Slowed
   rotate: false
   xy: 932, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Spark
+UnitPromotionIcons/Snow Cloak
   rotate: false
   xy: 990, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Spin Fiber
+UnitPromotionIcons/Snowscape
   rotate: false
   xy: 758, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Stealth Rock
+UnitPromotionIcons/Sortie
   rotate: false
   xy: 816, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Steel-Type
+UnitPromotionIcons/Spark
   rotate: false
   xy: 874, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Strengthened
+UnitPromotionIcons/Spin Fiber
   rotate: false
   xy: 932, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Stunned
+UnitPromotionIcons/Stealth Rock
   rotate: false
   xy: 990, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Super Fang
+UnitPromotionIcons/Steel-Type
   rotate: false
   xy: 1048, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Supply
+UnitPromotionIcons/Strengthened
   rotate: false
   xy: 816, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Survivalism
+UnitPromotionIcons/Stunned
   rotate: false
   xy: 874, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Talisman
+UnitPromotionIcons/Super Fang
   rotate: false
   xy: 932, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Tesla Power
+UnitPromotionIcons/Supply
   rotate: false
   xy: 990, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Thunderbolt
+UnitPromotionIcons/Survivalism
   rotate: false
   xy: 1048, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Trapped
+UnitPromotionIcons/Talisman
   rotate: false
   xy: 1106, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Treegnawer
+UnitPromotionIcons/Tesla Power
   rotate: false
   xy: 874, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Vigilant
+UnitPromotionIcons/Thunderbolt
   rotate: false
   xy: 932, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Volley
+UnitPromotionIcons/Trapped
   rotate: false
   xy: 990, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Volt Tackle
+UnitPromotionIcons/Treegnawer
   rotate: false
   xy: 1048, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Vulnerable
+UnitPromotionIcons/Vigilant
   rotate: false
   xy: 1106, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Water Shuriken
+UnitPromotionIcons/Vital Spirit
   rotate: false
   xy: 1164, 344
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Water-Type
+UnitPromotionIcons/Volley
   rotate: false
   xy: 932, 54
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Weakened
+UnitPromotionIcons/Volt Tackle
   rotate: false
   xy: 990, 112
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Wolfpack
+UnitPromotionIcons/Vulnerable
   rotate: false
   xy: 1048, 170
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Wood Gecko
+UnitPromotionIcons/Water Shuriken
   rotate: false
   xy: 1106, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Wood Worm
+UnitPromotionIcons/Water-Type
   rotate: false
   xy: 1164, 286
   size: 50, 50
   orig: 50, 50
   offset: 0, 0
   index: -1
-UnitPromotionIcons/Woodsman
+UnitPromotionIcons/Weakened
   rotate: false
   xy: 1222, 344
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Wolfpack
+  rotate: false
+  xy: 990, 54
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Wood Gecko
+  rotate: false
+  xy: 1048, 112
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Wood Worm
+  rotate: false
+  xy: 1106, 170
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/Woodsman
+  rotate: false
+  xy: 1164, 228
   size: 50, 50
   orig: 50, 50
   offset: 0, 0

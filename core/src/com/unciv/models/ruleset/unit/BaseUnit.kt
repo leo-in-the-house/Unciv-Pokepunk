@@ -209,7 +209,10 @@ class BaseUnit : RulesetObject(), INonPerpetualConstruction {
     override fun canBePurchasedWithStat(city: City?, stat: Stat): Boolean {
         if (city == null) return super.canBePurchasedWithStat(null, stat)
         if (hasUnique(UniqueType.CannotBePurchased)) return false
-        if (getRejectionReasons(city.cityConstructions).any { it.type != RejectionReasonType.Unbuildable  })
+        if (getRejectionReasons(city.cityConstructions).any {
+                it.type != RejectionReasonType.Unbuildable
+                    && it.type != RejectionReasonType.ConsumesResources
+            })
             return false
         if (costFunctions.canBePurchasedWithStat(city, stat)) return true
         return super.canBePurchasedWithStat(city, stat)
@@ -234,7 +237,8 @@ class BaseUnit : RulesetObject(), INonPerpetualConstruction {
 
         if (rejectionReasons.none { !it.shouldShow }) return true
         if (canBePurchasedWithAnyStat(cityConstructions.city)
-            && rejectionReasons.all { it.type == RejectionReasonType.Unbuildable }) return true
+            && rejectionReasons.all { it.type == RejectionReasonType.Unbuildable
+                || it.type == RejectionReasonType.ConsumesResources }) return true
         return false
     }
     
