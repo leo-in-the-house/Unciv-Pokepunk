@@ -89,9 +89,9 @@ object UnitActionsReligion {
         if (!unit.civ.religionManager.maySpreadReligionAtAll(unit)) return emptySequence()
         val city = tile.getCity() ?: return emptySequence()
 
-        val newStyleUnique = UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligion)
+        val newStyleUnique = UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligion, city)
             .firstOrNull() ?: return emptySequence()
-
+        
         val title = UnitActionModifiers.actionTextWithSideEffects("Spread [${unit.getReligionDisplayName()!!}]",
             newStyleUnique, unit)
 

@@ -1,7 +1,9 @@
 package com.unciv.logic.map.mapunit.actions
 
+import com.unciv.logic.city.City
 import com.unciv.logic.map.mapunit.MapUnit
 import com.unciv.logic.map.tile.RoadStatus
+import com.unciv.models.ruleset.unique.GameContext
 import com.unciv.models.ruleset.unique.Unique
 import com.unciv.models.ruleset.unique.UniqueType
 import com.unciv.models.stats.Stat
@@ -21,8 +23,8 @@ object UnitActionModifiers {
     }
 
     @Readonly
-    fun getUsableUnitActionUniques(unit: MapUnit, actionUniqueType: UniqueType) =
-        unit.getMatchingUniques(actionUniqueType)
+    fun getUsableUnitActionUniques(unit: MapUnit, actionUniqueType: UniqueType, city: City? = null) =
+        unit.getMatchingUniques(actionUniqueType, GameContext(GameContext(unit), city = city))
             .filter { unique -> !unique.hasModifier(UniqueType.UnitActionExtraLimitedTimes) }
             .filter { canUse(unit, it) }
 

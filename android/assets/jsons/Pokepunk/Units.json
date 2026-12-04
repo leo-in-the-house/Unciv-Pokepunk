@@ -1077,6 +1077,50 @@
         ]
 	},
 	////////////////////
+	// Fandom Units
+	////////////////////
+	{
+		"name": "Missionary",
+		"unitType": "Civilian",
+		"uniques": [
+            "Can Spread Religion <in cities not following a [major] religion> <for [1] charges> <AI will always use>",
+            "Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
+            "[-1] Sight",
+			"Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Early Fandom unit designed to spread new fandoms to Pantheons.  Can convert cities that you have open borders with to your Fandom with two charges, but can only convert Pantheons, not Fandoms."
+            }
+        ],
+        "charges": 2,
+		"movement": 1,
+		"religiousStrength": 500
+	},
+	{
+		"name": "Inquisitor",
+		"unitType": "Civilian",
+		"uniques": ["Prevents spreading of religion to the city it is next to",
+			"Can remove other religions from cities <in [Friendly] tiles> <for [1] charges> <AI will always use>",
+            "Can be purchased for [300] [Faith] [in all cities in which the majority religion is a major religion]",
+            "[-1] Sight",
+            "Unbuildable", 
+            "Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Defensive Fandom unit.  Can remove other fandom from your cities with one charge."
+            }
+        ],
+        "charges": 1,
+		"movement": 1
+	},
+	////////////////////
 	// Pokémon
 	////////////////////
 	{

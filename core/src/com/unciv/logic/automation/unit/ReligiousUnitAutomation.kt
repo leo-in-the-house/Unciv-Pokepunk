@@ -8,6 +8,7 @@ import com.unciv.logic.automation.ThreatLevel
 import com.unciv.logic.city.City
 import com.unciv.logic.civilization.diplomacy.DiplomacyFlags
 import com.unciv.logic.civilization.diplomacy.RelationshipLevel
+import com.unciv.logic.map.mapunit.actions.UnitActionModifiers
 import com.unciv.models.UnitActionType
 import com.unciv.models.ruleset.unique.UniqueType
 import yairm210.purity.annotations.Readonly
@@ -53,12 +54,15 @@ object ReligiousUnitAutomation {
         
         val city =
             if (ourCitiesWithoutReligion.any())
-                ourCitiesWithoutReligion.minByOrNull { it.getCenterTile().aerialDistanceTo(unit.getTile()) }
+                ourCitiesWithoutReligion
+                    .filter { UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligion, it).any() }
+                    .minByOrNull { it.getCenterTile().aerialDistanceTo(unit.getTile()) }
             else unit.civ.gameInfo.getCities()
                 .filter { it.religion.getMajorityReligion() != unitView.civ().getReligion() }
                 .filter { it.civ.knows(unit.civ) && !it.civ.isAtWarWith(unit.civ) }
                 .filterNot { it.religion.isProtectedByInquisitor(unitView.religion) }
                 .filter { isValidSpreadReligionTarget(it) }
+                .filter { UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligion, it).any() }
                 .minByOrNull { rankCityForReligionSpread(it) }
 
         if (city == null) return
