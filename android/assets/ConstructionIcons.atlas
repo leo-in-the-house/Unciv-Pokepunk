@@ -4,702 +4,569 @@ size: 2048, 2048
 format: RGBA8888
 filter: MipMapLinearLinear, Linear
 repeat: none
-BuildingIcons/Water Mill
-  rotate: false
-  xy: 1044, 372
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
 UnitActionIcons/Transform
   rotate: false
-  xy: 212, 372
+  xy: 1668, 476
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitFlagIcons/UnitFlag
   rotate: false
-  xy: 4, 1772
+  xy: 4, 1668
   size: 256, 256
   orig: 256, 256
   offset: 0, 0
   index: -1
-UnitFlagIcons/UnitFlagCivilian
-  rotate: false
-  xy: 1854, 355
-  size: 178, 217
-  orig: 178, 217
-  offset: 0, 0
-  index: -1
-UnitFlagIcons/UnitFlagCivilianInner
-  rotate: false
-  xy: 4, 299
-  size: 178, 217
-  orig: 178, 217
-  offset: 0, 0
-  index: -1
-UnitFlagIcons/UnitFlagEmbark
-  rotate: false
-  xy: 1668, 176
-  size: 178, 210
-  orig: 178, 210
-  offset: 0, 0
-  index: -1
-UnitFlagIcons/UnitFlagFortify
-  rotate: false
-  xy: 190, 186
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
-UnitFlagIcons/UnitFlagSelection
-  rotate: false
-  xy: 376, 186
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
-UnitFlagIcons/UnitFlagSelectionCivilian
-  rotate: false
-  xy: 1876, 1442
-  size: 157, 170
-  orig: 157, 170
-  offset: 0, 0
-  index: -1
-UnitFlagIcons/UnitFlagSelectionEmbark
-  rotate: false
-  xy: 562, 154
-  size: 178, 210
-  orig: 178, 210
-  offset: 0, 0
-  index: -1
-UnitFlagIcons/UnitFlagSelectionFortify
-  rotate: false
-  xy: 748, 186
-  size: 178, 178
-  orig: 178, 178
-  offset: 0, 0
-  index: -1
 UnitIcons/Annihilape
   rotate: false
-  xy: 268, 1828
+  xy: 4, 1460
   size: 200, 200
   orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Annihilape Wukong
-  rotate: false
-  xy: 1876, 1270
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
-UnitIcons/Archer
-  rotate: false
-  xy: 1876, 1098
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
-UnitIcons/Argo
-  rotate: false
-  xy: 1876, 926
-  size: 156, 164
-  orig: 156, 164
   offset: 0, 0
   index: -1
 UnitIcons/Aristocrat
   rotate: false
-  xy: 476, 1828
+  xy: 268, 1724
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Battering Gogoat
-  rotate: false
-  xy: 1876, 754
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
 UnitIcons/Beedrill
   rotate: false
-  xy: 684, 1828
+  xy: 4, 1252
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Boldore
   rotate: false
-  xy: 892, 1828
+  xy: 476, 1724
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Builder
-  rotate: false
-  xy: 1876, 582
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
 UnitIcons/Butterfree
   rotate: false
-  xy: 1100, 1828
+  xy: 4, 1044
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Caterpie
   rotate: false
-  xy: 1308, 1828
+  xy: 684, 1724
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Charizard
   rotate: false
-  xy: 1516, 1828
+  xy: 4, 836
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Charmander
   rotate: false
-  xy: 1724, 1828
+  xy: 892, 1724
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Charmeleon
   rotate: false
-  xy: 268, 1620
+  xy: 4, 628
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Circle
+UnitIcons/Commissar
   rotate: false
-  xy: 1668, 394
-  size: 178, 178
-  orig: 178, 178
+  xy: 1100, 1724
+  size: 200, 200
+  orig: 200, 200
   offset: 0, 0
   index: -1
-OtherIcons/ConstructionCircle
+UnitIcons/Cosplayer
   rotate: false
-  xy: 1668, 394
-  size: 178, 178
-  orig: 178, 178
+  xy: 4, 420
+  size: 200, 200
+  orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Danmaku Fairy
   rotate: false
-  xy: 476, 1620
+  xy: 1308, 1724
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Digger
-  rotate: false
-  xy: 934, 200
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
 UnitIcons/Diplomat
   rotate: false
-  xy: 684, 1620
+  xy: 4, 212
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/Doujinka
+  rotate: false
+  xy: 1516, 1724
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Druid
   rotate: false
-  xy: 892, 1620
+  xy: 4, 4
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Dryad
   rotate: false
-  xy: 1100, 1620
+  xy: 1724, 1724
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Engineer
+UnitIcons/Enforcer
   rotate: false
-  xy: 1098, 200
-  size: 156, 164
-  orig: 156, 164
+  xy: 212, 1460
+  size: 200, 200
+  orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Entertainer
   rotate: false
-  xy: 1308, 1620
+  xy: 212, 1252
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Farmer
+UnitIcons/Fan Warrior
   rotate: false
-  xy: 1262, 200
-  size: 156, 164
-  orig: 156, 164
+  xy: 212, 1044
+  size: 200, 200
+  orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Froakie
   rotate: false
-  xy: 1516, 1620
+  xy: 212, 836
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Frogadier
   rotate: false
-  xy: 1724, 1620
+  xy: 212, 628
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Froslass
   rotate: false
-  xy: 4, 1564
+  xy: 212, 420
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Furret
   rotate: false
-  xy: 212, 1412
+  xy: 212, 212
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Galley
+UnitIcons/Fursona
   rotate: false
-  xy: 1426, 200
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
-UnitIcons/Gardener
-  rotate: false
-  xy: 1854, 183
-  size: 156, 164
-  orig: 156, 164
+  xy: 212, 4
+  size: 200, 200
+  orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Gastly
   rotate: false
-  xy: 420, 1412
+  xy: 420, 1516
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/General
-  rotate: false
-  xy: 4, 127
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
 UnitIcons/Gengar
   rotate: false
-  xy: 628, 1412
+  xy: 420, 1308
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Gigalith
   rotate: false
-  xy: 836, 1412
+  xy: 628, 1516
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Glalie
   rotate: false
-  xy: 1044, 1412
+  xy: 420, 1100
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/Goth
+  rotate: false
+  xy: 628, 1308
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Gothita
   rotate: false
-  xy: 1252, 1412
+  xy: 836, 1516
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Gothitelle
   rotate: false
-  xy: 1460, 1412
+  xy: 420, 892
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Gothorita
   rotate: false
-  xy: 1668, 1412
+  xy: 628, 1100
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Greninja
   rotate: false
-  xy: 4, 1356
+  xy: 836, 1308
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Grovyle
   rotate: false
-  xy: 212, 1204
+  xy: 1044, 1516
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Haunter
   rotate: false
-  xy: 420, 1204
+  xy: 420, 684
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Hoothoot
   rotate: false
-  xy: 628, 1204
+  xy: 628, 892
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/Idol
+  rotate: false
+  xy: 836, 1100
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Infantry
   rotate: false
-  xy: 836, 1204
+  xy: 1044, 1308
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Jedi Knight
+UnitIcons/Influencer
   rotate: false
-  xy: 934, 28
-  size: 156, 164
-  orig: 156, 164
+  xy: 1252, 1516
+  size: 200, 200
+  orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Kakuna
   rotate: false
-  xy: 1044, 1204
+  xy: 420, 476
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Kivotos Student
   rotate: false
-  xy: 1252, 1204
+  xy: 628, 684
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Leavanny
   rotate: false
-  xy: 1460, 1204
+  xy: 836, 892
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Lumberjack
-  rotate: false
-  xy: 1098, 28
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
 UnitIcons/Luxio
   rotate: false
-  xy: 1668, 1204
+  xy: 1044, 1100
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Luxray
   rotate: false
-  xy: 4, 1148
+  xy: 1252, 1308
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Magcargo
   rotate: false
-  xy: 212, 996
+  xy: 1460, 1516
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/Magical Girl
+  rotate: false
+  xy: 420, 268
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/Maid
+  rotate: false
+  xy: 628, 476
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Mankey
   rotate: false
-  xy: 420, 996
+  xy: 836, 684
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Merchant
+UnitIcons/Mascot
   rotate: false
-  xy: 1262, 28
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
-UnitIcons/Mermaid
-  rotate: false
-  xy: 1426, 28
-  size: 156, 164
-  orig: 156, 164
+  xy: 1044, 892
+  size: 200, 200
+  orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Metapod
   rotate: false
-  xy: 628, 996
+  xy: 1252, 1100
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Mudsdale Chariot
-  rotate: false
-  xy: 168, 14
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
 UnitIcons/Noctowl
   rotate: false
-  xy: 836, 996
+  xy: 1460, 1308
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Oripath
   rotate: false
-  xy: 1044, 996
+  xy: 1668, 1516
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Philosopher
+UnitIcons/Otaku
   rotate: false
-  xy: 332, 14
-  size: 156, 164
-  orig: 156, 164
+  xy: 420, 60
+  size: 200, 200
+  orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Pichu
   rotate: false
-  xy: 1252, 996
+  xy: 628, 268
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Pikachu
   rotate: false
-  xy: 1460, 996
+  xy: 836, 476
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
-UnitIcons/Pokémon Breeder
-  rotate: false
-  xy: 748, 14
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
-UnitIcons/Pokémon Hunter
-  rotate: false
-  xy: 1854, 11
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
-UnitIcons/Pokémon Trapper
-  rotate: false
-  xy: 1590, 4
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
 UnitIcons/Priestess
   rotate: false
-  xy: 1668, 996
+  xy: 1044, 684
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Primeape
   rotate: false
-  xy: 4, 940
+  xy: 1252, 892
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Raichu
   rotate: false
-  xy: 212, 788
+  xy: 1460, 1100
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Rapidashman
   rotate: false
-  xy: 420, 788
+  xy: 1668, 1308
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Raticate
   rotate: false
-  xy: 628, 788
+  xy: 628, 60
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Rattata
   rotate: false
-  xy: 836, 788
+  xy: 836, 268
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Roggenrola
   rotate: false
-  xy: 1044, 788
+  xy: 1044, 476
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/Roleplayer
+  rotate: false
+  xy: 1252, 684
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Sandaconda
   rotate: false
-  xy: 1252, 788
+  xy: 1460, 892
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Sceptile
   rotate: false
-  xy: 1460, 788
+  xy: 1668, 1100
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Seaking Rider
   rotate: false
-  xy: 1668, 788
+  xy: 836, 60
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Sentret
   rotate: false
-  xy: 4, 732
+  xy: 1044, 268
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Settler
   rotate: false
-  xy: 212, 580
+  xy: 1252, 476
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Sewaddle
   rotate: false
-  xy: 420, 580
+  xy: 1460, 684
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Shinx
   rotate: false
-  xy: 628, 580
+  xy: 1668, 892
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Silicobra
   rotate: false
-  xy: 836, 580
+  xy: 1044, 60
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Slugma
   rotate: false
-  xy: 1044, 580
+  xy: 1252, 268
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Snorunt
   rotate: false
-  xy: 1252, 580
+  xy: 1460, 476
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Swadloon
   rotate: false
-  xy: 1460, 580
+  xy: 1668, 684
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Tentacool
   rotate: false
-  xy: 1668, 580
+  xy: 1252, 60
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Tentacruel
   rotate: false
-  xy: 4, 524
+  xy: 1460, 268
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Traveler
   rotate: false
-  xy: 420, 372
+  xy: 1460, 60
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/Treecko
   rotate: false
-  xy: 628, 372
+  xy: 1668, 268
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
   index: -1
 UnitIcons/War Copperajah
   rotate: false
-  xy: 836, 372
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Weedle
-  rotate: false
-  xy: 1252, 372
-  size: 200, 200
-  orig: 200, 200
-  offset: 0, 0
-  index: -1
-UnitIcons/Wizard
-  rotate: false
-  xy: 1460, 372
+  xy: 1668, 60
   size: 200, 200
   orig: 200, 200
   offset: 0, 0
@@ -712,2409 +579,2688 @@ filter: MipMapLinearLinear, Linear
 repeat: none
 BuildingIcons/Alhambra
   rotate: false
-  xy: 332, 1659
+  xy: 988, 1536
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Altar to Celebi
   rotate: false
-  xy: 604, 1943
+  xy: 1152, 1371
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Altar to Mew
   rotate: false
-  xy: 4, 1147
+  xy: 824, 1364
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Amphitheater
   rotate: false
-  xy: 332, 1551
+  xy: 1152, 1263
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Theatre
   rotate: false
-  xy: 332, 1551
+  xy: 1152, 1263
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Angkor Wat
   rotate: false
-  xy: 4, 1039
+  xy: 1470, 1231
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Apollo Program
   rotate: false
-  xy: 928, 1943
+  xy: 1686, 1225
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Aqueduct
   rotate: false
-  xy: 4, 823
+  xy: 1794, 1225
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Armory
   rotate: false
-  xy: 1036, 1943
+  xy: 1902, 1225
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Arsenal
   rotate: false
-  xy: 4, 715
+  xy: 496, 1217
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Artist Alley
+  rotate: false
+  xy: 112, 1209
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Bakery
   rotate: false
-  xy: 4, 391
+  xy: 604, 1192
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Bank
   rotate: false
-  xy: 4, 283
+  xy: 1148, 1155
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Barad-Dur
   rotate: false
-  xy: 1576, 1943
+  xy: 820, 1148
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Barracks
   rotate: false
-  xy: 4, 175
+  xy: 1368, 1123
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Basilicom
   rotate: false
-  xy: 1684, 1943
+  xy: 1256, 1117
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Bazaar
   rotate: false
-  xy: 1900, 1943
+  xy: 1692, 1117
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Big Ben
   rotate: false
-  xy: 604, 1835
+  xy: 1908, 1117
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Bomb Shelter
   rotate: false
-  xy: 712, 1835
+  xy: 436, 1109
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Brandenburg Gate
   rotate: false
-  xy: 1036, 1835
+  xy: 220, 1101
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Brickyard
   rotate: false
-  xy: 1144, 1835
+  xy: 328, 1101
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Broadcast Tower
   rotate: false
-  xy: 1252, 1835
+  xy: 928, 1091
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Burial Tomb
   rotate: false
-  xy: 1468, 1835
+  xy: 544, 1084
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/CN Tower
   rotate: false
-  xy: 1576, 1835
+  xy: 652, 1084
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Carpenter
   rotate: false
-  xy: 276, 1427
+  xy: 1472, 1009
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Castle
   rotate: false
-  xy: 112, 1211
+  xy: 1688, 1009
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Cathedral
   rotate: false
-  xy: 112, 995
+  xy: 436, 1001
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Ceilidh Hall
   rotate: false
-  xy: 112, 887
+  xy: 112, 993
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Chichen Itza
   rotate: false
-  xy: 112, 779
+  xy: 328, 993
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Circus
   rotate: false
-  xy: 112, 671
+  xy: 976, 983
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Circus Maximus
   rotate: false
-  xy: 220, 779
+  xy: 544, 976
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Coffee House
   rotate: false
-  xy: 112, 563
+  xy: 652, 976
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Colosseum
   rotate: false
-  xy: 220, 671
+  xy: 1084, 939
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Colossus
   rotate: false
-  xy: 112, 455
+  xy: 760, 932
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Constabulary
   rotate: false
-  xy: 220, 347
+  xy: 1684, 901
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Courthouse
   rotate: false
-  xy: 328, 887
+  xy: 976, 875
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Cristo Redentor
   rotate: false
-  xy: 328, 779
+  xy: 544, 868
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Drumcrafter
   rotate: false
-  xy: 328, 239
+  xy: 1192, 793
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Eiffel Tower
   rotate: false
-  xy: 328, 131
+  xy: 1408, 793
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Enchanted Axemill
   rotate: false
-  xy: 328, 23
+  xy: 1516, 793
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Factory
   rotate: false
-  xy: 436, 1119
+  xy: 436, 785
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Fallback
   rotate: false
-  xy: 436, 1011
+  xy: 4, 777
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Fanclub
+  rotate: false
+  xy: 112, 777
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Fire Emblem Castle
   rotate: false
-  xy: 436, 795
+  xy: 328, 777
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Floating Gardens
   rotate: false
-  xy: 436, 687
+  xy: 868, 767
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Forbidden Palace
   rotate: false
-  xy: 436, 579
+  xy: 976, 767
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Forge
   rotate: false
-  xy: 436, 363
+  xy: 652, 760
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Garden
   rotate: false
-  xy: 552, 1727
+  xy: 1408, 685
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Granary
   rotate: false
-  xy: 876, 1727
+  xy: 1732, 685
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Grand Temple
   rotate: false
-  xy: 984, 1727
+  xy: 1840, 685
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Great Firewall
   rotate: false
-  xy: 1416, 1727
+  xy: 220, 669
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Great Mosque of Djenne
   rotate: false
-  xy: 548, 1619
+  xy: 976, 659
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Great Wall
   rotate: false
-  xy: 872, 1619
+  xy: 1084, 615
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Green Belt
   rotate: false
-  xy: 1196, 1619
+  xy: 1192, 577
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Hagia Sophia
   rotate: false
-  xy: 1412, 1619
+  xy: 1516, 577
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Hanging Gardens
   rotate: false
-  xy: 1740, 1727
+  xy: 1732, 577
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Hanse
   rotate: false
-  xy: 1848, 1727
+  xy: 1840, 577
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Harbor
   rotate: false
-  xy: 492, 1511
+  xy: 436, 569
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Hermitage
   rotate: false
-  xy: 1524, 1625
+  xy: 4, 561
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Heroic Epic
   rotate: false
-  xy: 1520, 1517
+  xy: 112, 561
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Himeji Castle
   rotate: false
-  xy: 1628, 1517
+  xy: 220, 561
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Hospital
   rotate: false
-  xy: 544, 1079
+  xy: 652, 544
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Hubble Space Telescope
   rotate: false
-  xy: 544, 971
+  xy: 1084, 507
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Hydro Plant
   rotate: false
-  xy: 544, 431
+  xy: 1516, 469
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Idol Stage
+  rotate: false
+  xy: 1624, 469
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Ironworks
   rotate: false
-  xy: 544, 107
+  xy: 436, 461
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Kremlin
   rotate: false
-  xy: 652, 971
+  xy: 544, 436
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Krepost
   rotate: false
-  xy: 652, 863
+  xy: 652, 436
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Leaning Tower of Pisa
   rotate: false
-  xy: 652, 431
+  xy: 1192, 361
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Library
   rotate: false
-  xy: 652, 215
+  xy: 1516, 361
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Lighthouse
   rotate: false
-  xy: 652, 107
+  xy: 1624, 361
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Longhouse
   rotate: false
-  xy: 1844, 1409
+  xy: 1840, 361
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Machu Picchu
   rotate: false
-  xy: 760, 1187
+  xy: 4, 345
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Maid Cafe
+  rotate: false
+  xy: 112, 345
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Manhattan Project
   rotate: false
-  xy: 760, 971
+  xy: 868, 335
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Market
   rotate: false
-  xy: 760, 539
+  xy: 1084, 291
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Maskmaker
   rotate: false
-  xy: 760, 431
+  xy: 760, 284
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Mausoleum of Halicarnassus
   rotate: false
-  xy: 760, 323
+  xy: 1300, 259
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Medical Lab
   rotate: false
-  xy: 760, 107
+  xy: 1408, 253
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Military Academy
   rotate: false
-  xy: 868, 1193
+  xy: 1624, 253
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Military Base
   rotate: false
-  xy: 868, 1085
+  xy: 1732, 253
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Mint
   rotate: false
-  xy: 868, 977
+  xy: 1840, 253
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Mirrorsmith
   rotate: false
-  xy: 868, 761
+  xy: 328, 243
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Monastery
   rotate: false
-  xy: 868, 113
+  xy: 544, 220
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Monument
   rotate: false
-  xy: 924, 1301
+  xy: 652, 220
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Mosque
   rotate: false
-  xy: 976, 1193
+  xy: 1084, 183
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Mud Pyramid Mosque
   rotate: false
-  xy: 976, 1085
+  xy: 760, 176
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Mughal Fort
   rotate: false
-  xy: 976, 977
+  xy: 1300, 151
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Museum
   rotate: false
-  xy: 976, 869
+  xy: 1192, 145
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/National College
   rotate: false
-  xy: 976, 438
+  xy: 1732, 145
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/National Epic
   rotate: false
-  xy: 976, 330
+  xy: 1840, 145
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/National Intelligence Agency
   rotate: false
-  xy: 976, 222
+  xy: 436, 137
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/National Treasury
   rotate: false
-  xy: 976, 114
+  xy: 328, 135
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Neuschwanstein
   rotate: false
-  xy: 1032, 1301
+  xy: 4, 129
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Notre Dame
   rotate: false
-  xy: 1084, 1085
+  xy: 220, 129
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Nuclear Plant
   rotate: false
-  xy: 1084, 869
+  xy: 976, 119
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Observatory
   rotate: false
-  xy: 1084, 653
+  xy: 652, 112
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Opera House
   rotate: false
-  xy: 1084, 545
+  xy: 1084, 75
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Oxford University
   rotate: false
-  xy: 1084, 437
+  xy: 760, 68
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Pagoda
   rotate: false
-  xy: 1084, 329
+  xy: 1300, 43
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Palace
   rotate: false
-  xy: 1084, 221
+  xy: 1516, 38
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Palisade
   rotate: false
-  xy: 1084, 113
+  xy: 1192, 37
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Walls
   rotate: false
-  xy: 1084, 113
+  xy: 1192, 37
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Paper Maker
   rotate: false
-  xy: 1192, 1193
+  xy: 1624, 37
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Pentagon
   rotate: false
-  xy: 1192, 869
+  xy: 436, 29
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Petra
   rotate: false
-  xy: 1192, 653
+  xy: 4, 21
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Pokémon Colosseum
   rotate: false
-  xy: 1192, 221
+  xy: 976, 11
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Police Station
   rotate: false
-  xy: 1192, 113
+  xy: 544, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/Porcelain Tower
   rotate: false
-  xy: 1248, 1301
+  xy: 652, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-BuildingIcons/Potter
-  rotate: false
-  xy: 1300, 1193
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Public School
-  rotate: false
-  xy: 1300, 869
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Pyramid
-  rotate: false
-  xy: 1300, 761
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Recycling Center
-  rotate: false
-  xy: 1300, 545
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Research Lab
-  rotate: false
-  xy: 1300, 329
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Satrap's Court
-  rotate: false
-  xy: 1408, 653
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Scriptorium
-  rotate: false
-  xy: 1408, 437
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Scrollmaker
-  rotate: false
-  xy: 1408, 329
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Seaport
-  rotate: false
-  xy: 1408, 113
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Search the Land
-  rotate: false
-  xy: 1464, 1301
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Shrine
-  rotate: false
-  xy: 1680, 1301
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Sistine Chapel
-  rotate: false
-  xy: 1788, 1301
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Smokehouse
-  rotate: false
-  xy: 1516, 653
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Solar Plant
-  rotate: false
-  xy: 1516, 545
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Spaceship Factory
-  rotate: false
-  xy: 1516, 437
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Stable
-  rotate: false
-  xy: 1516, 329
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Stadium
-  rotate: false
-  xy: 1516, 221
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Statue of Liberty
-  rotate: false
-  xy: 1896, 1301
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Statue of Zeus
-  rotate: false
-  xy: 868, 5
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Stele
-  rotate: false
-  xy: 1084, 5
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Stock Exchange
-  rotate: false
-  xy: 1192, 5
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Stone Works
-  rotate: false
-  xy: 1300, 5
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Stonehenge
-  rotate: false
-  xy: 1408, 5
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Sydney Opera House
-  rotate: false
-  xy: 1896, 1193
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Taj Mahal
-  rotate: false
-  xy: 1624, 1085
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Temple
-  rotate: false
-  xy: 1624, 869
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Temple of Artemis
-  rotate: false
-  xy: 1624, 761
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Terracotta Army
-  rotate: false
-  xy: 1624, 545
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/The Great Library
-  rotate: false
-  xy: 1624, 437
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/The Great Lighthouse
-  rotate: false
-  xy: 1624, 329
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/The Louvre
-  rotate: false
-  xy: 1624, 221
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/The Oracle
-  rotate: false
-  xy: 1624, 113
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/The Pyramids
-  rotate: false
-  xy: 1624, 5
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/United Nations
-  rotate: false
-  xy: 1732, 544
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/University
-  rotate: false
-  xy: 1732, 436
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Utopia Project
-  rotate: false
-  xy: 1732, 328
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Walls of Babylon
-  rotate: false
-  xy: 1840, 977
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Wat
-  rotate: false
-  xy: 1840, 653
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Weaver
-  rotate: false
-  xy: 1840, 545
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Windmill
-  rotate: false
-  xy: 1840, 437
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-BuildingIcons/Workshop
-  rotate: false
-  xy: 1840, 221
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-MayaCalendar/0
-  rotate: false
-  xy: 2008, 1935
-  size: 25, 50
-  orig: 25, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/1
-  rotate: false
-  xy: 1032, 1453
-  size: 13, 50
-  orig: 13, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/10
-  rotate: false
-  xy: 1941, 55
-  size: 21, 50
-  orig: 21, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/11
-  rotate: false
-  xy: 62, 9
-  size: 35, 50
-  orig: 35, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/12
-  rotate: false
-  xy: 1898, 55
-  size: 35, 50
-  orig: 35, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/13
-  rotate: false
-  xy: 776, 49
-  size: 35, 50
-  orig: 35, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/14
-  rotate: false
-  xy: 2008, 1993
-  size: 35, 50
-  orig: 35, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/15
-  rotate: false
-  xy: 819, 49
-  size: 30, 50
-  orig: 30, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/16
-  rotate: false
-  xy: 2004, 1243
-  size: 40, 50
-  orig: 40, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/17
-  rotate: false
-  xy: 440, 1561
-  size: 40, 50
-  orig: 40, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/18
-  rotate: false
-  xy: 492, 1345
-  size: 40, 50
-  orig: 40, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/19
-  rotate: false
-  xy: 1956, 1777
-  size: 40, 50
-  orig: 40, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/2
-  rotate: false
-  xy: 1952, 1567
-  size: 13, 50
-  orig: 13, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/3
-  rotate: false
-  xy: 1952, 1509
-  size: 13, 50
-  orig: 13, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/4
-  rotate: false
-  xy: 1952, 1451
-  size: 13, 50
-  orig: 13, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/5
-  rotate: false
-  xy: 1948, 1027
-  size: 10, 50
-  orig: 10, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/6
-  rotate: false
-  xy: 2008, 1877
-  size: 25, 50
-  orig: 25, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/7
-  rotate: false
-  xy: 1956, 1719
-  size: 25, 50
-  orig: 25, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/8
-  rotate: false
-  xy: 2008, 1819
-  size: 25, 50
-  orig: 25, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/9
-  rotate: false
-  xy: 1989, 1719
-  size: 25, 50
-  orig: 25, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/Baktun
-  rotate: false
-  xy: 4, 9
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/Katun
-  rotate: false
-  xy: 1840, 55
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/Maya
-  rotate: false
-  xy: 602, 49
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-MayaCalendar/Tun
-  rotate: false
-  xy: 718, 49
-  size: 50, 50
-  orig: 50, 50
+BuildingIcons/Water Mill
+  rotate: false
+  xy: 4, 1833
+  size: 200, 200
+  orig: 200, 200
   offset: 0, 0
   index: -1
 OtherIcons/ConvertCulture
   rotate: false
-  xy: 220, 239
+  xy: 1900, 901
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 OtherIcons/ConvertFaith
   rotate: false
-  xy: 220, 131
+  xy: 436, 893
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 OtherIcons/ConvertFood
   rotate: false
-  xy: 112, 23
+  xy: 4, 885
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 OtherIcons/ConvertGold
   rotate: false
-  xy: 220, 23
+  xy: 112, 885
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 OtherIcons/ConvertNothing
   rotate: false
-  xy: 328, 1211
+  xy: 220, 885
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 OtherIcons/ConvertScience
   rotate: false
-  xy: 328, 1103
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-OtherIcons/WLTK 1
-  rotate: false
-  xy: 1732, 220
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-OtherIcons/WLTK 2
-  rotate: false
-  xy: 1732, 112
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-OtherIcons/WLTK LR
-  rotate: false
-  xy: 1732, 4
+  xy: 328, 885
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/AddInCapital
   rotate: false
-  xy: 496, 1943
+  xy: 1930, 1821
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/AirSweep
   rotate: false
-  xy: 168, 1427
+  xy: 1930, 1713
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/Automate
   rotate: false
-  xy: 4, 499
+  xy: 932, 1199
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/HurryConstruction
   rotate: false
-  xy: 4, 499
+  xy: 932, 1199
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/ConductTradeMission
   rotate: false
-  xy: 220, 455
+  xy: 1468, 901
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/ConstructImprovement
   rotate: false
-  xy: 112, 131
+  xy: 1792, 901
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/Repair
   rotate: false
-  xy: 112, 131
+  xy: 1792, 901
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/DisbandUnit
   rotate: false
-  xy: 328, 455
+  xy: 760, 824
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/EnhanceReligion
   rotate: false
-  xy: 384, 1443
+  xy: 1624, 793
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/FoundReligion
   rotate: false
-  xy: 384, 1443
+  xy: 1624, 793
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/Escort
   rotate: false
-  xy: 384, 1335
+  xy: 1732, 793
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/Explore
   rotate: false
-  xy: 436, 1227
+  xy: 1840, 793
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/Fortify
   rotate: false
-  xy: 436, 255
+  xy: 1084, 723
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/FortifyUntilHealed
   rotate: false
-  xy: 436, 255
+  xy: 1084, 723
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/Guard
   rotate: false
-  xy: 436, 255
+  xy: 1084, 723
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/FoundCity
   rotate: false
-  xy: 436, 147
+  xy: 760, 716
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitActionIcons/HideMore
-  rotate: false
-  xy: 544, 49
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
 UnitActionIcons/HurryPolicy
   rotate: false
-  xy: 544, 863
+  xy: 760, 500
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/HurryResearch
   rotate: false
-  xy: 544, 755
+  xy: 1300, 475
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitActionIcons/MoveTo
-  rotate: false
-  xy: 660, 49
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
-UnitActionIcons/ShowMore
-  rotate: false
-  xy: 660, 49
-  size: 50, 50
-  orig: 50, 50
-  offset: 0, 0
-  index: -1
 UnitActionIcons/Paradrop
   rotate: false
-  xy: 1192, 1085
+  xy: 1732, 37
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitActionIcons/Pillage
   rotate: false
-  xy: 1192, 329
+  xy: 868, 11
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitActionIcons/Present
+UnitFlagIcons/UnitFlagCivilian
   rotate: false
-  xy: 1300, 1085
-  size: 100, 100
-  orig: 100, 100
+  xy: 814, 1816
+  size: 178, 217
+  orig: 178, 217
   offset: 0, 0
   index: -1
-UnitActionIcons/Promote
+UnitFlagIcons/UnitFlagCivilianInner
   rotate: false
-  xy: 816, 1409
-  size: 100, 94
-  orig: 100, 94
+  xy: 1000, 1816
+  size: 178, 217
+  orig: 178, 217
   offset: 0, 0
   index: -1
-UnitActionIcons/Upgrade
+UnitFlagIcons/UnitFlagEmbark
   rotate: false
-  xy: 816, 1409
-  size: 100, 94
-  orig: 100, 94
+  xy: 1186, 1823
+  size: 178, 210
+  orig: 178, 210
   offset: 0, 0
   index: -1
-UnitActionIcons/RemoveHeresy
+UnitFlagIcons/UnitFlagFortify
   rotate: false
-  xy: 1300, 437
-  size: 100, 100
-  orig: 100, 100
+  xy: 1372, 1855
+  size: 178, 178
+  orig: 178, 178
   offset: 0, 0
   index: -1
-UnitActionIcons/RoadConnection
+UnitFlagIcons/UnitFlagSelection
   rotate: false
-  xy: 1300, 113
-  size: 100, 100
-  orig: 100, 100
+  xy: 1558, 1855
+  size: 178, 178
+  orig: 178, 178
   offset: 0, 0
   index: -1
-UnitActionIcons/SetUp
+UnitFlagIcons/UnitFlagSelectionCivilian
   rotate: false
-  xy: 1572, 1301
-  size: 100, 100
-  orig: 100, 100
+  xy: 1372, 1677
+  size: 157, 170
+  orig: 157, 170
   offset: 0, 0
   index: -1
-UnitActionIcons/Skip
+UnitFlagIcons/UnitFlagSelectionEmbark
   rotate: false
-  xy: 1516, 977
-  size: 100, 100
-  orig: 100, 100
+  xy: 1744, 1823
+  size: 178, 210
+  orig: 178, 210
   offset: 0, 0
   index: -1
-UnitActionIcons/Sleep
+UnitFlagIcons/UnitFlagSelectionFortify
   rotate: false
-  xy: 1516, 761
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitActionIcons/Star
-  rotate: false
-  xy: 924, 1409
-  size: 100, 94
-  orig: 100, 94
-  offset: 0, 0
-  index: -1
-UnitActionIcons/StartGoldenAge
-  rotate: false
-  xy: 1516, 113
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitActionIcons/Stop
-  rotate: false
-  xy: 1516, 5
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitActionIcons/StopEscort
-  rotate: false
-  xy: 1516, 5
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitActionIcons/StopMove
-  rotate: false
-  xy: 1516, 5
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitActionIcons/Swap
-  rotate: false
-  xy: 1788, 1193
-  size: 100, 100
-  orig: 100, 100
+  xy: 628, 1669
+  size: 178, 178
+  orig: 178, 178
   offset: 0, 0
   index: -1
 UnitIcons/African Forest Elephant
   rotate: false
-  xy: 4, 1255
+  xy: 496, 1725
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Angel
   rotate: false
-  xy: 712, 1943
+  xy: 824, 1256
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Annihilape Wukong
+  rotate: false
+  xy: 1537, 1683
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Anti-Aircraft Gun
   rotate: false
-  xy: 820, 1943
+  xy: 1260, 1225
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Anti-Tank Gun
   rotate: false
-  xy: 4, 931
+  xy: 1578, 1225
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Archer
+  rotate: false
+  xy: 4, 1661
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
+UnitIcons/Argo
+  rotate: false
+  xy: 168, 1661
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Artillery
   rotate: false
-  xy: 1144, 1943
+  xy: 4, 1209
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Atlatlist
   rotate: false
-  xy: 4, 607
+  xy: 220, 1209
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Atomic Bomb
   rotate: false
-  xy: 1252, 1943
+  xy: 328, 1209
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/B17
   rotate: false
-  xy: 1360, 1943
+  xy: 1040, 1199
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ballista
   rotate: false
-  xy: 1468, 1943
+  xy: 712, 1192
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Battering Gogoat
+  rotate: false
+  xy: 332, 1661
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Battering Ram
   rotate: false
-  xy: 4, 67
+  xy: 1476, 1117
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Battleship
   rotate: false
-  xy: 1792, 1943
+  xy: 1584, 1117
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Berserker
   rotate: false
-  xy: 496, 1835
+  xy: 1800, 1117
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Bomber
   rotate: false
-  xy: 820, 1835
+  xy: 4, 1101
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Bowman
   rotate: false
-  xy: 928, 1835
+  xy: 112, 1101
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Brute
   rotate: false
-  xy: 1360, 1835
+  xy: 1036, 1091
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Builder
+  rotate: false
+  xy: 1186, 1651
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Camel Archer
   rotate: false
-  xy: 1684, 1835
+  xy: 1144, 1047
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Cannon
   rotate: false
-  xy: 1792, 1835
+  xy: 760, 1040
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Caravel
   rotate: false
-  xy: 1900, 1835
+  xy: 1364, 1015
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Carolean
   rotate: false
-  xy: 168, 1319
+  xy: 1252, 1009
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Carrier
   rotate: false
-  xy: 276, 1319
+  xy: 1580, 1009
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Cataphract
   rotate: false
-  xy: 112, 1103
+  xy: 1796, 1009
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Catapult
   rotate: false
-  xy: 220, 1211
+  xy: 1904, 1009
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Cavalry
   rotate: false
-  xy: 220, 1103
+  xy: 4, 993
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Chariot Archer
   rotate: false
-  xy: 220, 995
+  xy: 220, 993
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Chu-Ko-Nu
   rotate: false
-  xy: 220, 887
+  xy: 868, 983
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Circle
+  rotate: false
+  xy: 628, 1855
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
+OtherIcons/ConstructionCircle
+  rotate: false
+  xy: 628, 1855
+  size: 178, 178
+  orig: 178, 178
+  offset: 0, 0
+  index: -1
 UnitIcons/Companion Cavalry
   rotate: false
-  xy: 220, 563
+  xy: 1360, 907
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Composite Bowman
   rotate: false
-  xy: 112, 347
+  xy: 1192, 901
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Conquistador
   rotate: false
-  xy: 112, 239
+  xy: 1576, 901
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Cossack
   rotate: false
-  xy: 328, 995
+  xy: 868, 875
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Crossbowman
   rotate: false
-  xy: 328, 671
+  xy: 652, 868
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Destroyer
   rotate: false
-  xy: 328, 563
+  xy: 1084, 831
   size: 100, 100
   orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Digger
+  rotate: false
+  xy: 814, 1644
+  size: 156, 164
+  orig: 156, 164
   offset: 0, 0
   index: -1
 UnitIcons/Dromon
   rotate: false
-  xy: 328, 347
+  xy: 1300, 799
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Engineer
+  rotate: false
+  xy: 978, 1644
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
+UnitIcons/Farmer
+  rotate: false
+  xy: 1537, 1511
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Fighter
   rotate: false
-  xy: 436, 903
+  xy: 220, 777
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Foreign Legion
   rotate: false
-  xy: 436, 471
+  xy: 544, 760
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Frigate
   rotate: false
-  xy: 436, 39
+  xy: 1300, 691
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Galleass
   rotate: false
-  xy: 444, 1727
+  xy: 1192, 685
   size: 100, 100
   orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Galley
+  rotate: false
+  xy: 1350, 1505
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
+UnitIcons/Gardener
+  rotate: false
+  xy: 1701, 1505
+  size: 156, 164
+  orig: 156, 164
   offset: 0, 0
   index: -1
 UnitIcons/Gatling Gun
   rotate: false
-  xy: 660, 1727
+  xy: 1516, 685
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/General
+  rotate: false
+  xy: 1865, 1505
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Giant Death Robot
   rotate: false
-  xy: 768, 1727
+  xy: 1624, 685
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great Admiral
   rotate: false
-  xy: 1092, 1727
+  xy: 436, 677
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great Artist
   rotate: false
-  xy: 1200, 1727
+  xy: 4, 669
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great Engineer
   rotate: false
-  xy: 1308, 1727
+  xy: 112, 669
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great General
   rotate: false
-  xy: 1524, 1733
+  xy: 328, 675
   size: 100, 94
   orig: 100, 94
   offset: 0, 0
   index: -1
 UnitIcons/Great Merchant
   rotate: false
-  xy: 440, 1619
+  xy: 868, 659
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great Prophet
   rotate: false
-  xy: 656, 1619
+  xy: 544, 652
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great Scientist
   rotate: false
-  xy: 764, 1619
+  xy: 652, 652
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great War Bomber
   rotate: false
-  xy: 980, 1619
+  xy: 760, 608
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Great War Infantry
   rotate: false
-  xy: 1088, 1619
+  xy: 1300, 583
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Guided Missile
   rotate: false
-  xy: 1304, 1619
+  xy: 1408, 577
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Hakkapeliitta
   rotate: false
-  xy: 1632, 1727
+  xy: 1624, 577
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Helicopter Gunship
   rotate: false
-  xy: 492, 1403
+  xy: 328, 567
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Hoplite
   rotate: false
-  xy: 600, 1403
+  xy: 868, 551
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Horse Archer
   rotate: false
-  xy: 544, 1295
+  xy: 976, 551
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Horseman
   rotate: false
-  xy: 544, 1187
+  xy: 544, 544
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Hussar
   rotate: false
-  xy: 544, 647
+  xy: 1192, 469
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Hwach'a
   rotate: false
-  xy: 544, 539
+  xy: 1408, 469
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Inquisitor
   rotate: false
-  xy: 544, 323
+  xy: 1732, 469
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Ironclad
   rotate: false
-  xy: 544, 215
+  xy: 1840, 469
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Jaguar
   rotate: false
-  xy: 1520, 1409
+  xy: 328, 459
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Janissary
   rotate: false
-  xy: 1628, 1409
+  xy: 4, 453
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Jedi Knight
+  rotate: false
+  xy: 496, 1497
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Jet Fighter
   rotate: false
-  xy: 1736, 1517
+  xy: 112, 453
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Keshik
   rotate: false
-  xy: 1736, 1409
+  xy: 220, 453
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Khan
   rotate: false
-  xy: 652, 1187
+  xy: 868, 443
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Knight
   rotate: false
-  xy: 652, 1079
+  xy: 976, 443
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Lancer
   rotate: false
-  xy: 652, 755
+  xy: 1084, 399
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Landship
   rotate: false
-  xy: 652, 647
+  xy: 760, 392
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Landsknecht
   rotate: false
-  xy: 652, 539
+  xy: 1300, 367
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Legion
   rotate: false
-  xy: 652, 323
+  xy: 1408, 361
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Longbowman
   rotate: false
-  xy: 1844, 1517
+  xy: 1732, 361
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Longswordsman
   rotate: false
-  xy: 708, 1403
+  xy: 436, 353
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Lumberjack
+  rotate: false
+  xy: 4, 1489
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Machine Gun
   rotate: false
-  xy: 708, 1295
+  xy: 328, 351
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mandekalu Cavalry
   rotate: false
-  xy: 760, 1079
+  xy: 220, 345
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Maori Warrior
   rotate: false
-  xy: 760, 863
+  xy: 976, 335
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Marauder
   rotate: false
-  xy: 760, 755
+  xy: 544, 328
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Marine
   rotate: false
-  xy: 760, 647
+  xy: 652, 328
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mechanized Infantry
   rotate: false
-  xy: 760, 215
+  xy: 1192, 253
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mehal Sefari
   rotate: false
-  xy: 816, 1301
+  xy: 1516, 253
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Merchant
+  rotate: false
+  xy: 168, 1489
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
+UnitIcons/Mermaid
+  rotate: false
+  xy: 332, 1489
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Minuteman
   rotate: false
-  xy: 868, 869
+  xy: 436, 245
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Missile Cruiser
   rotate: false
-  xy: 868, 653
+  xy: 4, 237
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Missionary
   rotate: false
-  xy: 868, 545
+  xy: 112, 237
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mobile SAM
   rotate: false
-  xy: 868, 437
+  xy: 220, 237
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Modern Armor
   rotate: false
-  xy: 868, 329
+  xy: 868, 227
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Mohawk Warrior
   rotate: false
-  xy: 868, 221
+  xy: 976, 227
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Mudsdale Chariot
+  rotate: false
+  xy: 1142, 1479
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Musketeer
   rotate: false
-  xy: 976, 761
+  xy: 1408, 145
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Musketman
   rotate: false
-  xy: 976, 654
+  xy: 1516, 146
   size: 100, 99
   orig: 100, 99
   offset: 0, 0
   index: -1
 UnitIcons/Naresuan's Elephant
   rotate: false
-  xy: 976, 546
+  xy: 1624, 145
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Norwegian Ski Infantry
   rotate: false
-  xy: 1084, 1193
+  xy: 112, 129
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Nuclear Missile
   rotate: false
-  xy: 1084, 977
+  xy: 868, 119
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Nuclear Submarine
   rotate: false
-  xy: 1084, 761
+  xy: 544, 112
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Panzer
   rotate: false
-  xy: 1140, 1301
+  xy: 1408, 37
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Paratrooper
   rotate: false
-  xy: 1192, 977
+  xy: 1840, 37
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Persian Immortal
   rotate: false
-  xy: 1192, 761
+  xy: 328, 27
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitIcons/Philosopher
+  rotate: false
+  xy: 660, 1472
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
 UnitIcons/Pictish Warrior
   rotate: false
-  xy: 1192, 545
+  xy: 112, 21
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Pikeman
   rotate: false
-  xy: 1192, 437
+  xy: 220, 21
   size: 100, 100
   orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Pokémon Breeder
+  rotate: false
+  xy: 824, 1472
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
+UnitIcons/Pokémon Hunter
+  rotate: false
+  xy: 1514, 1339
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
+UnitIcons/Pokémon Trapper
+  rotate: false
+  xy: 1306, 1333
+  size: 156, 164
+  orig: 156, 164
   offset: 0, 0
   index: -1
 UnitIcons/Poochyena Scout
   rotate: false
-  xy: 4, 1879
+  xy: 1678, 1333
   size: 156, 164
   orig: 156, 164
-  offset: 0, 0
-  index: -1
-UnitIcons/Privateer
-  rotate: false
-  xy: 1300, 977
-  size: 100, 100
-  orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Prospector
   rotate: false
-  xy: 4, 1707
+  xy: 1842, 1333
   size: 156, 164
   orig: 156, 164
   offset: 0, 0
   index: -1
-UnitIcons/Quinquereme
-  rotate: false
-  xy: 1300, 653
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Rifleman
-  rotate: false
-  xy: 1300, 221
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Rocket Artillery
-  rotate: false
-  xy: 1356, 1301
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/SS Booster
-  rotate: false
-  xy: 1408, 1193
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/SS Cockpit
-  rotate: false
-  xy: 1408, 1085
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/SS Engine
-  rotate: false
-  xy: 1408, 977
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/SS Stasis Chamber
-  rotate: false
-  xy: 1408, 869
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Samurai
-  rotate: false
-  xy: 1408, 761
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Scout
-  rotate: false
-  xy: 1408, 545
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Sea Beggar
-  rotate: false
-  xy: 1408, 221
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Ship of the Line
-  rotate: false
-  xy: 1516, 1193
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Sipahi
-  rotate: false
-  xy: 1516, 1085
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Skirmisher
-  rotate: false
-  xy: 1516, 869
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
 UnitIcons/Slaver
   rotate: false
-  xy: 168, 1879
+  xy: 496, 1325
   size: 156, 164
   orig: 156, 164
   offset: 0, 0
   index: -1
 UnitIcons/Slinger
   rotate: false
-  xy: 4, 1535
+  xy: 4, 1317
   size: 156, 164
   orig: 156, 164
   offset: 0, 0
   index: -1
 UnitIcons/Spearman
   rotate: false
-  xy: 168, 1707
+  xy: 168, 1317
   size: 156, 164
   orig: 156, 164
   offset: 0, 0
   index: -1
+UnitIcons/Swordsman
+  rotate: false
+  xy: 332, 1317
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
+UnitIcons/Warrior
+  rotate: false
+  xy: 988, 1307
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
+UnitIcons/Weedle
+  rotate: false
+  xy: 212, 1833
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/Wizard
+  rotate: false
+  xy: 420, 1833
+  size: 200, 200
+  orig: 200, 200
+  offset: 0, 0
+  index: -1
+UnitIcons/Worker
+  rotate: false
+  xy: 660, 1300
+  size: 156, 164
+  orig: 156, 164
+  offset: 0, 0
+  index: -1
+pp_firework
+  rotate: false
+  xy: 1930, 1929
+  size: 104, 104
+  orig: 104, 104
+  offset: 0, 0
+  index: -1
+
+ConstructionIcons3.png
+size: 2048, 1024
+format: RGBA8888
+filter: MipMapLinearLinear, Linear
+repeat: none
+BuildingIcons/Potter
+  rotate: false
+  xy: 4, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Public School
+  rotate: false
+  xy: 112, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Pyramid
+  rotate: false
+  xy: 220, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Recycling Center
+  rotate: false
+  xy: 112, 704
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Research Lab
+  rotate: false
+  xy: 328, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Satrap's Court
+  rotate: false
+  xy: 4, 278
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Scriptorium
+  rotate: false
+  xy: 544, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Scrollmaker
+  rotate: false
+  xy: 652, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Seaport
+  rotate: false
+  xy: 544, 704
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Search the Land
+  rotate: false
+  xy: 652, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Secret Fanclub
+  rotate: false
+  xy: 760, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Shrine
+  rotate: false
+  xy: 760, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Sistine Chapel
+  rotate: false
+  xy: 760, 704
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Slave Cult
+  rotate: false
+  xy: 868, 704
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Smokehouse
+  rotate: false
+  xy: 1084, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Solar Plant
+  rotate: false
+  xy: 976, 704
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Spaceship Factory
+  rotate: false
+  xy: 1084, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Stable
+  rotate: false
+  xy: 1192, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Stadium
+  rotate: false
+  xy: 1084, 704
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Statue of Liberty
+  rotate: false
+  xy: 1192, 710
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Statue of Zeus
+  rotate: false
+  xy: 1300, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Stele
+  rotate: false
+  xy: 1408, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Stock Exchange
+  rotate: false
+  xy: 1516, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Stone Works
+  rotate: false
+  xy: 1516, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Stonehenge
+  rotate: false
+  xy: 1624, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Sydney Opera House
+  rotate: false
+  xy: 1840, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Taj Mahal
+  rotate: false
+  xy: 1840, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Temple
+  rotate: false
+  xy: 112, 494
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Temple of Artemis
+  rotate: false
+  xy: 112, 386
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Terracotta Army
+  rotate: false
+  xy: 112, 170
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/The Great Library
+  rotate: false
+  xy: 112, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/The Great Lighthouse
+  rotate: false
+  xy: 220, 596
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/The Louvre
+  rotate: false
+  xy: 328, 596
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/The Oracle
+  rotate: false
+  xy: 220, 488
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/The Pyramids
+  rotate: false
+  xy: 436, 596
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/United Nations
+  rotate: false
+  xy: 328, 380
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/University
+  rotate: false
+  xy: 436, 488
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Utopia Project
+  rotate: false
+  xy: 220, 163
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Walls of Babylon
+  rotate: false
+  xy: 544, 488
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Wat
+  rotate: false
+  xy: 436, 272
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Weaver
+  rotate: false
+  xy: 544, 380
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Windmill
+  rotate: false
+  xy: 652, 488
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/Workshop
+  rotate: false
+  xy: 436, 164
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+MayaCalendar/0
+  rotate: false
+  xy: 1024, 646
+  size: 25, 50
+  orig: 25, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/1
+  rotate: false
+  xy: 695, 372
+  size: 13, 50
+  orig: 13, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/10
+  rotate: false
+  xy: 652, 314
+  size: 21, 50
+  orig: 21, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/11
+  rotate: false
+  xy: 1948, 912
+  size: 35, 50
+  orig: 35, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/12
+  rotate: false
+  xy: 2006, 970
+  size: 35, 50
+  orig: 35, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/13
+  rotate: false
+  xy: 652, 372
+  size: 35, 50
+  orig: 35, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/14
+  rotate: false
+  xy: 710, 430
+  size: 35, 50
+  orig: 35, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/15
+  rotate: false
+  xy: 808, 538
+  size: 30, 50
+  orig: 30, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/16
+  rotate: false
+  xy: 760, 538
+  size: 40, 50
+  orig: 40, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/17
+  rotate: false
+  xy: 976, 646
+  size: 40, 50
+  orig: 40, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/18
+  rotate: false
+  xy: 544, 214
+  size: 40, 50
+  orig: 40, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/19
+  rotate: false
+  xy: 220, 105
+  size: 40, 50
+  orig: 40, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/2
+  rotate: false
+  xy: 846, 538
+  size: 13, 50
+  orig: 13, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/3
+  rotate: false
+  xy: 1057, 646
+  size: 13, 50
+  orig: 13, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/4
+  rotate: false
+  xy: 625, 214
+  size: 13, 50
+  orig: 13, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/5
+  rotate: false
+  xy: 301, 105
+  size: 10, 50
+  orig: 10, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/6
+  rotate: false
+  xy: 592, 214
+  size: 25, 50
+  orig: 25, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/7
+  rotate: false
+  xy: 268, 105
+  size: 25, 50
+  orig: 25, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/8
+  rotate: false
+  xy: 1948, 854
+  size: 25, 50
+  orig: 25, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/9
+  rotate: false
+  xy: 1991, 912
+  size: 25, 50
+  orig: 25, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/Baktun
+  rotate: false
+  xy: 4, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/Katun
+  rotate: false
+  xy: 120, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/Maya
+  rotate: false
+  xy: 178, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+MayaCalendar/Tun
+  rotate: false
+  xy: 652, 430
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+OtherIcons/WLTK 1
+  rotate: false
+  xy: 652, 596
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+OtherIcons/WLTK 2
+  rotate: false
+  xy: 328, 272
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+OtherIcons/WLTK LR
+  rotate: false
+  xy: 436, 380
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/HideMore
+  rotate: false
+  xy: 62, 4
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitActionIcons/MoveTo
+  rotate: false
+  xy: 1948, 970
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitActionIcons/ShowMore
+  rotate: false
+  xy: 1948, 970
+  size: 50, 50
+  orig: 50, 50
+  offset: 0, 0
+  index: -1
+UnitActionIcons/Present
+  rotate: false
+  xy: 4, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/Promote
+  rotate: false
+  xy: 4, 710
+  size: 100, 94
+  orig: 100, 94
+  offset: 0, 0
+  index: -1
+UnitActionIcons/Upgrade
+  rotate: false
+  xy: 4, 710
+  size: 100, 94
+  orig: 100, 94
+  offset: 0, 0
+  index: -1
+UnitActionIcons/RemoveHeresy
+  rotate: false
+  xy: 220, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/RoadConnection
+  rotate: false
+  xy: 220, 704
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/SetUp
+  rotate: false
+  xy: 4, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/Skip
+  rotate: false
+  xy: 868, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/Sleep
+  rotate: false
+  xy: 976, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/Star
+  rotate: false
+  xy: 1192, 818
+  size: 100, 94
+  orig: 100, 94
+  offset: 0, 0
+  index: -1
+UnitActionIcons/StartGoldenAge
+  rotate: false
+  xy: 1300, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/Stop
+  rotate: false
+  xy: 1624, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/StopEscort
+  rotate: false
+  xy: 1624, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/StopMove
+  rotate: false
+  xy: 1624, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitActionIcons/Swap
+  rotate: false
+  xy: 1732, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Privateer
+  rotate: false
+  xy: 112, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Quinquereme
+  rotate: false
+  xy: 4, 602
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Rifleman
+  rotate: false
+  xy: 4, 494
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Rocket Artillery
+  rotate: false
+  xy: 328, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/SS Booster
+  rotate: false
+  xy: 436, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/SS Cockpit
+  rotate: false
+  xy: 4, 386
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/SS Engine
+  rotate: false
+  xy: 328, 704
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/SS Stasis Chamber
+  rotate: false
+  xy: 436, 812
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Samurai
+  rotate: false
+  xy: 544, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Scout
+  rotate: false
+  xy: 436, 704
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Sea Beggar
+  rotate: false
+  xy: 4, 170
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Ship of the Line
+  rotate: false
+  xy: 652, 704
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Sipahi
+  rotate: false
+  xy: 868, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/Skirmisher
+  rotate: false
+  xy: 976, 920
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 UnitIcons/Stealth Bomber
   rotate: false
-  xy: 976, 6
+  xy: 1408, 920
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Submarine
   rotate: false
-  xy: 1680, 1193
+  xy: 1732, 920
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Swordsman
-  rotate: false
-  xy: 332, 1879
-  size: 156, 164
-  orig: 156, 164
-  offset: 0, 0
-  index: -1
 UnitIcons/Tank
   rotate: false
-  xy: 1624, 977
+  xy: 1192, 602
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Tercio
   rotate: false
-  xy: 1624, 653
+  xy: 112, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Trebuchet
   rotate: false
-  xy: 1732, 977
+  xy: 220, 380
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Triplane
   rotate: false
-  xy: 1732, 869
+  xy: 328, 488
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Trireme
   rotate: false
-  xy: 1732, 760
+  xy: 220, 271
   size: 100, 101
   orig: 100, 101
   offset: 0, 0
   index: -1
 UnitIcons/Turtle Ship
   rotate: false
-  xy: 1732, 652
+  xy: 544, 596
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/War Chariot
   rotate: false
-  xy: 1840, 869
+  xy: 760, 596
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/War Elephant
   rotate: false
-  xy: 1840, 761
+  xy: 328, 164
   size: 100, 100
   orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Warrior
-  rotate: false
-  xy: 4, 1363
-  size: 156, 164
-  orig: 156, 164
   offset: 0, 0
   index: -1
 UnitIcons/Work Boats
   rotate: false
-  xy: 1840, 329
+  xy: 868, 596
   size: 100, 100
   orig: 100, 100
-  offset: 0, 0
-  index: -1
-UnitIcons/Worker
-  rotate: false
-  xy: 168, 1535
-  size: 156, 164
-  orig: 156, 164
   offset: 0, 0
   index: -1
 UnitIcons/Zero
   rotate: false
-  xy: 1840, 113
+  xy: 544, 272
   size: 100, 100
   orig: 100, 100
-  offset: 0, 0
-  index: -1
-pp_firework
-  rotate: false
-  xy: 332, 1767
-  size: 104, 104
-  orig: 104, 104
   offset: 0, 0
   index: -1

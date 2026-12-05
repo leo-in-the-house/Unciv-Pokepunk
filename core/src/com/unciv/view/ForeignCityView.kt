@@ -86,6 +86,11 @@ open class ForeignCityView(protected open val city: City,
     // Religion
     @Readonly fun getMajorityReligion(): Religion? = city.religion.getMajorityReligion()
     @Readonly fun getNumberOfFollowers(): Map<String, Int> = city.religion.getNumberOfFollowers()
+    
+    @Readonly fun getFollowersOfMajorityReligion(): Int {
+        val majorityReligion = getMajorityReligion() ?: return 0
+        return getNumberOfFollowers()[majorityReligion.name] ?: 0
+    }
     @Readonly fun getPressuresFromSurroundingCities(): Map<String, Int> = city.religion.getPressuresFromSurroundingCities()
     @Readonly fun getReligionThisIsTheHolyCityOf(): String? = city.religion.religionThisIsTheHolyCityOf
     @Readonly fun isBlockedHolyCity(): Boolean = city.religion.isBlockedHolyCity

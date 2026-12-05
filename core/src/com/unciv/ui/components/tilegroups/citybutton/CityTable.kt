@@ -150,6 +150,11 @@ internal class CityTable(
                 val religionImage = ImageGetter.getReligionIcon(cityReligion.getIconName()).apply {
                     color = textColor }.toGroup(20f)
                 table.add(religionImage).size(20f).padLeft(5f)
+
+                val followersCount = city.getFollowersOfMajorityReligion()
+                val followersLabel = followersCount.toString().toLabel(
+                    fontColor = textColor, fontSize = 13)
+                table.add(followersLabel).expandY().bottom()
             }
         }
 
