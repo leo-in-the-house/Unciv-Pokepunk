@@ -2183,6 +2183,11 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 ??? example  "Can Spread Religion"
 	Applicable to: UnitAction
 
+??? example  "Can Spread Religion to [cityFilter] cities in a [positiveAmount] radius"
+	Example: "Can Spread Religion to [in all cities] cities in a [3] radius"
+
+	Applicable to: UnitAction
+
 ??? example  "Can remove other religions from cities"
 	Applicable to: UnitAction
 

@@ -1,5 +1,6 @@
 package com.unciv.logic.map.mapunit.actions
 
+import com.unciv.logic.city.City
 import com.unciv.logic.civilization.NotificationCategory
 import com.unciv.logic.civilization.diplomacy.DiplomacyFlags
 import com.unciv.logic.civilization.managers.ReligionState
@@ -124,6 +125,68 @@ object UnitActionsReligion {
                 && UnitActionModifiers.canActivateSideEffects(unit, newStyleUnique)}
         ))
     }
+
+
+    internal fun getSpreadReligionInRadiusActions(unit: MapUnit, tile: Tile): Sequence<UnitAction> {
+        if (!unit.civ.religionManager.maySpreadReligionAtAll(unit)) return emptySequence()
+
+        val newStyleUnique = UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligionInRadius)
+            .firstOrNull() ?: return emptySequence()
+
+        val cityFilter = newStyleUnique.params[0]
+        val radius = newStyleUnique.params[1].toInt()
+        val ourReligion = unit.religion ?: return emptySequence()
+
+        val title = UnitActionModifiers.actionTextWithSideEffects("Spread [$ourReligion] to cities in radius",
+            newStyleUnique, unit)
+
+        /** Cities whose City Centers are within [radius] of [from], matching [cityFilter],
+         *  not already following our religion, and not protected by an inquisitor. */
+        @Readonly
+        fun affectedCities(from: Tile): List<City> =
+            unit.civ.gameInfo.getCities()
+                .filter { it.getCenterTile().aerialDistanceTo(from) <= radius &&
+                    it.matchesFilter(cityFilter, unit.civ)
+                    && it.religion.getMajorityReligion()?.name != ourReligion 
+                    && !it.religion.isProtectedByInquisitor(ourReligion) }
+                .toList()
+
+        return sequenceOf(UnitAction(
+            UnitActionType.SpreadReligionInRadius,
+            title = title,
+            associatedUnique = newStyleUnique,
+            action = {
+                affectedCities(tile).forEach { city ->
+                    val followersOfOtherReligions = city.religion.getFollowersOfOtherReligionsThan(ourReligion)
+                    unit.forEachMatchingUnique(UniqueType.StatsWhenSpreading, checkCivInfoUniques = true) { unique ->
+                        unit.civ.addStat(Stat.valueOf(unique.params[1]), followersOfOtherReligions * unique.params[0].toInt())
+                    }
+                    val previousReligion = city.religion.getMajorityReligion()
+                    city.religion.addPressure(ourReligion, getPressureAddedFromSpread(unit))
+                    if (unit.hasUnique(UniqueType.RemoveOtherReligions))
+                        city.religion.removeAllPressuresExceptFor(ourReligion)
+                    val newReligion = city.religion.getMajorityReligion()
+                    if (previousReligion != newReligion && newReligion != null && city.civ != unit.civ) {
+                        city.civ.addNotification("[${unit.civ.civName}]'s [${unit.name}] has converted [${city.name}] to [${newReligion.name}]!", NotificationCategory.Religion)
+                    }
+                }
+                UnitActionModifiers.activateSideEffects(unit, newStyleUnique)
+                // Diplomatic penalty toward civs whose cities we converted
+                affectedCities(tile)
+                    .filter { it.civ != unit.civ }
+                    .filter { it.religion.getMajorityReligion()?.name != ourReligion }
+                    .forEach { city ->
+                        if (city.civ.religionManager.remainingFoundableReligions() != 0
+                            || city.civ.religionManager.religionState > ReligionState.Pantheon)
+                            city.civ.getDiplomacyManager(unit.civ)!!.setFlag(DiplomacyFlags.SpreadReligionInOurCities, 30, true)
+                    }
+            }.takeIf {
+                affectedCities(tile).isNotEmpty()
+                    && UnitActionModifiers.canActivateSideEffects(unit, newStyleUnique)
+            }
+        ))
+    }
+
 
     internal fun getRemoveHeresyActions(unit: MapUnit, tile: Tile): Sequence<UnitAction> {
         if (!unit.civ.gameInfo.isReligionEnabled()) return emptySequence()

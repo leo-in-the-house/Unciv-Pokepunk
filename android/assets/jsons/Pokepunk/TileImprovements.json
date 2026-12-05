@@ -1049,6 +1049,25 @@
             }
         ]
 	},
+	{
+		"name": "Fan Convention",
+		"terrainsCanBeBuiltOn": ["Land","Hill","Rich Soil"],
+		"turnsToBuild": 0,
+		"culture": 4,
+		"buildSound": "fan_convention",
+		"uniques": [
+			"Special Improvement",
+			"Can only be built <in [{resourceless} {Featureless}] tiles> <in tiles not adjacent to [City center] tiles>",
+			"Cannot be built within [3] tiles of a [Fan Convention] tile",
+			"Pillaging this improvement yields approximately [+50 Culture]"
+		],
+		"shortcutKey": "F",
+		 "civilopediaText": [
+            {
+                "text": "Built by Doujinka, in order to allow them to spread their Fandom to all cities within a radius of 6 from the convention.  Cannot be built within 3 tiles of another Fan Convention or adjacent to a City Center."
+            }
+        ]
+	},
 	// Belief building improvements
 	{
 		"name": "Basilicom",

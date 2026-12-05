@@ -53,6 +53,13 @@ class UiUnitAction(
                     else "Pantheon", size
                 )
             }
+            UiUnitActionType.SpreadReligionInRadius -> {
+                val religionName = title.getPlaceholderParameters()[0]
+                ImageGetter.getReligionPortrait(
+                    if (ImageGetter.religionIconExists(religionName)) religionName
+                    else "Pantheon", size
+                )
+            }
             UiUnitActionType.TriggerUnique -> {
                 when (associatedUnique?.type) {
                     UniqueType.OneTimeEnterGoldenAge, UniqueType.OneTimeEnterGoldenAgeTurns -> ImageGetter.getUnitActionPortrait("StartGoldenAge", size)
@@ -197,6 +204,7 @@ enum class UiUnitActionType private constructor(
     FoundReligion(UnitActionType.FoundReligion, portrait("FoundReligion"), uncivSound = UncivSound.Choir, useFrequency = 80f),
     TriggerUnique(UnitActionType.TriggerUnique, null, false, UncivSound.Chimes, useFrequency = 80f),
     SpreadReligion(UnitActionType.SpreadReligion, null, uncivSound = UncivSound.Choir, useFrequency = 68f),
+    SpreadReligionInRadius(UnitActionType.SpreadReligionInRadius, null, uncivSound = UncivSound.Choir, useFrequency = 68f),
     RemoveHeresy(UnitActionType.RemoveHeresy, portrait("RemoveHeresy"), uncivSound = UncivSound.Fire, useFrequency = 69f),
     EnhanceReligion(UnitActionType.EnhanceReligion, portrait("EnhanceReligion"), uncivSound = UncivSound.Choir, useFrequency = 79f),
     DisbandUnit("Disband unit", portrait("DisbandUnit"), false, page = 1, useFrequency = 0f),

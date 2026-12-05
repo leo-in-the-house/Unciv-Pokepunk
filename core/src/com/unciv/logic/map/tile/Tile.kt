@@ -883,6 +883,14 @@ class Tile : IsPartOfGameInfoSerialization {
             setTileResource(tileResource!!, majorDeposit = false)
         }
     }
+    
+    fun setCityTransients(tileMap: TileMap) {
+        if (getCity() != null) {
+            val city = getCity()!!
+            city.tileMap = tileMap
+            city.setCenterTile(tileMap[city.location])
+        }
+    }
 
     fun setUnitTransients(unitCivTransients: Boolean) {
         for (unit in getUnits()) {

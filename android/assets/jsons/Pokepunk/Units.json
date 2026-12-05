@@ -1118,7 +1118,30 @@
             }
         ],
         "charges": 1,
-		"movement": 1
+		"movement": 1,
+		"religiousStrength": 500
+	},
+	{
+		"name": "Doujinka",
+		"unitType": "Civilian",
+		"uniques": ["Prevents spreading of religion to the city it is next to",
+			"Can instantly construct a [Fan Convention] improvement <by consuming this unit>",
+			"Can Spread Religion to [All] cities in a [6] radius <in [{Friendly} {Fan Convention}] tiles> <for [1] charges>",
+            "Can be purchased for [400] [Faith] [in all cities in which the majority religion is a major religion]",
+            "[-1] Sight",
+            "Unbuildable", 
+            "Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Cultural fandom unit unlocked when Fan Conventions is adopted.  Can build Fan Conventions for Culture, and then spread Fandom over Fan Conventions."
+            }
+        ],
+        "charges": 3,
+		"movement": 1,
+		"religiousStrength": 500
 	},
 	////////////////////
 	// Pokémon

@@ -84,6 +84,7 @@ object UnitActions {
         UnitActionType.EnhanceReligion to UnitActionsReligion::getEnhanceReligionActions,
         UnitActionType.CreateImprovement to UnitActionsFromUniques::getImprovementCreationActions,
         UnitActionType.SpreadReligion to UnitActionsReligion::getSpreadReligionActions,
+        UnitActionType.SpreadReligionInRadius to UnitActionsReligion::getSpreadReligionInRadiusActions,
         UnitActionType.RemoveHeresy to UnitActionsReligion::getRemoveHeresyActions,
         UnitActionType.TriggerUnique to UnitActionsFromUniques::getTriggerUniqueActions,
         UnitActionType.AddInCapital to UnitActionsFromUniques::getAddInCapitalActions,

@@ -8,8 +8,10 @@ import com.unciv.logic.automation.ThreatLevel
 import com.unciv.logic.city.City
 import com.unciv.logic.civilization.diplomacy.DiplomacyFlags
 import com.unciv.logic.civilization.diplomacy.RelationshipLevel
+import com.unciv.logic.map.mapunit.MapUnit
 import com.unciv.logic.map.mapunit.actions.UnitActionModifiers
 import com.unciv.models.UnitActionType
+import com.unciv.models.ruleset.unique.Unique
 import com.unciv.models.ruleset.unique.UniqueType
 import yairm210.purity.annotations.Readonly
 
@@ -25,44 +27,70 @@ object ReligiousUnitAutomation {
         val ourCitiesWithoutReligion = unit.civ.cities.filter {
             it.religion.getMajorityReligion() != unitView.civ().getReligion()
         }
-        
-        @Readonly
-        fun isValidSpreadReligionTarget(city: City): Boolean {
-            val diplomacyManager = unit.civ.getDiplomacyManager(city.civ)
-            if (diplomacyManager?.hasFlag(DiplomacyFlags.AgreedToNotSpreadReligion) == true){
-                // See NextTurnAutomation - these are the conditions under which AI agrees to religious demands
-                // If they still hold, keep the agreement, otherwise we can renege
-                if (diplomacyManager.relationshipLevel() == RelationshipLevel.Ally) return false
-                if (Automation.threatAssessment(unitView.civ(), GameView(unit.civ.gameInfo, unit.civ).getForeignCivView(city.civ)) >= ThreatLevel.High) return false
-            }
-            return true
-        }
 
         /** Lowest value will be chosen */
         @Readonly
         fun rankCityForReligionSpread(city: City): Int {
             var rank = city.getCenterTile().aerialDistanceTo(unit.getTile())
-            
+
             val diplomacyManager = unit.civ.getDiplomacyManager(city.civ)
             if (diplomacyManager?.hasFlag(DiplomacyFlags.AgreedToNotSpreadReligion) == true){
                 rank += 10 // Greatly discourage, but if the other options are too far away we'll take it anyway
             }
-                
+
             return rank
         }
-        
-        
+
+        // Go to the target city until the unit is within radius range
+        // then relocate to a stand tile that puts the most target cities within range,
+        // then spread to all of them in a single action.
+        val radiusUnique = UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligionInRadius).firstOrNull()
+        if (radiusUnique != null) {
+            val radius = radiusUnique.params[1].toInt()
+
+            val city =
+                if (ourCitiesWithoutReligion.any())
+                    ourCitiesWithoutReligion
+                        .filter { UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligionInRadius, it).any() }
+                        .minByOrNull { it.getCenterTile().aerialDistanceTo(unit.getTile()) }
+                else unit.civ.gameInfo.getCities()
+                    .filter {
+                        it.religion.getMajorityReligion() != unitView.civ().getReligion()
+                            && it.civ.knows(unit.civ) && !it.civ.isAtWarWith(unit.civ)
+                            && !it.religion.isProtectedByInquisitor(unitView.religion)
+                            && isValidSpreadReligionTarget(unitView, it)
+                            && UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligionInRadius, it).any()
+                    }
+                    .minByOrNull { rankCityForReligionSpread(it) }
+
+            if (city == null || city.getCenterTile().aerialDistanceTo(unit.getTile()) <= radius ) {
+                //We've arrived, let's find the best tile to spread
+                automateRadiusSpread(unitView, unit, radiusUnique, city)
+                return
+            }
+            else {
+                val destination = city.getTiles()
+                    .filter { unit.movement.canMoveTo(it) || it == unit.getTile() }
+                    .sortedBy { it.aerialDistanceTo(unit.getTile()) }
+                    .firstOrNull { unit.movement.canReach(it) } ?: return
+
+                unit.movement.headTowards(destination)
+            }
+        }
+
         val city =
             if (ourCitiesWithoutReligion.any())
                 ourCitiesWithoutReligion
                     .filter { UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligion, it).any() }
                     .minByOrNull { it.getCenterTile().aerialDistanceTo(unit.getTile()) }
             else unit.civ.gameInfo.getCities()
-                .filter { it.religion.getMajorityReligion() != unitView.civ().getReligion() }
-                .filter { it.civ.knows(unit.civ) && !it.civ.isAtWarWith(unit.civ) }
-                .filterNot { it.religion.isProtectedByInquisitor(unitView.religion) }
-                .filter { isValidSpreadReligionTarget(it) }
-                .filter { UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligion, it).any() }
+                .filter {
+                    it.religion.getMajorityReligion() != unitView.civ().getReligion()
+                        && it.civ.knows(unit.civ) && !it.civ.isAtWarWith(unit.civ)
+                        && !it.religion.isProtectedByInquisitor(unitView.religion)
+                        && isValidSpreadReligionTarget(unitView, it)
+                        && UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligion, it).any()
+                }
                 .minByOrNull { rankCityForReligionSpread(it) }
 
         if (city == null) return
@@ -75,6 +103,68 @@ object ReligiousUnitAutomation {
 
         if (unit.getTile() in city.getTiles() && unit.civ.religionManager.maySpreadReligionNow(unit)) {
             unitView.tryInvokeUnitAction(UnitActionType.SpreadReligion)
+        }
+    }
+
+    @Readonly
+    private fun isValidSpreadReligionTarget(unitView: MapUnitView, city: City): Boolean {
+        val unit = unitView.getUnit()
+        val diplomacyManager = unit.civ.getDiplomacyManager(city.civ)
+        if (diplomacyManager?.hasFlag(DiplomacyFlags.AgreedToNotSpreadReligion) == true){
+            // See NextTurnAutomation - these are the conditions under which AI agrees to religious demands
+            // If they still hold, keep the agreement, otherwise we can renege
+            if (diplomacyManager.relationshipLevel() == RelationshipLevel.Ally) return false
+            if (Automation.threatAssessment(unitView.civ(), GameView(unit.civ.gameInfo, unit.civ).getForeignCivView(city.civ)) >= ThreatLevel.High) return false
+        }
+        return true
+    }
+
+    /** Radius-spread AI: find a reachable stand tile that maximizes the number of target cities whose City Centers are within range,
+     *  move there, then spread to all of them at once. */
+    private fun automateRadiusSpread(unitView: MapUnitView, unit: MapUnit, radiusUnique: Unique, city: City?) {
+        val radius = radiusUnique.params[1].toInt()
+        val cityFilter = radiusUnique.params[0]
+        val ourReligion = unitView.civ().getReligion()?.name ?: return
+
+        // Cities we could affect: matching the filter, not already our religion,
+        // not protected by an inquisitor, and diplomatically valid
+        val targetCities = unit.civ.gameInfo.getCities()
+            .filter { it.matchesFilter(cityFilter, unit.civ) && it.religion.getMajorityReligion()?.name != ourReligion 
+                && !it.religion.isProtectedByInquisitor(ourReligion) && isValidSpreadReligionTarget(unitView, it) }.toList()
+
+        if (targetCities.isEmpty()) return
+
+        // Candidate stand tiles: current tile plus every tile reachable this turn, filtered by distance to the target city
+        val candidateTiles = unit.movement.getReachableTilesInCurrentTurn()
+            .filter { city == null || city.getCenterTile().aerialDistanceTo(unit.getTile()) <= radius }
+            .toList() + unit.getTile()
+
+        // Maximize number of affected cities; ties go to the tile nearest the unit (least movement)
+        val maxAffected = candidateTiles.maxOfOrNull { candidate ->
+            targetCities.count { city -> city.getCenterTile().aerialDistanceTo(candidate) <= radius }
+        } ?: return
+
+        val bestTile = candidateTiles
+            .filter { candidate ->
+                targetCities.count { city -> city.getCenterTile().aerialDistanceTo(candidate) <= radius } == maxAffected
+            }
+            .minByOrNull { candidate ->
+                candidate.aerialDistanceTo(unit.getTile())
+            } ?: return
+
+        val bestCount = targetCities.count { city -> city.getCenterTile().aerialDistanceTo(bestTile) <= radius }
+        if (bestCount == 0) return
+
+        // Move into position if we're not already on the best tile
+        if (bestTile != unit.getTile()) {
+            unit.movement.headTowards(bestTile)
+            return
+        }
+
+        // On the best tile: spread to every city in range
+        if (unit.civ.religionManager.maySpreadReligionAtAll(unit)
+            && UnitActionModifiers.canActivateSideEffects(unit, radiusUnique)) {
+            unitView.tryInvokeUnitAction(UnitActionType.SpreadReligionInRadius)
         }
     }
 

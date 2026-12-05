@@ -24,7 +24,7 @@
         "[+2]% Culture cost of adopting new Policies <for every [Researched [All] Technologies]>",
         "[+100]% Culture cost of adopting new Policies <for every [Era number]>",
         "[+3]% Science cost of researching new Technologies <for every [Adopted [All] Policies]>",
-        "[+100]% Science cost of researching new Technologies <Completed Policy branches]>"
+        "[+100]% Science cost of researching new Technologies <for every [Completed Policy branches]>"
         
         //TEST
        // "[50] Supply Limit",

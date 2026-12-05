@@ -222,8 +222,8 @@ class City : IsPartOfGameInfoSerialization, INamed {
     @Readonly fun canBombard() = getBombardRange() > 0 && !attackedThisTurn && !isInResistance()
     @Readonly fun getCenterTile(): Tile = centerTile
     @Readonly fun getCenterTileOrNull(): Tile? = if (::centerTile.isInitialized) centerTile else null
-    @Readonly fun getTiles(): Sequence<Tile> = tiles.asSequence().map { tileMap[it] }
-    @Readonly fun getWorkableTiles() = tilesInRange.asSequence().filter { it.getOwner() == civ }
+    @Readonly fun getTiles(): Sequence<Tile> = if (::tileMap.isInitialized) tiles.asSequence().map { tileMap[it] } else emptySequence()
+    @Readonly fun getWorkableTiles() = if (::tileMap.isInitialized) tilesInRange.asSequence().filter { it.getOwner() == civ } else emptySequence()
     @Readonly fun getWorkedTiles(): Sequence<Tile> = workedTiles.asSequence().map { tileMap[it] }
     @Readonly fun isWorked(tile: Tile) = workedTiles.contains(tile.position)
 
@@ -243,6 +243,9 @@ class City : IsPartOfGameInfoSerialization, INamed {
     ): Boolean {
         val mediumTypes = civ.cache.citiesConnectedToCapitalToMediums[this] ?: return false
         return connectionTypePredicate(mediumTypes)
+    }
+    fun setCenterTile(tile: Tile) {
+        centerTile = tile
     }
 
     /** True if this city is connected to a foreign capital (not its own) by an international trade route. */

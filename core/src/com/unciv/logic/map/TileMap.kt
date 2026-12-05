@@ -624,8 +624,9 @@ class TileMap(initialCapacity: Int = 10) : IsPartOfGameInfoSerialization {
             // transients in the same loop will leave incomplete cached `neighbors`.
             // Similarly, ruleset must be set on ALL tiles before setTerrainTransients runs on ANY tile,
             // since transient setup can evaluate unique conditionals (e.g. isAdjacentTo) that read
-            // ruleset on neighbor tiles not yet reached in iteration order.
+            // ruleset on neighbor tiles not yet reached in iteration order.            
             tileInfo.setTerrainTransients()
+            tileInfo.setCityTransients(this)
             tileInfo.setUnitTransients(setUnitCivTransients)
         }
 

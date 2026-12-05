@@ -109,6 +109,7 @@ enum class UnitActionType(val value: String) {
     FoundReligion("Found a Religion"),
     TriggerUnique("Trigger unique"),
     SpreadReligion("Spread [religionName]"),
+    SpreadReligionInRadius("Spread [religionName] to cities in radius"),
     RemoveHeresy("Remove Heresy"),
     EnhanceReligion("Enhance a Religion"),
     GiftUnit("Gift unit"),
