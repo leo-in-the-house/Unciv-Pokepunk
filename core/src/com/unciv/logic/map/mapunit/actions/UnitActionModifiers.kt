@@ -23,8 +23,8 @@ object UnitActionModifiers {
     }
 
     @Readonly
-    fun getUsableUnitActionUniques(unit: MapUnit, actionUniqueType: UniqueType, city: City? = null) =
-        unit.getMatchingUniques(actionUniqueType, GameContext(GameContext(unit), city = city))
+    fun getUsableUnitActionUniques(unit: MapUnit, actionUniqueType: UniqueType, city: City? = null, ignoreConditionals: Boolean = false) =
+        unit.getMatchingUniques(actionUniqueType, GameContext(GameContext(unit), city = city).copy(ignoreConditionals = ignoreConditionals))
             .filter { unique -> !unique.hasModifier(UniqueType.UnitActionExtraLimitedTimes) }
             .filter { canUse(unit, it) }
 

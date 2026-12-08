@@ -14,6 +14,7 @@ import com.unciv.models.ruleset.unique.UniqueType
 import com.unciv.models.stats.Stat
 import com.unciv.logic.map.mapunit.actions.UnitActions
 import com.unciv.logic.map.mapunit.actions.UnitActionsFromUniques
+import com.unciv.models.ruleset.unique.GameContext
 import com.unciv.view.GameView
 import com.unciv.view.MapUnitView
 import yairm210.purity.annotations.Readonly
@@ -206,10 +207,10 @@ object SpecificUnitAutomation {
             it.cityStats.statPercentBonusTree.totalStats[relatedStat]
         }
 
-        val averageTerrainStatsValue = unit.civ.gameInfo.ruleset.terrains.values.asSequence()
+        /*val averageTerrainStatsValue = unit.civ.gameInfo.ruleset.terrains.values.asSequence()
             .filter { it.type == TerrainType.Land }
             .map { Automation.rankStatsValue(it, GameView(unit.civ.gameInfo, unit.civ).civView) }
-            .average()
+            .average()*/
 
         for (city in citiesByStatBoost) {
             val applicableTiles = city.getWorkableTiles().filter {
@@ -217,8 +218,8 @@ object SpecificUnitAutomation {
                     && (unit.currentTile == it || unit.movement.canMoveTo(it))
                     // okay if we replace regular improvements by great improvements, but not the other way around
                     && (it.tileImprovement == null || !it.tileImprovement!!.hasUnique(UniqueType.GreatImprovement))
-                    && it.improvementFunctions.canBuildImprovement(improvement, unit.cache.state)
-                    && (!improvement.hasUnique(UniqueType.GreatImprovement) || Automation.rankStatsValue(it.getBaseTerrain().cloneStats(), GameView(unit.civ.gameInfo, unit.civ).civView) > averageTerrainStatsValue)
+                    && it.improvementFunctions.canBuildImprovement(improvement, GameContext(unit.civ, unit = unit, tile = it, ignoreConditionals = false))
+                   // && (!improvement.hasUnique(UniqueType.GreatImprovement) || Automation.rankStatsValue(it.getBaseTerrain().cloneStats(), GameView(unit.civ.gameInfo, unit.civ).civView) > averageTerrainStatsValue)
             }
 
             if (applicableTiles.none()) continue
@@ -226,11 +227,11 @@ object SpecificUnitAutomation {
             val pathToCity = unit.movement.getShortestPath(city.getCenterTile())
 
             if (pathToCity.isEmpty()) continue
-            if (pathToCity.size > 2 && unit.getTile().getCity() != city) {
-                // Radius 5 is quite arbitrary. Few units have such a high movement radius although
+            if (pathToCity.size > 5 && unit.getTile().getCity() != city) {
+                // Radius 3 is quite arbitrary. Few units have such a high movement radius although
                 // streets might modify it. Also there might be invisible units, so this is just an
                 // approximation for relative safety and simplicity.
-                val enemyUnitsNearby = unit.getTile().getTilesInDistance(5).any { tileNearby ->
+                val enemyUnitsNearby = unit.getTile().getTilesInDistance(3).any { tileNearby ->
                     tileNearby.getUnits().any { unitOnTileNearby ->
                         unitOnTileNearby.isMilitary() && unitOnTileNearby.civ.isAtWarWith(unit.civ)
                     }

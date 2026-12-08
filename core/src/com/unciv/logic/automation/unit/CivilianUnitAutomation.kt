@@ -104,8 +104,8 @@ object CivilianUnitAutomation {
         if (unit.hasCitadelPlacementUnique() && SpecificUnitAutomation.automateCitadelPlacer(mapUnit))
             return
 
-        if (mapUnit.civ.religionManager.maySpreadReligionAtAll(mapUnit))
-            return ReligiousUnitAutomation.automateMissionary(unit)
+        if (mapUnit.civ.religionManager.maySpreadReligionAtAll(mapUnit)
+            && ReligiousUnitAutomation.automateMissionary(unit)) return
 
         if (unit.hasUnique(UniqueType.PreventSpreadingReligion) || unit.hasUnique(UniqueType.CanRemoveHeresy))
             return ReligiousUnitAutomation.automateInquisitor(unit)

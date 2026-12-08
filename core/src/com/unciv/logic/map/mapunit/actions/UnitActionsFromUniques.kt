@@ -344,8 +344,8 @@ object UnitActionsFromUniques {
         val unique = unit.getMatchingUniques(UniqueType.CreateWaterImprovements).firstOrNull()
         if (!tile.isWater || unique == null) return null
 
-        val improvement = tile.tileResource?.getImprovingImprovement(tile, unit.cache.state) ?: return null
-        if (!tile.improvementFunctions.canBuildImprovement(improvement, unit.cache.state)) return null
+        val improvement = tile.tileResource?.getImprovingImprovement(tile, GameContext(unit.civ, tile = tile, unit = unit)) ?: return null
+        if (!tile.improvementFunctions.canBuildImprovement(improvement, GameContext(unit.civ, tile = tile, unit = unit))) return null
 
         return UnitAction(UnitActionType.CreateImprovement, "Create [${improvement.name}]",
             associatedUnique = unique,
@@ -393,7 +393,7 @@ object UnitActionsFromUniques {
                     }.takeIf {
                         resourcesAvailable
                             && unit.hasMovement()
-                            && tile.improvementFunctions.canBuildImprovement(improvement, unit.cache.state)
+                            && tile.improvementFunctions.canBuildImprovement(improvement, gameContext)
                             // Next test is to prevent interfering with UniqueType.CreatesOneImprovement -
                             // not pretty, but users *can* remove the building from the city queue an thus clear this:
                             && !tile.isMarkedForCreatesOneImprovement()

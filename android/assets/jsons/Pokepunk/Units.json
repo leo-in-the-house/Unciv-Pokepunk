@@ -1082,6 +1082,7 @@
 	{
 		"name": "Missionary",
 		"unitType": "Civilian",
+		"selectSound": "missionary",
 		"uniques": [
             "Can Spread Religion <in cities not following a [major] religion> <for [1] charges> <AI will always use>",
             "Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
@@ -1103,6 +1104,7 @@
 	{
 		"name": "Inquisitor",
 		"unitType": "Civilian",
+		"selectSound": "inquisitor",
 		"uniques": ["Prevents spreading of religion to the city it is next to",
 			"Can remove other religions from cities <in [Friendly] tiles> <for [1] charges> <AI will always use>",
             "Can be purchased for [300] [Faith] [in all cities in which the majority religion is a major religion]",
@@ -1122,11 +1124,11 @@
 		"religiousStrength": 500
 	},
 	{
-		"name": "Doujinka",
+		"name": "Enthusiast",
 		"unitType": "Civilian",
-		"uniques": ["Prevents spreading of religion to the city it is next to",
+		"selectSound": "enthusiast",
+		"uniques": [
 			"Can instantly construct a [Fan Convention] improvement <by consuming this unit>",
-			"Can Spread Religion to [All] cities in a [6] radius <in [{Friendly} {Fan Convention}] tiles> <for [1] charges>",
             "Can be purchased for [400] [Faith] [in all cities in which the majority religion is a major religion]",
             "[-1] Sight",
             "Unbuildable", 
@@ -1136,12 +1138,32 @@
 		],
 		"civilopediaText": [
             {
-                "text": "Cultural fandom unit unlocked when Fan Conventions is adopted.  Can build Fan Conventions for Culture, and then spread Fandom over Fan Conventions."
+                "text": "Cultural fandom unit unlocked when Fan Conventions is adopted.  Can build Fan Conventions that can generate Culture, and allow Doujinka to spread religion from."
             }
         ],
-        "charges": 3,
+		"movement": 1
+	},
+	{
+		"name": "Doujinka",
+		"unitType": "Civilian",
+		"selectSound": "doujinka",
+		"uniques": [
+			"Can Spread Religion to [All] cities in a [6] radius <in [{Friendly} {Fan Convention}] tiles> <for [1] charges>",
+            "Can be purchased for [300] [Faith] [in all cities in which the majority religion is a major religion]",
+            "[-1] Sight",
+            "Unbuildable", 
+            "Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled> <when number of [Owned [Fan Convention] Tiles] is more than [0]>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Cultural fandom unit unlocked when Fan Conventions is adopted.  Can only be built if your empire has at least one Fan Convention, built by Enthusiasts.  Can spread Fandom over Fan Conventions."
+            }
+        ],
+        "charges": 1,
 		"movement": 1,
-		"religiousStrength": 500
+		"religiousStrength": 1500
 	},
 	////////////////////
 	// Pokémon

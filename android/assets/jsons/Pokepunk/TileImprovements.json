@@ -1057,8 +1057,7 @@
 		"buildSound": "fan_convention",
 		"uniques": [
 			"Special Improvement",
-			"Can only be built <in [{resourceless} {Featureless}] tiles> <in tiles not adjacent to [City center] tiles>",
-			"Cannot be built within [3] tiles of a [Fan Convention] tile",
+			"Can only be built <in [{resourceless} {Featureless}] tiles> <in tiles not adjacent to [City center] tiles> <not within [3] tiles of a [Fan Convention]>",
 			"Pillaging this improvement yields approximately [+50 Culture]"
 		],
 		"shortcutKey": "F",

@@ -130,9 +130,9 @@ object UnitActionsReligion {
     internal fun getSpreadReligionInRadiusActions(unit: MapUnit, tile: Tile): Sequence<UnitAction> {
         if (!unit.civ.religionManager.maySpreadReligionAtAll(unit)) return emptySequence()
 
-        val newStyleUnique = UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligionInRadius)
+        val newStyleUnique = UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanSpreadReligionInRadius, ignoreConditionals = true)
             .firstOrNull() ?: return emptySequence()
-
+        
         val cityFilter = newStyleUnique.params[0]
         val radius = newStyleUnique.params[1].toInt()
         val ourReligion = unit.religion ?: return emptySequence()
