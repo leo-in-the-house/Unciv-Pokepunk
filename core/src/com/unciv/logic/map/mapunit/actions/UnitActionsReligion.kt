@@ -1,5 +1,6 @@
 package com.unciv.logic.map.mapunit.actions
 
+import com.unciv.Constants
 import com.unciv.logic.city.City
 import com.unciv.logic.civilization.NotificationCategory
 import com.unciv.logic.civilization.diplomacy.DiplomacyFlags
@@ -212,7 +213,20 @@ object UnitActionsReligion {
             title = title,
             associatedUnique = newStyleUnique,
             action = {
-                city.religion.removeAllPressuresExceptFor(unit.religion!!)
+                val removesAllOtherReligions = unit.hasUnique(UniqueType.RemovesHeresyRemovesAll)
+
+                if (removesAllOtherReligions) {
+                    city.religion.removeAllPressuresExceptFor(unit.religion!!)
+                }
+                else {
+                    //Remove only pressure from each other religion equal to the unit's Spread Strength
+                    val pressureToRemove = getPressureAddedFromSpread(unit)
+                    for (religionName in city.religion.getPressures().keys) {
+                        if (religionName != unit.religion!! && religionName != Constants.noReligionName) {
+                            city.religion.removePressure(religionName, pressureToRemove)
+                        }
+                    }
+                }
                 if (city.religion.religionThisIsTheHolyCityOf != null) {
                     val holyCityReligion = unit.civ.gameInfo.religions[city.religion.religionThisIsTheHolyCityOf]!!
                     if (city.religion.religionThisIsTheHolyCityOf != unit.religion && !city.religion.isBlockedHolyCity) {

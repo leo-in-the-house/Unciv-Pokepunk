@@ -19,6 +19,7 @@ import com.unciv.ui.components.extensions.setSize
 import com.unciv.ui.components.extensions.surroundWithCircle
 import com.unciv.ui.components.extensions.surroundWithThinCircle
 import com.unciv.ui.images.ImageGetter
+import com.unciv.ui.images.IconCircleGroup
 
 private class FlagBackground(drawable: TextureRegionDrawable, size: Float) : Image(drawable) {
 
@@ -117,12 +118,19 @@ class UnitIconGroup(val unitView: ForeignMapUnitView, val size: Float) : NonTran
             addToCenter(flagMask!!)
         addToCenter(flagIcon)
 
+        val religionIndicator = getReligionIndicator()
+        if (religionIndicator != null) {
+            religionIndicator.setPosition(size / 2f, 15f)
+            addActor(religionIndicator)
+        }
+        
         val actionImage = getActionImage()
         if (actionImage != null) {
             actionGroup = actionImage
                 .surroundWithCircle(size/2 * 0.9f)
                 .surroundWithThinCircle()
             actionGroup!!.setPosition(size/2, 0f)
+            
             addActor(actionGroup)
         }
         
@@ -141,6 +149,14 @@ class UnitIconGroup(val unitView: ForeignMapUnitView, val size: Float) : NonTran
             addActor(hp)
             hp.centerX(this)
         }
+    }
+
+    private fun getReligionIndicator(): IconCircleGroup? {
+        val iconName = unitView.getReligionIconName() ?: return null
+        if (!ImageGetter.religionIconExists(iconName)) return null
+        val religionImage = ImageGetter.getReligionIcon(iconName)
+        // Same size as the Sleep/action badge (size/2 * 0.9f circle).
+        return IconCircleGroup(size / 2f * 0.9f, religionImage, color = Color.BLACK)
     }
 
     private fun getBackgroundDrawableForUnit(): TextureRegionDrawable {

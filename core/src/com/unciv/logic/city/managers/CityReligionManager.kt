@@ -108,6 +108,16 @@ class CityReligionManager : IsPartOfGameInfoSerialization {
         if (shouldUpdateFollowers) updateNumberOfFollowers()
     }
 
+    fun removePressure(religionName: String, amount: Int) {
+        if (!city.civ.gameInfo.isReligionEnabled()) return // No religion, no pressures
+        if (religionName == Constants.noReligionName) return //Don't remove atheism
+        val currentPressure = pressures[religionName]
+        if (currentPressure <= 0) return
+        pressures[religionName] = (currentPressure - amount).coerceAtLeast(0)
+        if (pressures[religionName] <= 0) pressures.remove(religionName)
+        updateNumberOfFollowers()
+    }
+
     fun removeAllPressuresExceptFor(religion: String) {
         val pressureFromThisReligion = pressures[religion]
         // Atheism is never removed

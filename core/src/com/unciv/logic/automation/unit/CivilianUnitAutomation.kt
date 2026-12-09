@@ -104,10 +104,10 @@ object CivilianUnitAutomation {
         if (unit.hasCitadelPlacementUnique() && SpecificUnitAutomation.automateCitadelPlacer(mapUnit))
             return
 
-        if (mapUnit.civ.religionManager.maySpreadReligionAtAll(mapUnit)
+        if (mapUnit.civ.religionManager.maySpreadReligionAtAll(mapUnit) && (unit.hasUnique(UniqueType.CanSpreadReligion, ignoreConditionals = true) || unit.hasUnique(UniqueType.CanSpreadReligionInRadius, ignoreConditionals = true))
             && ReligiousUnitAutomation.automateMissionary(unit)) return
 
-        if (unit.hasUnique(UniqueType.PreventSpreadingReligion) || unit.hasUnique(UniqueType.CanRemoveHeresy))
+        if (unit.hasUnique(UniqueType.PreventSpreadingReligion, ignoreConditionals = true) || unit.hasUnique(UniqueType.CanRemoveHeresy, ignoreConditionals = true))
             return ReligiousUnitAutomation.automateInquisitor(unit)
 
         val isLateGame = isLateGame(unit.civ())

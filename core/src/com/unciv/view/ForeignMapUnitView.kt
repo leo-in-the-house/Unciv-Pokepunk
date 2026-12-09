@@ -16,6 +16,9 @@ open class ForeignMapUnitView(internal open val unit: MapUnit, viewer: Civilizat
     val unitHealth: Int get() = unit.health
     val religiousStrengthLost: Int get() = unit.religiousStrengthLost
     val religion: String? get() = unit.religion
+
+    @Readonly fun getReligionIconName(): String? = religion?.let { unit.civ.gameInfo.religions[it]?.getIconName() }
+
     val id: Int get() = unit.id
     val instanceName: String? get() = unit.instanceName
     val currentMovement: Float get() = unit.currentMovement
@@ -53,7 +56,7 @@ open class ForeignMapUnitView(internal open val unit: MapUnit, viewer: Civilizat
     @Readonly fun getStatusMap() = unit.statusMap
     @Readonly fun getMovementMemories() = unit.movementMemories
     @Readonly fun getMostRecentMoveType() = unit.mostRecentMoveType
-    @Readonly fun hasUnique(uniqueType: UniqueType): Boolean = unit.hasUnique(uniqueType)
+    @Readonly fun hasUnique(uniqueType: UniqueType, ignoreConditionals: Boolean = false): Boolean = unit.hasUnique(uniqueType, ignoreConditionals = ignoreConditionals)
     @Readonly fun hasReachedMaxXPFromBarbarians(): Boolean =
         unit.promotions.totalXpProduced() >= unit.civ.gameInfo.ruleset.modOptions.constants.maxXPfromBarbarians
 

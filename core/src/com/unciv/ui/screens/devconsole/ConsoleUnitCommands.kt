@@ -15,7 +15,7 @@ internal class ConsoleUnitCommands : ConsoleCommandNode {
             val selectedTile = console.getSelectedTile()
             val civ = console.getCivByName(params[0])
             val baseUnit = params[1].find(console.gameInfo.ruleset.units.values)
-            civ.units.placeUnitNearTile(selectedTile.position, baseUnit)
+            civ.units.placeUnitNearTile(selectedTile.position, baseUnit, civilization = civ)
             DevConsoleResponse.OK
         },
 

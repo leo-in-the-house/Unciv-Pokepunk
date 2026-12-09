@@ -78,13 +78,13 @@ open class UniqueMap() {
 
     @Readonly
     /** forEachMatchingUnique faster, for cases that require high perf */ 
-    fun getMatchingUniques(uniqueType: UniqueType, state: GameContext = GameContext.EmptyState) = 
+    fun getMatchingUniques(uniqueType: UniqueType, state: GameContext = GameContext.EmptyState, ignoreConditionals: Boolean = false) = 
         getUniques(uniqueType)
             // Same as .filter | .flatMap, but more cpu/mem performant (7.7 GB vs ?? for test)
             .flatMap {
                 when {
                     it.isTimedTriggerable -> emptySequence()
-                    !it.conditionalsApply(state) -> emptySequence()
+                    !ignoreConditionals && !it.conditionalsApply(state) -> emptySequence()
                     else -> it.getMultiplied(state)
                 }
             }

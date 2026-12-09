@@ -446,7 +446,7 @@ enum class UniqueType(
     BuildImprovements("Can build [improvementFilter/terrainFilter] improvements on tiles", UniqueTarget.Unit),
     CanSpreadReligion("Can Spread Religion", UniqueTarget.UnitAction),
     CanSpreadReligionInRadius("Can Spread Religion to [cityFilter] cities in a [positiveAmount] radius", UniqueTarget.UnitAction),
-    CanRemoveHeresy("Can remove other religions from cities", UniqueTarget.UnitAction),
+    CanRemoveHeresy("Can remove other religions from cities", UniqueTarget.UnitAction), 
     MayFoundReligion("May found a religion", UniqueTarget.UnitAction),
     MayEnhanceReligion("May enhance a religion", UniqueTarget.UnitAction),
     MayCrossTerrain("Can enter [tileFilter] tiles", UniqueTarget.Unit),
@@ -455,6 +455,7 @@ enum class UniqueType(
     AddInCapital("Can be added to [comment] in the Capital", UniqueTarget.Unit),
     PreventSpreadingReligion("Prevents spreading of religion to the city it is next to", UniqueTarget.Unit),
     RemoveOtherReligions("Removes other religions when spreading religion", UniqueTarget.Unit),
+    RemovesHeresyRemovesAll("Removes all pressure from other religions", UniqueTarget.Unit),
 
     MayParadrop("May Paradrop to [tileFilter] tiles up to [positiveAmount] tiles away", UniqueTarget.Unit),
     CanAirsweep("Can perform Air Sweep", UniqueTarget.Unit),

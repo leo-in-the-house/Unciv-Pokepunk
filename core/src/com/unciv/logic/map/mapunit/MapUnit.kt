@@ -335,10 +335,11 @@ class MapUnit : IsPartOfGameInfoSerialization {
     fun getMatchingUniques(
         uniqueType: UniqueType,
         gameContext: GameContext = cache.state,
-        checkCivInfoUniques: Boolean = false
+        checkCivInfoUniques: Boolean = false,
+        ignoreConditionals: Boolean = false
     ) = sequence {
         yieldAll(
-                tempUniquesMap.getMatchingUniques(uniqueType, gameContext)
+                tempUniquesMap.getMatchingUniques(uniqueType, gameContext, ignoreConditionals = ignoreConditionals)
         )
         if (checkCivInfoUniques)
             yieldAll(civ.getMatchingUniques(uniqueType, gameContext))
@@ -363,9 +364,10 @@ class MapUnit : IsPartOfGameInfoSerialization {
     fun hasUnique(
         uniqueType: UniqueType,
         gameContext: GameContext = cache.state,
-        checkCivInfoUniques: Boolean = false
+        checkCivInfoUniques: Boolean = false,
+        ignoreConditionals: Boolean = false
     ): Boolean {
-        return getMatchingUniques(uniqueType, gameContext, checkCivInfoUniques).any()
+        return getMatchingUniques(uniqueType, gameContext, checkCivInfoUniques, ignoreConditionals).any()
     }
 
     @Readonly
