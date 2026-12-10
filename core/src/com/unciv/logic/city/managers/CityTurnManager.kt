@@ -31,6 +31,21 @@ class CityTurnManager(val city: City) {
             UniqueTriggerActivation.triggerUnique(unique, city)
         }
 
+        // Tile improvements with per-turn uniques (e.g. ProvidesReligiousPressureFromCapital).
+        // Each tile belongs to exactly one city, so iterating per-city tiles fires each
+        // improvement once per turn without double-counting.
+        for (tile in city.getTiles()) {
+            val improvement = tile.tileImprovement ?: continue
+            val owningCity = tile.getCity() ?: city
+            improvement.uniqueMap.forEachUnique({ unique ->
+                unique.getModifiers(UniqueType.TriggerUponTurnStart).isNotEmpty()
+            }) { unique ->
+                if (unique.conditionalsApply(city.state)) {
+                    UniqueTriggerActivation.triggerUnique(unique, owningCity)
+                }
+            }
+        }
+
         // Construct units at the beginning of the turn,
         // so they won't be generated out in the open and vulnerable to enemy attacks before you can control them
         city.cityConstructions.constructIfEnough()
@@ -164,6 +179,19 @@ class CityTurnManager(val city: City) {
         val stats = city.cityStats.currentCityStats
 
         city.cityConstructions.endTurn(stats)
+        
+        for (tile in city.getTiles()) {
+            val improvement = tile.tileImprovement ?: continue
+            val owningCity = tile.getCity() ?: city
+            improvement.uniqueMap.forEachUnique({ unique ->
+                unique.getModifiers(UniqueType.TriggerUponTurnEnd).isNotEmpty()
+            }) { unique ->
+                if (unique.conditionalsApply(city.state)) {
+                    UniqueTriggerActivation.triggerUnique(unique, owningCity)
+                }
+            }
+        }
+        
         city.expansion.nextTurn(stats.culture)
         if (city.isBeingRazed) {
             var removedPopulation = 1

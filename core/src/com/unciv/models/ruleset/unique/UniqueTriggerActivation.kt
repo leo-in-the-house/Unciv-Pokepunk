@@ -1262,6 +1262,26 @@ object UniqueTriggerActivation {
                     true
                 }
             }
+            UniqueType.ProvidesReligiousPressureFromCapital -> {
+                return {
+                    val owningCity = relevantCity
+                    val civ = owningCity?.civ
+                    val capital = civ?.getCapital()
+                    val majorityReligion = capital?.religion?.getMajorityReligion()
+                    val religionName = majorityReligion?.name
+                    val amount = unique.params.firstOrNull()?.toIntOrNull()
+
+                    if (owningCity != null && religionName != null
+                        && religionName != Constants.noReligionName
+                        && amount != null && amount > 0
+                        && owningCity.civ.gameInfo.isReligionEnabled()) {
+                        owningCity.religion.addPressure(religionName, amount)
+                        true
+                    } else {
+                        false
+                    }
+                }
+            }            
 
             UniqueType.RemoveBuilding -> {
                 val applicableCities = getApplicableCities(unique.params[1])

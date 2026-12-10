@@ -1056,14 +1056,32 @@
 		"culture": 4,
 		"buildSound": "fan_convention",
 		"uniques": [
-			"Special Improvement",
 			"Can only be built <in [{resourceless} {Featureless}] tiles> <in tiles not adjacent to [City center] tiles> <not within [3] tiles of a [Fan Convention]>",
 			"Pillaging this improvement yields approximately [+50 Culture]"
 		],
 		"shortcutKey": "F",
 		 "civilopediaText": [
             {
-                "text": "Built by Doujinka, in order to allow them to spread their Fandom to all cities within a radius of 6 from the convention.  Cannot be built within 3 tiles of another Fan Convention or adjacent to a City Center."
+                "text": "Built by Builders, in order to allow them to spread their Fandom to all cities within a radius of 6 from the convention.  Cannot be built within 3 tiles of another Fan Convention or adjacent to a City Center."
+            }
+        ]
+	},
+	{
+		"name": "Fandom Billboard",
+		"terrainsCanBeBuiltOn": ["Land","Hill","Rich Soil"],
+		"turnsToBuild": 0,
+		"culture": 1,
+		"buildSound": "fandom_billboard",
+		"uniques": [
+			"Tile provides yield without assigned population",
+			"Can only be built <in [resourceless] tiles> <not within [1] tiles of a [Fan Convention]>",
+			"Provides [40] pressure every turn to owning city from the capital's majority religion <upon turn start>",
+			"Pillaging this improvement yields approximately [+50 Culture]"
+		],
+		"shortcutKey": "F",
+		 "civilopediaText": [
+            {
+                "text": "Built by Builders, which spreads religious pressure from the majority religion of the owner's capital city.  Be careful- if your capital is converted, billboards will spread the faith very quickly among your other cities."
             }
         ]
 	},

@@ -92,6 +92,8 @@ open class ForeignCityView(protected open val city: City,
         return getNumberOfFollowers()[majorityReligion.name] ?: 0
     }
     @Readonly fun getPressuresFromSurroundingCities(): Map<String, Int> = city.religion.getPressuresFromSurroundingCities()
+    @Readonly fun getPressureFromCapitalBuildingsAndImprovements(): Map<String, Int> =
+        city.religion.getPressureFromCapitalBuildingsAndImprovements()
     @Readonly fun getReligionThisIsTheHolyCityOf(): String? = city.religion.religionThisIsTheHolyCityOf
     @Readonly fun isBlockedHolyCity(): Boolean = city.religion.isBlockedHolyCity
     @Readonly fun getReligion(religionName: String?): Religion? = if (religionName == null) null else city.civ.gameInfo.religions[religionName]

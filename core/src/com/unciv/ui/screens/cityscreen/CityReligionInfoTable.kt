@@ -25,7 +25,11 @@ class CityReligionInfoTable(
     init {
         val gridColor = Color.DARK_GRAY
         val followers = cityView.getNumberOfFollowers()
-        val futurePressures = cityView.getPressuresFromSurroundingCities()
+        val futurePressures = cityView.getPressuresFromSurroundingCities().toMutableMap()
+        val capitalPressures = cityView.getPressureFromCapitalBuildingsAndImprovements()
+        for ((religion, amount) in capitalPressures) {
+            futurePressures[religion] = (futurePressures[religion] ?: 0) + amount
+        }
 
         if (showMajority) {
             val majorityReligion = cityView.getMajorityReligion()

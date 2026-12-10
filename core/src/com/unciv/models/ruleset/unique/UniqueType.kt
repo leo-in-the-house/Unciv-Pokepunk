@@ -456,6 +456,7 @@ enum class UniqueType(
     PreventSpreadingReligion("Prevents spreading of religion to the city it is next to", UniqueTarget.Unit),
     RemoveOtherReligions("Removes other religions when spreading religion", UniqueTarget.Unit),
     RemovesHeresyRemovesAll("Removes all pressure from other religions", UniqueTarget.Unit),
+    SpreadsInfluenceWithReligion("Spreading religion to city-states provides [amount] influence", UniqueTarget.Unit),
 
     MayParadrop("May Paradrop to [tileFilter] tiles up to [positiveAmount] tiles away", UniqueTarget.Unit),
     CanAirsweep("Can perform Air Sweep", UniqueTarget.Unit),
@@ -1063,6 +1064,12 @@ enum class UniqueType(
         docDescription = "Works only with promotions that are valid for the unit's type - or for promotions that do not specify any."),  // Not used in Vanilla
     FreeStatBuildings("Provides the cheapest [stat] building in your first [positiveAmount] cities for free", UniqueTarget.Triggerable),  // used in Policy
     FreeSpecificBuildings("Provides a [buildingName] in your first [positiveAmount] cities for free", UniqueTarget.Triggerable),  // used in Policy
+    ProvidesReligiousPressureFromCapital(
+        "Provides [amount] pressure every turn to owning city from the capital's majority religion",
+        UniqueTarget.Triggerable,
+        UniqueTarget.Improvement,
+        UniqueTarget.Building
+    ),
     TriggerEvent("Triggers a [event] event", UniqueTarget.Triggerable),
     MarkTutorialComplete("Mark tutorial [comment] complete", UniqueTarget.Triggerable, flags = UniqueFlag.setOfHiddenNoConditionals),
     PlaySound("Play [comment] sound", UniqueTarget.Triggerable, flags = UniqueFlag.setOfHiddenToUsers,

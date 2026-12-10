@@ -1086,7 +1086,7 @@
         "supplyCost": 1,
 		"cost": 50,
 		"uniques": [
-            "Can Spread Religion <in cities not following a [major] religion> <for [1] charges> <AI will always use>",
+            "Can Spread Religion <in cities not following a [major] religion> <for [1] charges>",
             "Can be purchased for [200] [Faith] [in all cities in which the majority religion is a major religion]",
             "[-1] Sight",
 			"Unbuildable",
@@ -1127,28 +1127,6 @@
 		"religiousStrength": 1000
 	},
 	{
-		"name": "Enthusiast",
-		"unitType": "Civilian",
-		"selectSound": "enthusiast",
-        "supplyCost": 1,
-		"cost": 50,
-		"uniques": [
-			"Can instantly construct a [Fan Convention] improvement <by consuming this unit>",
-            "Can be purchased for [400] [Faith] [in all cities in which the majority religion is a major religion]",
-            "[-1] Sight",
-            "Unbuildable", 
-            "Religious Unit",
-			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
-		],
-		"civilopediaText": [
-            {
-                "text": "Cultural fandom unit unlocked when Fan Conventions is adopted.  Can build Fan Conventions that can generate Culture, and allow Doujinka to spread religion from."
-            }
-        ],
-		"movement": 2
-	},
-	{
 		"name": "Doujinka",
 		"unitType": "Civilian",
 		"selectSound": "doujinka",
@@ -1177,10 +1155,10 @@
 		"unitType": "Civilian",
 		"selectSound": "enforcer",
         "supplyCost": 1,
-		"cost": 100,
+		"cost": 50,
 		"uniques": [
             "Can remove other religions from cities <in [Friendly] tiles> <for [1] charges>",
-			"Can be purchased for [400] [Faith] [in all cities in which the majority religion is a major religion]",
+			"Can be purchased for [500] [Faith] [in all cities in which the majority religion is a major religion]",
             "[-1] Sight",
             "Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
@@ -1195,6 +1173,83 @@
         "charges": 2,
 		"movement": 1,
 		"religiousStrength": 700
+	},
+	{
+		"name": "Otaku",
+		"unitType": "Civilian",
+		"selectSound": "otaku",
+        "supplyCost": 1,
+		"cost": 50,
+		"uniques": [
+            "Can Spread Religion <in [Your] cities> <for [1] charges>",
+            "Can be purchased for [500] [Faith] [in all cities in which the majority religion is a major religion]",
+            "Takes your religion over the one in their birth city",
+            "[-1] Sight",
+			"Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Defensive Fandom unit that can keep your religion alive against a dominant foreign religion.  Can only convert your cities, but always takes your own religion, even if the city was converted to another religion."
+            }
+        ],
+        "charges": 2,
+		"movement": 1,
+		"religiousStrength": 500
+	},
+	{
+		"name": "Influencer",
+		"unitType": "Civilian",
+		"selectSound": "influencer",
+        "supplyCost": 1,
+		"cost": 50,
+		"uniques": [
+            "Can Spread Religion <in [in City-State cities] cities> <for [1] charges>",
+            "Can be purchased for [300] [Faith] [in all cities in which the majority religion is a major religion]",
+            "Spreading religion to city-states provides [30] influence",
+            "[-1] Sight",
+			"Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Fandom unit that can spread fandom to city-states, as well as provide a burst of influence."
+            }
+        ],
+        "charges": 1,
+		"movement": 1,
+		"religiousStrength": 500
+	},
+	{
+		"name": "Martyr",
+		"unitType": "Civilian",
+		"selectSound": "martyr",
+        "supplyCost": 1,
+		"cost": 50,
+		"uniques": [
+			"Costs [1] [Slaves]",
+            "Can Spread Religion <for [1] charges>",
+            "May enter foreign tiles without open borders, but loses [150] religious strength each turn it ends there",
+            "Can be purchased for [700] [Faith] [in all cities in which the majority religion is a major religion]",
+            "When spreading religion to a city, gain [30] times the amount of followers of other religions as [Faith]",
+            "[-1] Sight",
+			"Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Fandom unit that costs slaves to produce, but can convert twice times in any city, and provides a large burst of Faith based off of the number of pops of other faiths it can convert."
+            }
+        ],
+        "charges": 2,
+		"movement": 1,
+		"religiousStrength": 300
 	},
 	////////////////////
 	// Pokémon

@@ -292,7 +292,7 @@ class CityReligionManager : IsPartOfGameInfoSerialization {
 
     @Readonly
     private fun getSpreadRange(): Int {
-        var spreadRange = 10
+        var spreadRange = 6
 
         city.forEachMatchingUnique(UniqueType.ReligionSpreadDistance) { unique ->
             spreadRange += unique.params[0].toInt()
@@ -329,6 +329,48 @@ class CityReligionManager : IsPartOfGameInfoSerialization {
             ))
         }
         return addedPressure
+    }
+
+    @Readonly
+    fun getPressureFromCapitalBuildingsAndImprovements(): Counter<String> {
+        val result = Counter<String>()
+        if (!city.civ.gameInfo.isReligionEnabled()) return result
+
+        val capital = city.civ.getCapital()
+        val majorityReligion = capital?.religion?.getMajorityReligion() ?: return result
+        val religionName = majorityReligion.name
+        if (religionName == Constants.noReligionName) return result
+
+        val state = city.state
+        val hasTurnTrigger = { unique: Unique ->
+            unique.getModifiers(UniqueType.TriggerUponTurnStart).isNotEmpty()
+                || unique.getModifiers(UniqueType.TriggerUponTurnEnd).isNotEmpty()
+        }
+
+        // Buildings in the city
+        for (building in city.cityConstructions.getBuiltBuildings()) {
+            for (unique in building.uniqueObjects) {
+                if (unique.type != UniqueType.ProvidesReligiousPressureFromCapital) continue
+                if (!hasTurnTrigger(unique)) continue
+                if (!unique.conditionalsApply(state)) continue
+                val amount = unique.params.firstOrNull()?.toIntOrNull() ?: continue
+                if (amount > 0) result.add(religionName, amount)
+            }
+        }
+
+        // Improvements on tiles owned by this city
+        for (tile in city.getTiles()) {
+            val improvement = tile.tileImprovement ?: continue
+            for (unique in improvement.uniqueObjects) {
+                if (unique.type != UniqueType.ProvidesReligiousPressureFromCapital) continue
+                if (!hasTurnTrigger(unique)) continue
+                if (!unique.conditionalsApply(state)) continue
+                val amount = unique.params.firstOrNull()?.toIntOrNull() ?: continue
+                if (amount > 0) result.add(religionName, amount)
+            }
+        }
+
+        return result
     }
 
     @Readonly

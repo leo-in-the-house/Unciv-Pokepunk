@@ -270,6 +270,11 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 
 	Applicable to: Triggerable
 
+??? example  "Provides [amount] pressure every turn to owning city from the capital's majority religion"
+	Example: "Provides [3] pressure every turn to owning city from the capital's majority religion"
+
+	Applicable to: Triggerable, Building, Improvement
+
 ??? example  "Triggers a [event] event"
 	Example: "Triggers a [Inspiration] event"
 
@@ -2134,6 +2139,11 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 ??? example  "Cannot be hurried"
 	Applicable to: Tech, Building
 
+??? example  "Provides [amount] pressure every turn to owning city from the capital's majority religion"
+	Example: "Provides [3] pressure every turn to owning city from the capital's majority religion"
+
+	Applicable to: Triggerable, Building, Improvement
+
 ??? example  "[relativeAmount]% weight to this choice for AI decisions"
 	Example: "[+20]% weight to this choice for AI decisions"
 
@@ -2350,6 +2360,11 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 	Applicable to: Unit
 
 ??? example  "Removes all pressure from other religions"
+	Applicable to: Unit
+
+??? example  "Spreading religion to city-states provides [amount] influence"
+	Example: "Spreading religion to city-states provides [3] influence"
+
 	Applicable to: Unit
 
 ??? example  "May Paradrop to [tileFilter] tiles up to [positiveAmount] tiles away"
@@ -3459,6 +3474,11 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 	This unique does not support conditionals.
 
 	Applicable to: Improvement
+
+??? example  "Provides [amount] pressure every turn to owning city from the capital's majority religion"
+	Example: "Provides [3] pressure every turn to owning city from the capital's majority religion"
+
+	Applicable to: Triggerable, Building, Improvement
 
 ??? example  "Will not be displayed in Civilopedia"
 	Supports conditionals that need only a Game as context and nothing else.

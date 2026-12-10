@@ -341,6 +341,8 @@ class MapUnit : IsPartOfGameInfoSerialization {
         yieldAll(
                 tempUniquesMap.getMatchingUniques(uniqueType, gameContext, ignoreConditionals = ignoreConditionals)
         )
+        if (::baseUnit.isInitialized)
+            yieldAll(baseUnit.getMatchingUniques(uniqueType, gameContext))
         if (checkCivInfoUniques)
             yieldAll(civ.getMatchingUniques(uniqueType, gameContext))
     }
@@ -356,6 +358,8 @@ class MapUnit : IsPartOfGameInfoSerialization {
         op: (Unique)->Unit,
     ) {
         tempUniquesMap.forEachMatchingUnique(uniqueType, gameContext, op)
+        if (::baseUnit.isInitialized)
+            baseUnit.forEachMatchingUnique(uniqueType, gameContext, op)
         if (checkCivInfoUniques)
             civ.forEachMatchingUnique(uniqueType, gameContext, op)
     }

@@ -14,6 +14,8 @@ import com.unciv.models.ruleset.unique.UniqueType
 import com.unciv.models.stats.Stat
 import com.unciv.ui.components.extensions.toPercent
 import yairm210.purity.annotations.Readonly
+import com.unciv.logic.civilization.NotificationIcon
+import com.unciv.models.translations.tr
 
 object UnitActionsReligion {
 
@@ -122,6 +124,15 @@ object UnitActionsReligion {
                     && (city.civ.religionManager.remainingFoundableReligions() != 0 || city.civ.religionManager.religionState > ReligionState.Pantheon))
                     city.civ.getDiplomacyManager(unit.civ)!!.setFlag(DiplomacyFlags.SpreadReligionInOurCities, 30, true)
 
+                if (city.civ.isCityState) {
+                    unit.getMatchingUniques(UniqueType.SpreadsInfluenceWithReligion).firstOrNull()?.let { unique ->
+                        val influenceAmount = unique.params[0].toFloat()
+                        city.civ.getDiplomacyManager(unit.civ)!!.addInfluence(influenceAmount)
+                        unit.civ.addNotification(
+                            "Your [${unit.name}] has earned [${influenceAmount.tr()}] influence with [${city.civ.civName}]!",
+                            NotificationCategory.General, city.civ.civName, NotificationIcon.Gold, NotificationIcon.Culture)
+                    }
+                }
             }.takeIf { unit.civ.religionManager.maySpreadReligionNow(unit)
                 && UnitActionModifiers.canActivateSideEffects(unit, newStyleUnique)}
         ))
@@ -169,6 +180,17 @@ object UnitActionsReligion {
                     val newReligion = city.religion.getMajorityReligion()
                     if (previousReligion != newReligion && newReligion != null && city.civ != unit.civ) {
                         city.civ.addNotification("[${unit.civ.civName}]'s [${unit.name}] has converted [${city.name}] to [${newReligion.name}]!", NotificationCategory.Religion)
+                    }
+
+                    // Grant influence to city-states when spreading religion
+                    if (city.civ.isCityState) {
+                        unit.getMatchingUniques(UniqueType.SpreadsInfluenceWithReligion).firstOrNull()?.let { unique ->
+                            val influenceAmount = unique.params[0].toFloat()
+                            city.civ.getDiplomacyManager(unit.civ)!!.addInfluence(influenceAmount)
+                            unit.civ.addNotification(
+                                "Your [${unit.name}] has earned [${influenceAmount.tr()}] influence with [${city.civ.civName}]!",
+                                NotificationCategory.General, city.civ.civName, NotificationIcon.Gold, NotificationIcon.Culture)
+                        }
                     }
                 }
                 UnitActionModifiers.activateSideEffects(unit, newStyleUnique)
