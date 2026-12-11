@@ -1725,6 +1725,38 @@ object UniqueTriggerActivation {
                 }
             }
 
+            UniqueType.OneTimeSpreadReligionInArea -> {
+                if (unit == null) return null
+                val radius = unique.params.firstOrNull()?.toIntOrNull() ?: return null
+
+                // Determine which religion to spread:
+                // 1. The unit's own religion (if it has one)
+                // 2. The owning civilization's founded religion
+                val religionName = unit.religion
+                    ?: unit.civ.religionManager.religion?.name
+                    ?: return null
+
+                if (!unit.civ.gameInfo.isReligionEnabled()) return null
+
+                val pressureAmount = unit.baseUnit.religiousStrength
+
+                return {
+                    val unitTile = unit.currentTile
+                    val citiesInRadius = unit.civ.gameInfo.getCities()
+                        .filter { it.getCenterTile().aerialDistanceTo(unitTile) <= radius }
+
+                    for (city in citiesInRadius) {
+                        city.religion.addPressure(religionName, pressureAmount)
+                    }
+
+                    if (notification != null)
+                        unit.civ.addNotification(notification, LocationAction(unit.getTile().position),
+                            NotificationCategory.Religion, unit.name, "ReligionIcons/$religionName")
+
+                    true
+                }
+            }
+            
             else -> return null
         }
     }

@@ -1251,6 +1251,81 @@
 		"movement": 1,
 		"religiousStrength": 300
 	},
+	{
+		"name": "Roleplayer",
+		"unitType": "Civilian",
+		"selectSound": "roleplayer",
+        "supplyCost": 1,
+		"cost": 50,
+		"uniques": [
+            "Can Spread Religion <in [Enemy] cities> <for [1] charges>",
+            "Can be purchased for [400] [Faith] [in all cities in which the majority religion is a major religion]",
+            "[-1] Sight",
+			"Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Offensive fandom unit that has a high religious strength and two charges, but can only spread to cities at war."
+            }
+        ],
+        "charges": 2,
+		"movement": 1,
+		"religiousStrength": 1000
+	},
+	{
+		"name": "Fanblader",
+		"unitType": "Infantry",
+		"selectSound": "fanblader",
+		"attackSound": "jedi_knight_attack",
+        "supplyCost": 1,
+        "attackStrength": 20,
+        "defenseStrength": 50,
+		"movement": 1,
+		"cost": 100,
+		"uniques": [
+            "Can be purchased for [600] [Faith] [in all cities in which the majority religion is a major religion]",
+			"Spread religion to all cities within [3] tiles <upon defeating a [Military] unit>",
+			"Spread religion to all cities within [3] tiles <upon conquering a city>",
+            "Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Offensive fandom military unit that can only be purchased by Faith, with a melee attack.  Spreads your religion to all nearby cities within a 3-tile radius whenever it defeats an enemy military unit or captures an enemy city."
+            }
+        ],
+		"religiousStrength": 1000
+	},
+	{
+		"name": "Cosplayer",
+		"unitType": "Civilian",
+		"selectSound": "roleplayer",
+        "supplyCost": 1,
+		"cost": 50,
+		"uniques": [
+            "Can Spread Religion <for [1] charges>",
+            "Can be purchased for [400] [Faith] [in all cities in which the majority religion is a major religion]",
+            "May enter foreign tiles without open borders, but loses [250] religious strength each turn it ends there",
+            "[-1] Sight",
+			"Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Versatile fandom unit that can spread fandom in any city up to two times.  Can even enter the territory of civilizations without Open Borders, but loses fandom strength when it ends its turn there."
+            }
+        ],
+        "charges": 2,
+		"movement": 1,
+		"religiousStrength": 500
+	},
 	////////////////////
 	// Pokémon
 	////////////////////
