@@ -569,7 +569,51 @@
 		],
 		 "civilopediaText": [
             {
-                "text": "Urban religious building that can be built anywhere, in flat land.  Provides 5 Monk slots, which generate lots of Faith when worked and can spawn Mascots."
+                "text": "Urban fandom building that can be built anywhere, in flat land.  Provides 5 Monk slots, which generate lots of Faith when worked and can spawn Mascots."
+            }
+        ]
+	},
+	{
+		"name": "Artist's Alley",
+		"buildSound": "artists_alley",
+		"cost": 250,
+		"hurryCostModifier": 200,
+		"specialistSlots": { "Artist": 2 },
+		"maintenance": 1,
+		"uniques": [
+            "Unbuildable",
+			"Costs [1] [Great Work]", 
+            "Can be purchased for [500] [Faith] [in all cities in which the majority religion is a major religion]",
+			"[100]% Natural religion spread [in this city]",
+			"Religion naturally spreads to cities [6] tiles away",
+            //"Only available <after adopting [Hyperdimension Neptunia]>",
+			"Creates a [Artist's Alley] improvement on a specific tile",
+			"Comment [Must be built on a flat, featureless or hilly land tile.]"
+		],
+		 "civilopediaText": [
+            {
+                "text": "Urban fandom building that can be built anywhere, in flat land.  Consumes a Great Work to build and provides 3 Artist slots that can spawn Creators.  Increases the fandom spread distance of the city by 6 and doubles its passive fandom spread strength."
+            }
+        ]
+	},
+	{
+		"name": "Fanclub",
+		"buildSound": "fanclub",
+		"cost": 250,
+		"hurryCostModifier": 200,
+		"specialistSlots": { "Fangirl": 2 },
+		"maintenance": 1,
+		"uniques": [
+            "Unbuildable", 
+            "Can be purchased for [500] [Faith] [in all cities in which the majority religion is a major religion]",
+			"[Faith] cost of purchasing [Religious Unit] units [-50]% <in this city>",
+            //"Only available <after adopting [Hyperdimension Neptunia]>",
+			"Creates a [Fanclub] improvement on a specific tile",
+			"Comment [Must be built on a flat, featureless or hilly land tile.]"
+		],
+		 "civilopediaText": [
+            {
+                "text": "Urban fandom building that can be built anywhere, in flat land.  Reduces the cost of all faith purchases of religious units in this city by 50%.  Has two Fangirl slots that can spawn Entertainers."
             }
         ]
 	},

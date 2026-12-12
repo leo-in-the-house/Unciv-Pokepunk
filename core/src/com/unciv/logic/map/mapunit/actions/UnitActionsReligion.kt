@@ -1,5 +1,6 @@
 package com.unciv.logic.map.mapunit.actions
 
+import kotlin.math.min
 import com.unciv.Constants
 import com.unciv.logic.city.City
 import com.unciv.logic.civilization.NotificationCategory
@@ -217,12 +218,11 @@ object UnitActionsReligion {
         if (religion.isPantheon()) return emptySequence()
 
         val city = tile.getCity() ?: return emptySequence()
-        if (city.civ != unit.civ) return emptySequence()
         // Only allow the action if the city actually has any foreign religion
         // This will almost be always due to pressure from cities close-by
         if (city.religion.getPressures().none { it.key != unit.religion!! }) return emptySequence()
 
-        val newStyleUnique = UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanRemoveHeresy).firstOrNull()
+        val newStyleUnique = UnitActionModifiers.getUsableUnitActionUniques(unit, UniqueType.CanRemoveHeresy, city).firstOrNull()
         val hasNewStyleAbility = newStyleUnique != null
 
         if (!hasNewStyleAbility) return emptySequence()
@@ -236,16 +236,35 @@ object UnitActionsReligion {
             associatedUnique = newStyleUnique,
             action = {
                 val removesAllOtherReligions = unit.hasUnique(UniqueType.RemovesHeresyRemovesAll)
+                val convertsHeresy = unit.hasUnique(UniqueType.ConvertsHeresy)
 
                 if (removesAllOtherReligions) {
+                    val pressures = city.religion.getPressures()
+                    var pressureToConvert = 0
+                    if (convertsHeresy) {
+                        pressureToConvert = pressures.keys
+                            .filter { it != unit.religion!! && it != Constants.noReligionName }
+                            .sumOf { pressures[it] ?: 0 }
+                    }
                     city.religion.removeAllPressuresExceptFor(unit.religion!!)
+                    if (convertsHeresy && pressureToConvert > 0) {
+                        city.religion.addPressure(unit.religion!!, pressureToConvert)
+                    }
                 }
                 else {
                     //Remove only pressure from each other religion equal to the unit's Spread Strength
                     val pressureToRemove = getPressureAddedFromSpread(unit)
+                    val pressures = city.religion.getPressures()
                     for (religionName in city.religion.getPressures().keys) {
                         if (religionName != unit.religion!! && religionName != Constants.noReligionName) {
-                            city.religion.removePressure(religionName, pressureToRemove)
+                            val currentPressure = pressures[religionName] ?: 0
+                            if (currentPressure > 0) {
+                                city.religion.removePressure(religionName, pressureToRemove)
+                                if (convertsHeresy) {
+                                    val removed = min(currentPressure, pressureToRemove)
+                                    city.religion.addPressure(unit.religion!!, removed)
+                                }
+                            }
                         }
                     }
                 }

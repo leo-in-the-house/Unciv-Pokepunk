@@ -71,6 +71,12 @@
 		"color": [190,80,190]
 	},
 	{
+		"name":"Fangirl",
+		"faith": 2,
+		"greatPersonPoints": {"Entertainer": 5},
+		"color": [190,80,190]
+	},
+	{
 		"name":"Tailor",
 		"gold": 3,
 		"greatPersonPoints": {"Aristocrat": 3},
@@ -105,6 +111,12 @@
 		"culture": 4,
 		"greatPersonPoints": {"Wizard": 2},
 		"color": [240,100,210]
+	},
+	{
+		"name":"Artist",
+		"culture": 3,
+		"greatPersonPoints": {"Creator": 3},
+		"color": [240,150,240]
 	},
 	{
 		"name":"Factory Worker",

@@ -1096,7 +1096,72 @@
 			}
 		]
 	},
-	
+	{
+		"name": "Create New Work",
+		"text": "Attempt to create a new Great Work.",
+		"presentation": "None",
+		"choices": [
+			{
+				"text": "One Great Work",
+				"uniques": [
+					"Triggers a [One Great Work] event"
+				]
+			},
+			{
+				//TODO: Make this free magic card - aka policy
+				"text": "Two Great Works",
+				"uniques": [
+					"Triggers a [Two Great Works] event",
+					"[-50]% weight to this choice for AI decisions"
+				]
+			},
+			{
+				"text": "Great Work Failed",
+				"uniques": [
+					"Triggers a [Great Work Failed] event"
+				]
+			}
+		]
+	},
+	{
+		"name": "One Great Work",
+		"text": "Your Creator has created a new masterpiece!",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "OK",
+				"uniques": [
+					"Instantly gain [1] [Great Work]"
+				]
+			}
+		]
+	},
+	{
+		"name": "Two Great Works",
+		"text": "Incredible!  Your Creator has created two new masterpieces!",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "OK",
+				"uniques": [
+					"Instantly gain [2] [Great Work]"
+				]
+			}
+		]
+	},
+	{
+		"name": "Great Work Failed",
+		"text": "Your Creator failed to create a new Great Work... nevertheless, their determination has generated a burst of faith.",
+		"presentation": "Alert",
+		"choices": [
+			{
+				"text": "OK",
+				"uniques": [
+					"Instantly gain [100] [Faith]"
+				]
+			}
+		]
+	},
 	{
 		"name": "Kivotos Graduation",
 		"text": "Your student has successfully graduated, turning into a new Great Person!",

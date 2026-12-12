@@ -2364,6 +2364,9 @@ Simple unique parameters are explained by mouseover. Complex parameters are expl
 ??? example  "Removes other religions when spreading religion"
 	Applicable to: Unit
 
+??? example  "Removing other religions converts them to your religion"
+	Applicable to: Unit
+
 ??? example  "Removes all pressure from other religions"
 	Applicable to: Unit
 

@@ -455,6 +455,7 @@ enum class UniqueType(
     AddInCapital("Can be added to [comment] in the Capital", UniqueTarget.Unit),
     PreventSpreadingReligion("Prevents spreading of religion to the city it is next to", UniqueTarget.Unit),
     RemoveOtherReligions("Removes other religions when spreading religion", UniqueTarget.Unit),
+    ConvertsHeresy("Removing other religions converts them to your religion", UniqueTarget.Unit),
     RemovesHeresyRemovesAll("Removes all pressure from other religions", UniqueTarget.Unit),
     SpreadsInfluenceWithReligion("Spreading religion to city-states provides [amount] influence", UniqueTarget.Unit),
 

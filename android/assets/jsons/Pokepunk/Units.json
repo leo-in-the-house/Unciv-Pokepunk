@@ -432,6 +432,29 @@
         ]
 	},
 	{
+		"name": "Creator",
+		"unitType": "Civilian",
+		"secondaryUnitType": "Human",
+        "charges": 2,
+		"movement": 2,
+		"hurryCostModifier": 20,
+		"selectSound":"creator",
+		"uniques": [
+			"Unbuildable",
+            "Can build [Creative] improvements on tiles",
+            "Triggers a [Create New Work] event <in [{Friendly} {City center}] tiles> <for [1] charges> <for all movement> <AI will always use>",
+            "Is part of Great Person group [Creator]",
+			"Great Person - [Creative]",
+            "Automation is a primary action"
+		],
+		"cost": 300,
+		 "civilopediaText": [
+            {
+                "text": "Great Person that can generate Great Works randomly, or a large amount of faith in a friendly City Center.  Can later use those Great Works to build Creative improvements, which can provide media resources."
+            }
+        ]
+	},
+	{
 		"name": "Dryad",
 		"unitType": "Civilian",
 		"secondaryUnitType": "Fantasy",
@@ -1170,7 +1193,7 @@
                 "text": "Defensive fandom unit unlocked when Public Morals is adopted.  Can remove fandoms from your cities with two charges.  Can be trained with production."
             }
         ],
-        "charges": 2,
+        "charges": 3,
 		"movement": 1,
 		"religiousStrength": 700
 	},
@@ -1244,7 +1267,7 @@
 		],
 		"civilopediaText": [
             {
-                "text": "Fandom unit that costs slaves to produce, but can convert twice times in any city, and provides a large burst of Faith based off of the number of pops of other faiths it can convert."
+                "text": "Fandom unit that costs slaves to produce, but can convert twice in any city, and provides a large burst of Faith based off of the number of pops of other faiths it can convert."
             }
         ],
         "charges": 2,
@@ -1375,6 +1398,30 @@
         ],
 		"religiousStrength": 1000
 	},
+    {
+		"name": "Prefect",
+		"unitType": "Civilian",
+		"selectSound": "prefect",
+        "supplyCost": 1,
+		"movement": 1,
+		"cost": 50,
+		"uniques": [
+            "Can be purchased for [800] [Faith] [in all cities in which the majority religion is a major religion]",
+			"Can remove other religions from cities <in cities following our religion> <for [1] charges>",
+			"Removing other religions converts them to your religion",
+            "Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Defensive fandom unit that can only be purchased by Faith.  Can remove other religions in cities following your religion."
+            }
+        ],
+        "charges": 2,
+		"religiousStrength": 2500
+	},
 	{
 		"name": "Mascot",
 		"unitType": "Civilian",
@@ -1393,7 +1440,7 @@
 		],
 		"civilopediaText": [
             {
-                "text": "Defensive fandom unit that is expensive, but has a single, powerful spread that also removes all other fandoms from the city it spreads."
+                "text": "Advanced fandom unit that is expensive, but has a single, powerful spread that also removes all other fandoms from the city it spreads."
             }
         ],
         "charges": 1,
