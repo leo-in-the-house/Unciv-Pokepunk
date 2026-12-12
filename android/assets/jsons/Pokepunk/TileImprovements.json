@@ -1151,6 +1151,26 @@
             }
         ]
 	},
+	{
+		"name": "Monastery",
+		"terrainsCanBeBuiltOn": ["Land","Hill","Rich Soil"],
+		"turnsToBuild": 0,
+		"buildSound": "monastery",
+		"uniques": [
+			"Urban Improvement",
+			"Irremovable",
+			"Will not be replaced by automated units",
+			"Turn this tile into a [Urban] tile",
+			"Pillaging this improvement yields approximately [+50 Faith]",
+			"Can only be built <in [{Flat} {resourceless}] tiles> <in tiles adjacent to [Urban] tiles>"
+		],
+		"shortcutKey": "F",
+		 "civilopediaText": [
+            {
+                "text": "Urban building that must be built in flat land.  Tied to a building with the same name in the city.  If pillaged, the building will be disabled until repaired (on the tile improvement by a worker unit)."
+            }
+        ]
+	},
 	// Wonder improvements
 	// Unbuildable improvements
 	{

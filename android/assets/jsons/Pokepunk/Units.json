@@ -1286,7 +1286,7 @@
 		"movement": 1,
 		"cost": 100,
 		"uniques": [
-            "Can be purchased for [600] [Faith] [in all cities in which the majority religion is a major religion]",
+            "Can be purchased for [500] [Faith] [in all cities in which the majority religion is a major religion]",
 			"Spread religion to all cities within [3] tiles <upon defeating a [Military] unit>",
 			"Spread religion to all cities within [3] tiles <upon conquering a city>",
             "Unbuildable",
@@ -1325,6 +1325,80 @@
         "charges": 2,
 		"movement": 1,
 		"religiousStrength": 500
+	},
+	{
+		"name": "Goth",
+		"unitType": "Civilian",
+		"selectSound": "goth",
+        "supplyCost": 1,
+		"cost": 50,
+		"uniques": [
+            "Prevents spreading of religion to the city it is next to",
+            "Can be purchased for [1000] [Faith] [in all cities in which the majority religion is a major religion]",
+            "[-1] Sight",
+			"Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Defensive fandom unit that is very expensive, but can block units from spreading their fandom via Spread Fandom.  Does not protect against passive or non-activated Spread Fandom sources of fandom spread."
+            }
+        ],
+		"movement": 1
+	},
+	{
+		"name": "Fursona",
+		"unitType": "Shooter",
+		"selectSound": "fursona",
+		"attackSound": "maiden_smg",
+        "supplyCost": 2,
+        "attackStrength": 20,
+        "defenseStrength": 40,
+        "range": 1,
+		"movement": 1,
+		"cost": 100,
+		"uniques": [
+            "Can be purchased for [600] [Faith] [in all cities in which the majority religion is a major religion]",
+			"[+100]% Strength <when stacked with a [{Civilian} {Religious Unit}] unit>",
+            "Spread religion to all cities within [3] tiles <upon defeating a [Military] unit>",
+			"Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Offensive ranged fandom military unit that can only be purchased by Faith, with a ranged attack.  Doubled strength when stacked with a civilian religious unit.  Spreads your religion to all nearby cities within a 3-tile radius whenever it defeats an enemy military unit."
+            }
+        ],
+		"religiousStrength": 1000
+	},
+	{
+		"name": "Mascot",
+		"unitType": "Civilian",
+		"selectSound": "mascot",
+        "supplyCost": 1,
+		"cost": 50,
+		"uniques": [
+            "Can be purchased for [1800] [Faith] [in all cities in which the majority religion is a major religion]",
+            "[-1] Sight",
+            "Can Spread Religion <for [1] charges>",
+			"Removes other religions when spreading religion",
+			"Unbuildable",
+			"Religious Unit",
+			"Never appears as a Barbarian unit <hidden from users>",
+			"Only available <when religion is enabled>"
+		],
+		"civilopediaText": [
+            {
+                "text": "Defensive fandom unit that is expensive, but has a single, powerful spread that also removes all other fandoms from the city it spreads."
+            }
+        ],
+        "charges": 1,
+		"movement": 1,
+		"religiousStrength": 2000
 	},
 	////////////////////
 	// Pokémon

@@ -553,6 +553,26 @@
             }
         ]
 	},
+	{
+		"name": "Monastery",
+		"buildSound": "monastery",
+		"cost": 150,
+		"hurryCostModifier": 200,
+		"specialistSlots": { "Monk": 5 },
+		"maintenance": 1,
+		"uniques": [
+            "Unbuildable", 
+            "Can be purchased for [400] [Faith] [in all cities in which the majority religion is a major religion]",
+            //"Only available <after adopting [Hyperdimension Neptunia]>",
+			"Creates a [Monastery] improvement on a specific tile",
+			"Comment [Must be built on a flat, featureless or hilly land tile.]"
+		],
+		 "civilopediaText": [
+            {
+                "text": "Urban religious building that can be built anywhere, in flat land.  Provides 5 Monk slots, which generate lots of Faith when worked and can spawn Mascots."
+            }
+        ]
+	},
 	//Projects
 	{
 		"name": "Search the Land",

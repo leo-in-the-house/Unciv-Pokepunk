@@ -83,6 +83,12 @@
 		"color": [235, 235, 255]
 	},
 	{
+		"name":"Monk",
+		"faith": 4,
+		"greatPersonPoints": {"Mascot": 3},
+		"color": [235, 235, 255]
+	},
+	{
 		"name":"Cook",
 		"food": 3,
 		"greatPersonPoints": {"Dryad": 3},
