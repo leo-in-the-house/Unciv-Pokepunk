@@ -230,7 +230,8 @@ class ReligiousBeliefsPickerScreen (
                     // The Belief button should be disabled because you already have it selected
                     beliefButton.disable(greenDisableColor)
                 }
-                civReligionManager.getReligionWithBelief(belief) != null
+                belief.type != BeliefType.Subculture 
+                    && civReligionManager.getReligionWithBelief(belief) != null
                         && civReligionManager.getReligionWithBelief(belief) != currentReligion -> {
                     // The Belief is not available because someone already has it
                     beliefButton.disable(redDisableColor)

@@ -2,6 +2,8 @@ package com.unciv.ui.screens.devconsole
 
 import com.unciv.logic.civilization.Civilization
 import com.unciv.logic.civilization.PlayerType
+import com.unciv.logic.civilization.managers.ReligionState
+import com.unciv.models.ruleset.BeliefType
 import com.unciv.models.ruleset.Policy
 import com.unciv.models.ruleset.tech.Technology
 import com.unciv.models.ruleset.tile.TileResource
@@ -50,6 +52,30 @@ internal class ConsoleCivCommands : ConsoleCommandNode {
         },
 
         "activatetrigger" to ConsoleTriggerAction("civ"),
+
+        "addbelief" to ConsoleAction("civ addbelief <civName> <beliefType>") { console, params ->
+            val civ = console.getCivByName(params[0])
+            if (!civ.isMajorCiv())
+                throw ConsoleErrorException("Can only add beliefs to major civs")
+
+            val beliefType = params[1].enumValue<BeliefType>()
+            val religionManager = civ.religionManager
+
+            if ((beliefType != BeliefType.Pantheon && beliefType != BeliefType.Any)
+                && religionManager.religionState <= ReligionState.Pantheon)
+                throw ConsoleErrorException("${civ.civID} has not founded a religion yet")
+
+            if (religionManager.numberOfBeliefsAvailable(beliefType) == 0)
+                throw ConsoleErrorException("No more ${beliefType.name} beliefs available")
+
+            if (beliefType == BeliefType.Any && religionManager.religionState <= ReligionState.Pantheon) {
+                religionManager.freeBeliefs.add(BeliefType.Pantheon.name, 1)
+            } else {
+                religionManager.freeBeliefs.add(beliefType.name, 1)
+            }
+
+            DevConsoleResponse.OK
+        },
 
         "addpolicy" to ConsoleAction("civ addpolicy <civName> <policyName>") { console, params ->
             val civ = console.getCivByName(params[0])

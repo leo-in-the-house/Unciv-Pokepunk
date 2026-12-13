@@ -1162,7 +1162,7 @@
             "Unbuildable", 
             "Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled> <when number of [Owned [Fan Convention] Tiles] is more than [0]>"
+			"Only available <when religion is enabled> <after adopting [Fan Conventions]> <when number of [Owned [Fan Convention] Tiles] is more than [0]>"
 		],
 		"civilopediaText": [
             {
@@ -1186,7 +1186,7 @@
             "Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
             "Can only be built <in [in all cities in which the majority religion is a major religion] cities>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Public Morals]>"
 		],
 		"civilopediaText": [
             {
@@ -1211,7 +1211,7 @@
 			"Unbuildable",
 			"Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Geekdom]>"
 		],
 		"civilopediaText": [
             {
@@ -1236,7 +1236,7 @@
 			"Unbuildable",
 			"Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Influencers]>"
 		],
 		"civilopediaText": [
             {
@@ -1263,7 +1263,7 @@
 			"Unbuildable",
 			"Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Martyrdom]>"
 		],
 		"civilopediaText": [
             {
@@ -1287,7 +1287,7 @@
 			"Unbuildable",
 			"Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Roleplaying]>"
 		],
 		"civilopediaText": [
             {
@@ -1315,7 +1315,7 @@
             "Unbuildable",
 			"Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Fandom Wars]>"
 		],
 		"civilopediaText": [
             {
@@ -1338,7 +1338,7 @@
 			"Unbuildable",
 			"Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Cosplay]>"
 		],
 		"civilopediaText": [
             {
@@ -1362,7 +1362,7 @@
 			"Unbuildable",
 			"Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Lolita Fashion]>"
 		],
 		"civilopediaText": [
             {
@@ -1389,7 +1389,7 @@
 			"Unbuildable",
 			"Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Furry Fandom]>"
 		],
 		"civilopediaText": [
             {
@@ -1412,7 +1412,7 @@
             "Unbuildable",
 			"Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Fandom Moderation]>"
 		],
 		"civilopediaText": [
             {
@@ -1436,7 +1436,7 @@
 			"Unbuildable",
 			"Religious Unit",
 			"Never appears as a Barbarian unit <hidden from users>",
-			"Only available <when religion is enabled>"
+			"Only available <when religion is enabled> <after adopting [Mascots]>"
 		],
 		"civilopediaText": [
             {

@@ -62,7 +62,8 @@
 		"innerColor": [10,0,40],
 		"startBias": ["Plains"],
 		"uniqueName": "Traveler-59",
-		"uniques": ["Can spend Gold to annex or puppet a City-State that has been your Ally for [5] turns"],
+		"uniques": ["Can spend Gold to annex or puppet a City-State that has been your Ally for [5] turns",
+		"May choose [4] additional [Subculture] beliefs when [enhancing] a religion"],
 		"cities": ["Madoka Magica","Higurashi no Naku Koro Ni","Danganronpa","Saya no Uta","Rozen Maiden","Lobotomy Corporation","Reverse:1999","Chrono Ark","Shiki","Corpse Party","Ib",
 "The Witch's House","Mad Father","Gakkou-Gurashi","Hellsing","Pandora Hearts","Doki Doki Literature Club"]
 	},

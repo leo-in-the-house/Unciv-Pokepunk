@@ -1,5 +1,6 @@
 package com.unciv.models.ruleset.unique
 
+import com.unciv.models.ruleset.BeliefType
 import com.unciv.models.ruleset.Ruleset
 import com.unciv.models.ruleset.unique.expressions.Expressions
 import com.unciv.models.ruleset.unique.expressions.Operator
@@ -121,6 +122,20 @@ enum class Countables(
     PolicyBranches("Completed Policy branches") {
         override fun eval(parameterText: String, gameContext: GameContext) =
             gameContext.civInfo?.getCompletedPolicyBranchesCount()
+    },
+
+    BeliefsOfType("[beliefType] beliefs") {
+        override fun eval(parameterText: String, gameContext: GameContext): Int? {
+            val param = parameterText.getPlaceholderParameters().firstOrNull() ?: return null
+            val beliefType = BeliefType.entries.firstOrNull { it.name == param } ?: return null
+            val religion = gameContext.civInfo?.religionManager?.religion ?: return null
+            return religion.getBeliefs(beliefType).count()
+        }
+        override fun getErrorSeverity(parameterText: String, ruleset: Ruleset): UniqueType.UniqueParameterErrorSeverity? =
+            UniqueParameterType.BeliefTypeName.getTranslatedErrorSeverity(parameterText, ruleset)
+        override fun getKnownValuesForAutocomplete(ruleset: Ruleset): Set<String> =
+            BeliefType.entries.map { "[$it] beliefs" }.toSet()
+        override val example: String = "[Follower] beliefs"
     },
 
     FilteredCities("[cityFilter] Cities") {

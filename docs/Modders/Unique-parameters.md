@@ -407,6 +407,8 @@ Allowed values:
     - Gets the amount of a stat or resource the civilization gains per turn
 -   `Completed Policy branches`
     - Example: `Only available <when number of [Completed Policy branches] is more than [0]>`
+-   `[beliefType] beliefs`
+    - Example: `Only available <when number of [[Follower] beliefs] is more than [0]>`
 -   `[cityFilter] Cities`
     - Example: `Only available <when number of [[in all cities] Cities] is more than [0]>`
 -   `[mapUnitFilter] Units`
