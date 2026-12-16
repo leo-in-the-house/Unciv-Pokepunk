@@ -82,6 +82,9 @@ class CivilopediaScreen(
     private var currentEntry: String = ""
     private val currentEntryPerCategory = HashMap<CivilopediaCategories, String>()
 
+    private val backStack = mutableListOf<Pair<CivilopediaCategories, String>>()
+
+    private lateinit var backButton: Actor
     private val searchPopup by lazy { CivilopediaSearchPopup(this) {
         selectLink(it)
     } }
@@ -98,8 +101,10 @@ class CivilopediaScreen(
     private fun selectLink(link: String) {
         val parts = link.split('/', limit = 2)
         if (parts.isEmpty()) return
+        backStack.add(Pair(currentCategory, currentEntry))
         selectCategory(parts[0])
         if (parts.size >= 2) selectEntry(parts[1], noScrollAnimation = true)
+        backButton.isVisible = backStack.isNotEmpty()
     }
 
     /** Select a specified category
@@ -261,10 +266,24 @@ class CivilopediaScreen(
         val searchButton = "OtherIcons/Search".toImageButton(imageSize - 16f, imageSize, skinStrings.skinConfig.baseColor, Color.GOLD)
         searchButton.onActivation(binding = KeyboardBinding.PediaSearch) { searchPopup.open(true) }
 
+        backButton = "OtherIcons/Back".toImageButton(imageSize - 16f, imageSize, skinStrings.skinConfig.baseColor, Color.GOLD)
+        backButton.onActivation {
+            if (backStack.isNotEmpty()) {
+                val (prevCategory, prevEntry) = backStack.removeAt(backStack.size - 1)
+                selectCategory(prevCategory)
+                if (prevEntry.isNotEmpty() && prevEntry in entryIndex) {
+                    selectEntry(prevEntry, noScrollAnimation = true)
+                }
+                backButton.setVisible(backStack.isNotEmpty())
+            }
+        }
+        backButton.isVisible = backStack.isNotEmpty()
+        
         val closeButton = getCloseButton(imageSize) { game.popScreen() }
 
         val topTable = Table()
         topTable.add(buttonTableScroll).growX()
+        topTable.add(backButton).padLeft(10f)
         topTable.add(searchButton).padLeft(10f)
         topTable.add(closeButton).padLeft(10f).padRight(10f)
         topTable.width = stage.width

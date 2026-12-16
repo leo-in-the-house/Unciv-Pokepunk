@@ -73,6 +73,7 @@ class GameSettings {
     var useCirclesToIndicateMovableTiles = false
     /** Size of automatic display of UnitSet art in Civilopedia - 0 to disable */
     var pediaUnitArtSize = 0f
+    var pediaImprovementArtSize = 0f
 
     //// Visual Hints
     var showUnitMovements = false

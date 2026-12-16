@@ -1,5 +1,7 @@
 package com.unciv.ui.objectdescriptions
 
+import com.unciv.GUI
+import com.unciv.models.translations.tr
 import com.unciv.models.ruleset.Belief
 import com.unciv.models.ruleset.Ruleset
 import com.unciv.models.ruleset.tile.TileImprovement
@@ -7,8 +9,8 @@ import com.unciv.models.ruleset.tile.TileResource
 import com.unciv.models.ruleset.unique.Unique
 import com.unciv.models.ruleset.unique.UniqueType
 import com.unciv.models.stats.Stat
-import com.unciv.models.translations.tr
 import com.unciv.ui.screens.civilopediascreen.FormattedLine
+import com.unciv.ui.images.ImageGetter
 
 object ImprovementDescriptions {
     /**
@@ -47,8 +49,21 @@ object ImprovementDescriptions {
         }
     }
 
+    private fun addPixelImprovementImage(improvement: TileImprovement, textList: ArrayList<FormattedLine>) {
+        val pixelImprovementTexturePattern = Regex("TileSets/[^/]+/Tiles/${improvement.name}")
+        if (improvement.civilopediaText.any { it.extraImage.matches(pixelImprovementTexturePattern) }) return
+        val settings = GUI.getSettings()
+        if (settings.tileSet.isNullOrEmpty() || settings.pediaImprovementArtSize < 1f) return
+        val imageName = "TileSets/${settings.tileSet}/Tiles/${improvement.name}"
+        if (!ImageGetter.imageExists(imageName)) return  // Some improvements don't have tile art
+        textList += FormattedLine(extraImage = imageName, imageSize = settings.pediaImprovementArtSize, centered = true)
+        textList += FormattedLine()
+    }
+
     fun getCivilopediaTextLines(improvement: TileImprovement, ruleset: Ruleset): List<FormattedLine> {
         val textList = ArrayList<FormattedLine>()
+
+        addPixelImprovementImage(improvement, textList)
 
         val statsDesc = improvement.cloneStats().toString()
         if (statsDesc.isNotEmpty()) textList += FormattedLine(statsDesc)

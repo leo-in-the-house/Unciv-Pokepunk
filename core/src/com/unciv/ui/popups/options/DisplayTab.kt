@@ -64,6 +64,7 @@ internal class DisplayTab(
         addCheckbox("Never close popups by clicking outside", settings::forbidPopupClickBehindToClose)
         addCheckbox("Use circles to indicate movable tiles", settings::useCirclesToIndicateMovableTiles, updateWorld = true)
         addPediaUnitArtSizeSlider()
+        addPediaImprovementArtSizeSlider()
 
         addHeader("Visual Hints")
 
@@ -144,6 +145,17 @@ internal class DisplayTab(
         }
     }
 
+    private fun addPediaImprovementArtSizeSlider() {
+        addSlider("Size of TileSet art in Civilopedia", settings::pediaImprovementArtSize, 0f, 360f) {
+            GUI.setUpdateWorldOnNextRender()
+        }.actor.apply {
+            setSnapToValues(threshold = 60f,
+                0f, 32f, 48f, 64f, 96f, 120f, 180f, 240f, 360f,
+                editLabel = "{Size of TileSet art in Civilopedia}:"
+            )
+        }
+    }
+    
     private fun addScreenModeSelectBox() {
         val modes = Display.getScreenModes()
         val proxy = object {
